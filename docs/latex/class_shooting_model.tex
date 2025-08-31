@@ -1,0 +1,458 @@
+\doxysection{Класс Shooting\+Model}
+\hypertarget{class_shooting_model}{}\label{class_shooting_model}\index{ShootingModel@{ShootingModel}}
+
+
+Класс стрелкового модуля  
+
+
+
+
+{\ttfamily \#include $<$Shooting\+Model.\+h$>$}
+
+
+
+Граф связей класса Shooting\+Model\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=550pt]{class_shooting_model__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{class_shooting_model_aa4dffbc4added8fb02840e13046f7b2e}{Start\+Calculations}} (\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}} weapon\+System, \mbox{\hyperlink{class_u_a_v}{UAV}} uav, size\+\_\+t burst\+Length, int aiming\+Point, size\+\_\+t simulation\+Count)
+\begin{DoxyCompactList}\small\item\em Не используется \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_shooting_model_a9ba8a1e21172f785fedb52037ba76f7a}{Start\+Calculations\+Multiple\+Barrels}} (\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}} weapon\+System, \mbox{\hyperlink{class_u_a_v}{UAV}} uav, size\+\_\+t burst\+Length, int aiming\+Point, size\+\_\+t simulation\+Count, size\+\_\+t barrel\+Count)
+\begin{DoxyCompactList}\small\item\em Модель оценки эффективности на картинной плоскости \end{DoxyCompactList}\item 
+glm\+::dvec2 \mbox{\hyperlink{class_shooting_model_abc635a9ffe093b08113aa63d51871888}{Find\+Hit\+Point}} (glm\+::dvec2 aiming\+Point, glm\+::dvec2 distance\+Error\+Point, double distance\+Of\+Target, const std\+::map$<$ double, \mbox{\hyperlink{class_measures_of_dispersion}{Measures\+Of\+Dispersion}} $>$ \&measures\+Of\+Dispersion\+Map)
+\begin{DoxyCompactList}\small\item\em Координаты точки прилета пуль / снарядов на картинной плоскости \end{DoxyCompactList}\item 
+std\+::map$<$ double, std\+::pair$<$ double, double $>$ $>$ \mbox{\hyperlink{class_shooting_model_a0a5a33696f53fb3031baef130913ec8d}{Find\+Hit\+Point100\+M3D}} (glm\+::dvec2 aiming\+Point, const std\+::map$<$ double, \mbox{\hyperlink{class_measures_of_dispersion}{Measures\+Of\+Dispersion}} $>$ \&measures\+Of\+Dispersion\+Map)
+\begin{DoxyCompactList}\small\item\em Координаты точки прилета пуль / снарядов на картинной плоскости для 3D. \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a62bdbaa39495a2b96dbdd5c53a0a03b0}\label{class_shooting_model_a62bdbaa39495a2b96dbdd5c53a0a03b0} 
+std\+::pair$<$ double, double $>$ {\bfseries Find\+Hit\+Point\+Angles3D} (std\+::map$<$ double, std\+::pair$<$ double, double $>$ $>$ hit\+Point100\+M3D)
+\begin{DoxyCompactList}\small\item\em Углы точки прилета пуль / снарядов на картинной плоскости \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_shooting_model_ad50488a26f6fdca805e0733bf4b0e7e3}{Is\+Hit\+Registration2D}} (std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ \&uav\+Projection, glm\+::dvec2 \&hit\+Point)
+\begin{DoxyCompactList}\small\item\em Метод для регистрации попаданий в контур БПЛА \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_shooting_model_aedb1ea1903de6eb7f7ef5392bb94c7a2}{Is\+Hit\+Registration2D}} (std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ \&uav\+Projection, std\+::vector$<$ glm\+::dvec2 $>$ \&hit\+Point)
+\begin{DoxyCompactList}\small\item\em Метод для регистрации попаданий в контур БПЛА \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_acc2bcfe977f31980394ea70d52359277}\label{class_shooting_model_acc2bcfe977f31980394ea70d52359277} 
+void {\bfseries Set\+Start\+Burst\+Time} (double start\+Time)
+\begin{DoxyCompactList}\small\item\em Сеттер времени начала очереди (то же самое что и работное время) \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a7bdf37422e498f1f9de45cf1871fcb72}\label{class_shooting_model_a7bdf37422e498f1f9de45cf1871fcb72} 
+double {\bfseries Get\+Result} ()
+\begin{DoxyCompactList}\small\item\em Геттер значения частоты попаданий \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a69ae27339c3dc8055f6584c4dc43ba91}\label{class_shooting_model_a69ae27339c3dc8055f6584c4dc43ba91} 
+double {\bfseries Get\+Flight\+Time} ()
+\item 
+\Hypertarget{class_shooting_model_a8e3140f6260b9d947e2f3aabe03d6aa5}\label{class_shooting_model_a8e3140f6260b9d947e2f3aabe03d6aa5} 
+glm\+::dvec3 {\bfseries Get\+Lead\+Point} ()
+\item 
+double \mbox{\hyperlink{class_shooting_model_a82a8a1b29570146e287277f7142c5e04}{Get\+End\+Burst\+Time}} (\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}} weapon\+System, size\+\_\+t burst\+Length)
+\begin{DoxyCompactList}\small\item\em Геттер для получения времени конца очереди \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_shooting_model_a887f5b5ad1dfdbb8327b8023405771e8}{Results\+To\+Csv}} (std\+::map$<$ size\+\_\+t, double $>$ results\+Map)
+\begin{DoxyCompactList}\small\item\em Не используется \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые атрибуты}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_shooting_model_a970b24ed47097ca0c9e544ad208e34bc}\label{class_shooting_model_a970b24ed47097ca0c9e544ad208e34bc} 
+glm\+::dvec3 {\bfseries last\+Uav\+Position} = glm\+::dvec3(0.\+0,0.\+0,0.\+0)
+\begin{DoxyCompactList}\small\item\em Последняя позиция беспилотника, для учета при стрельбе несколькими очередями \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_shooting_model_a1b9b53f17c9e5a794cacfcaf5ff85973}\label{class_shooting_model_a1b9b53f17c9e5a794cacfcaf5ff85973} 
+double {\bfseries Sign} (glm\+::dvec3 p1, glm\+::dvec3 p2, glm\+::dvec3 p3)
+\begin{DoxyCompactList}\small\item\em Метод для обеспечения работоспособности Point\+In\+Triangle. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{class_shooting_model_a7ae7dd019ddeb980d8b37c1ca603cae1}{Point\+In\+Triangle}} (glm\+::dvec3 hit\+Point, glm\+::dvec3 p1, glm\+::dvec3 p2, glm\+::dvec3 p3)
+\begin{DoxyCompactList}\small\item\em Метод для определения точки в плоскости треугольника \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{class_shooting_model_a6aec8d4289abeec917a2d7e13e140601}{Find\+Distance\+Of\+Target\+Projection\+XZ}} (glm\+::dvec3 anti\+Drone\+System\+Position, glm\+::dvec3 target\+Position)
+\begin{DoxyCompactList}\small\item\em Магнитуда проекции положения цели на плоскость земли \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_shooting_model_a13b4b96feed33bc858debe8f86ab522b}\label{class_shooting_model_a13b4b96feed33bc858debe8f86ab522b} 
+glm\+::dvec3 {\bfseries lead\+Point}
+\begin{DoxyCompactList}\small\item\em Точка упреждения в 3D. \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a85302da9757b2b6176857149cb114f21}\label{class_shooting_model_a85302da9757b2b6176857149cb114f21} 
+const double {\bfseries pi} = 3.\+1415926535
+\begin{DoxyCompactList}\small\item\em Число Пи \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_afeeea4cd109ef14e2bf61784baa43c50}\label{class_shooting_model_afeeea4cd109ef14e2bf61784baa43c50} 
+double {\bfseries MOA}
+\begin{DoxyCompactList}\small\item\em Угловая минута \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{class_shooting_model_a9f45ef82bca308c78b4ba9860eed016c}{spread\+At100\+Meters}}
+\begin{DoxyCompactList}\small\item\em Окружность рассеивания на 100 метрах \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{class_shooting_model_aaf0ef015fe16153a59c357e8caa0d0fe}{spread\+At100\+Meters1\+MOA}}
+\begin{DoxyCompactList}\small\item\em Окружность рассеивания на 100 метрах при 1 МОА \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{class_shooting_model_a63c56e0fce5b43db231d1c8f7622fde3}{x\+Aiming\+Point}}
+\begin{DoxyCompactList}\small\item\em Координата (х) смещенной точки прицеливания \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{class_shooting_model_a67f9c074d1049b91f9cb8670e25f393b}{y\+Aiming\+Point}}
+\begin{DoxyCompactList}\small\item\em Координата (y) смещенной точки прицеливания \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a7641ebcb947b301f07002b261d356802}\label{class_shooting_model_a7641ebcb947b301f07002b261d356802} 
+std\+::vector$<$ glm\+::dvec2 $>$ {\bfseries points\+Of\+Impact}
+\begin{DoxyCompactList}\small\item\em Зарегистрированные попадания по БПЛА (координаты на картинной плоскости) \end{DoxyCompactList}\item 
+\mbox{\hyperlink{class_utilities}{Utilities}} \mbox{\hyperlink{class_shooting_model_aab825603dfa1ba8aed5e7ae325fca789}{interpol}}
+\begin{DoxyCompactList}\small\item\em Объект для работы с интерполяцией \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a29fece456c5d9fa5904930f5085f75db}\label{class_shooting_model_a29fece456c5d9fa5904930f5085f75db} 
+size\+\_\+t {\bfseries hit\+Count} =0
+\begin{DoxyCompactList}\small\item\em Количество поражений БПЛА (попаданий) \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_ab511335e3a6a56d4474c95266bb71866}\label{class_shooting_model_ab511335e3a6a56d4474c95266bb71866} 
+double {\bfseries hits\+Frequency}
+\begin{DoxyCompactList}\small\item\em Частота поражения БПЛА \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a05b7870393c5d639631b711adc24cbb3}\label{class_shooting_model_a05b7870393c5d639631b711adc24cbb3} 
+double {\bfseries flight\+Time} =0
+\begin{DoxyCompactList}\small\item\em Полетное время БПЛА \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a011d14d2ac291be6c94f78154c653110}\label{class_shooting_model_a011d14d2ac291be6c94f78154c653110} 
+double {\bfseries burst\+Start\+Time} =0
+\begin{DoxyCompactList}\small\item\em Время начала очереди \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a710d83d23dc8daf639b86667c8ba5da0}\label{class_shooting_model_a710d83d23dc8daf639b86667c8ba5da0} 
+double {\bfseries burst\+End\+Time} =0
+\begin{DoxyCompactList}\small\item\em Время конца очереди \end{DoxyCompactList}\item 
+std\+::vector$<$ std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ $>$ \mbox{\hyperlink{class_shooting_model_a7f3afee375eaeb26b9aff5058836b767}{temp\+Uav\+Projection\+Vector}}
+\begin{DoxyCompactList}\small\item\em Временный вектор с данными проекций для оптимизации вычислений \end{DoxyCompactList}\item 
+std\+::vector$<$ glm\+::dvec3 $>$ \mbox{\hyperlink{class_shooting_model_a50d3717b745334ff3f5e617b15a8b20a}{temp\+Lead\+Point}}
+\begin{DoxyCompactList}\small\item\em Временный вектор с точками упреждения \end{DoxyCompactList}\item 
+std\+::vector$<$ double $>$ \mbox{\hyperlink{class_shooting_model_a40041b3aae204c6cb9964c57544dcb10}{temp\+Distance\+To\+Target}}
+\begin{DoxyCompactList}\small\item\em Временный вектор с наклонной дальностью \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_aaa6c608bf1ad8f882fcb2d7485c61525}\label{class_shooting_model_aaa6c608bf1ad8f882fcb2d7485c61525} 
+std\+::vector$<$ double $>$ {\bfseries distance}
+\begin{DoxyCompactList}\small\item\em Дистанции стрельб (из эксперимента) (костыль для получения данных из map) \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_aa3b2bb599cfd5bd9b13818afd8b8d79e}\label{class_shooting_model_aa3b2bb599cfd5bd9b13818afd8b8d79e} 
+std\+::vector$<$ double $>$ {\bfseries dispersion\+Horizontal}
+\begin{DoxyCompactList}\small\item\em Сердцевинная полоса по оси (x) (из эксперимента) (костыль для получения данных из map) \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_ac6fa288caa27ba24a34854cf93c8aa69}\label{class_shooting_model_ac6fa288caa27ba24a34854cf93c8aa69} 
+std\+::vector$<$ double $>$ {\bfseries dispersion\+Vertical}
+\begin{DoxyCompactList}\small\item\em Сердцевинная полоса по оси (y) (из эксперимента) (костыль для получения данных из map) \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_acaf91e8706696762f3a98eb54cc6abb3}\label{class_shooting_model_acaf91e8706696762f3a98eb54cc6abb3} 
+double {\bfseries dispersion\+Horizontal\+For\+Target\+Distance}
+\begin{DoxyCompactList}\small\item\em Сердцевинная полоса по оси (x) для дистанции от установки до цели \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a82d636116943e4c7c1eda580c929a53b}\label{class_shooting_model_a82d636116943e4c7c1eda580c929a53b} 
+double {\bfseries dispersion\+Vertical\+For\+Target\+Distance}
+\begin{DoxyCompactList}\small\item\em Сердцевинная полоса по оси (y) для дистанции от установки до цели \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a7479e9d9aaec396f7101adcf4839f28e}\label{class_shooting_model_a7479e9d9aaec396f7101adcf4839f28e} 
+double {\bfseries sigmaX}
+\begin{DoxyCompactList}\small\item\em Среднеквадратические отклонения для нормального закона распределения \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a7aa2a938cce5bb038be52c584b511c51}\label{class_shooting_model_a7aa2a938cce5bb038be52c584b511c51} 
+double {\bfseries sigmaY}
+\begin{DoxyCompactList}\small\item\em Среднеквадратические отклонения для нормального закона распределения \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a6f92d6390b4deff36e4a6db091deea37}\label{class_shooting_model_a6f92d6390b4deff36e4a6db091deea37} 
+glm\+::dvec2 {\bfseries hit\+Point\+Coordinates}
+\begin{DoxyCompactList}\small\item\em Координаты точки прилета пули/снаряда в картинной плоскости \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_ab36d1f7f2e89280cf78b853d958f90ee}\label{class_shooting_model_ab36d1f7f2e89280cf78b853d958f90ee} 
+double {\bfseries dispersion\+Horizontal100M}
+\begin{DoxyCompactList}\small\item\em Сердцевинная полоса по оси (x) на 100м (из эксперимента) (костыль для получения данных из map) \end{DoxyCompactList}\item 
+\Hypertarget{class_shooting_model_a44da2444e61ba48b45efd9dd2813d948}\label{class_shooting_model_a44da2444e61ba48b45efd9dd2813d948} 
+double {\bfseries dispersion\+Vertical100M}
+\begin{DoxyCompactList}\small\item\em Сердцевинная полоса по оси (y) на 100м (из эксперимента) (костыль для получения данных из map) \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Друзья}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_shooting_model_ae9505c883a0b6dc596b025fe17c6f757}\label{class_shooting_model_ae9505c883a0b6dc596b025fe17c6f757} 
+class {\bfseries Test\+Distance\+Of\+Target\+Projection\+XZ}
+\item 
+\Hypertarget{class_shooting_model_a5860e2f849fb3438e2d6f90f960277f0}\label{class_shooting_model_a5860e2f849fb3438e2d6f90f960277f0} 
+class {\bfseries Test\+Point\+In\+Triangle}
+\item 
+\Hypertarget{class_shooting_model_a015f33a6edc45ffd88267f1b6468eba1}\label{class_shooting_model_a015f33a6edc45ffd88267f1b6468eba1} 
+class {\bfseries Test\+Find\+Hit\+Point}
+\item 
+\Hypertarget{class_shooting_model_a98252327563930546caf093f8e9eeb82}\label{class_shooting_model_a98252327563930546caf093f8e9eeb82} 
+class {\bfseries Test\+Find\+Hit\+Point100M}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс стрелкового модуля 
+
+\doxysubsection{Методы}
+\Hypertarget{class_shooting_model_a6aec8d4289abeec917a2d7e13e140601}\index{ShootingModel@{ShootingModel}!FindDistanceOfTargetProjectionXZ@{FindDistanceOfTargetProjectionXZ}}
+\index{FindDistanceOfTargetProjectionXZ@{FindDistanceOfTargetProjectionXZ}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{FindDistanceOfTargetProjectionXZ()}{FindDistanceOfTargetProjectionXZ()}}
+{\footnotesize\ttfamily \label{class_shooting_model_a6aec8d4289abeec917a2d7e13e140601} 
+double Shooting\+Model\+::\+Find\+Distance\+Of\+Target\+Projection\+XZ (\begin{DoxyParamCaption}\item[{glm\+::dvec3}]{anti\+Drone\+System\+Position}{, }\item[{glm\+::dvec3}]{target\+Position}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Магнитуда проекции положения цели на плоскость земли 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em anti\+Drone\+System\+Position} & координаты комплекса противодействия БПЛА \\
+\hline
+{\em target\+Position} & координаты БПЛА\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Длину проекции на плоскость земли (XZ) 
+\end{DoxyReturn}
+\Hypertarget{class_shooting_model_abc635a9ffe093b08113aa63d51871888}\index{ShootingModel@{ShootingModel}!FindHitPoint@{FindHitPoint}}
+\index{FindHitPoint@{FindHitPoint}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{FindHitPoint()}{FindHitPoint()}}
+{\footnotesize\ttfamily \label{class_shooting_model_abc635a9ffe093b08113aa63d51871888} 
+glm\+::dvec2 Shooting\+Model\+::\+Find\+Hit\+Point (\begin{DoxyParamCaption}\item[{glm\+::dvec2}]{aiming\+Point}{, }\item[{glm\+::dvec2}]{distance\+Error\+Point}{, }\item[{double}]{distance\+Of\+Target}{, }\item[{const std\+::map$<$ double, \mbox{\hyperlink{class_measures_of_dispersion}{Measures\+Of\+Dispersion}} $>$ \&}]{measures\+Of\+Dispersion\+Map}{}\end{DoxyParamCaption})}
+
+
+
+Координаты точки прилета пуль / снарядов на картинной плоскости 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em aiming\+Point} & координаты точки прицеливания \\
+\hline
+{\em distance\+Error\+Point} & координаты точки ошибки дальности \\
+\hline
+{\em distance\+Of\+Target} & наклонная дальность до цели \\
+\hline
+{\em measures\+Of\+Dispersion\+Map} & параметры рассеивания\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Координату точки на картинной плоскости 
+\end{DoxyReturn}
+\Hypertarget{class_shooting_model_a0a5a33696f53fb3031baef130913ec8d}\index{ShootingModel@{ShootingModel}!FindHitPoint100M3D@{FindHitPoint100M3D}}
+\index{FindHitPoint100M3D@{FindHitPoint100M3D}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{FindHitPoint100M3D()}{FindHitPoint100M3D()}}
+{\footnotesize\ttfamily \label{class_shooting_model_a0a5a33696f53fb3031baef130913ec8d} 
+std\+::map$<$ double, std\+::pair$<$ double, double $>$ $>$ Shooting\+Model\+::\+Find\+Hit\+Point100\+M3D (\begin{DoxyParamCaption}\item[{glm\+::dvec2}]{aiming\+Point}{, }\item[{const std\+::map$<$ double, \mbox{\hyperlink{class_measures_of_dispersion}{Measures\+Of\+Dispersion}} $>$ \&}]{measures\+Of\+Dispersion\+Map}{}\end{DoxyParamCaption})}
+
+
+
+Координаты точки прилета пуль / снарядов на картинной плоскости для 3D. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em aiming\+Point} & координаты точки прицеливания \\
+\hline
+{\em measures\+Of\+Dispersion\+Map} & параметры рассеивания\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Рассеивание Св, Сб на 100 метров 
+\end{DoxyReturn}
+\Hypertarget{class_shooting_model_a82a8a1b29570146e287277f7142c5e04}\index{ShootingModel@{ShootingModel}!GetEndBurstTime@{GetEndBurstTime}}
+\index{GetEndBurstTime@{GetEndBurstTime}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{GetEndBurstTime()}{GetEndBurstTime()}}
+{\footnotesize\ttfamily \label{class_shooting_model_a82a8a1b29570146e287277f7142c5e04} 
+double Shooting\+Model\+::\+Get\+End\+Burst\+Time (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}}}]{weapon\+System}{, }\item[{size\+\_\+t}]{burst\+Length}{}\end{DoxyParamCaption})}
+
+
+
+Геттер для получения времени конца очереди 
+
+\[ endTime = burstStartTime + burstLength * timeBetweenShots \]. \Hypertarget{class_shooting_model_ad50488a26f6fdca805e0733bf4b0e7e3}\index{ShootingModel@{ShootingModel}!IsHitRegistration2D@{IsHitRegistration2D}}
+\index{IsHitRegistration2D@{IsHitRegistration2D}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{IsHitRegistration2D()}{IsHitRegistration2D()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_shooting_model_ad50488a26f6fdca805e0733bf4b0e7e3} 
+bool Shooting\+Model\+::\+Is\+Hit\+Registration2D (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ \&}]{uav\+Projection}{, }\item[{glm\+::dvec2 \&}]{hit\+Point}{}\end{DoxyParamCaption})}
+
+
+
+Метод для регистрации попаданий в контур БПЛА 
+
+\begin{DoxyWarning}{Предупреждения}
+Используется в старом методе Start\+Calculations 
+\end{DoxyWarning}
+\Hypertarget{class_shooting_model_aedb1ea1903de6eb7f7ef5392bb94c7a2}\index{ShootingModel@{ShootingModel}!IsHitRegistration2D@{IsHitRegistration2D}}
+\index{IsHitRegistration2D@{IsHitRegistration2D}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{IsHitRegistration2D()}{IsHitRegistration2D()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_shooting_model_aedb1ea1903de6eb7f7ef5392bb94c7a2} 
+bool Shooting\+Model\+::\+Is\+Hit\+Registration2D (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ \&}]{uav\+Projection}{, }\item[{std\+::vector$<$ glm\+::dvec2 $>$ \&}]{hit\+Point}{}\end{DoxyParamCaption})}
+
+
+
+Метод для регистрации попаданий в контур БПЛА 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em uav\+Projection} & вектор треугольников с проекцией БПЛА \\
+\hline
+{\em hit\+Point} & вектор точек "{}выстрела"{} на картинной плоскости \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_shooting_model_a7ae7dd019ddeb980d8b37c1ca603cae1}\index{ShootingModel@{ShootingModel}!PointInTriangle@{PointInTriangle}}
+\index{PointInTriangle@{PointInTriangle}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{PointInTriangle()}{PointInTriangle()}}
+{\footnotesize\ttfamily \label{class_shooting_model_a7ae7dd019ddeb980d8b37c1ca603cae1} 
+bool Shooting\+Model\+::\+Point\+In\+Triangle (\begin{DoxyParamCaption}\item[{glm\+::dvec3}]{hit\+Point}{, }\item[{glm\+::dvec3}]{p1}{, }\item[{glm\+::dvec3}]{p2}{, }\item[{glm\+::dvec3}]{p3}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Метод для определения точки в плоскости треугольника 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em hit\+Point} & точка попадания \\
+\hline
+{\em p1} & вершина треугольника \\
+\hline
+{\em p2} & вершина треугольника \\
+\hline
+{\em p3} & вершина треугольника \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_shooting_model_a887f5b5ad1dfdbb8327b8023405771e8}\index{ShootingModel@{ShootingModel}!ResultsToCsv@{ResultsToCsv}}
+\index{ResultsToCsv@{ResultsToCsv}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{ResultsToCsv()}{ResultsToCsv()}}
+{\footnotesize\ttfamily \label{class_shooting_model_a887f5b5ad1dfdbb8327b8023405771e8} 
+void Shooting\+Model\+::\+Results\+To\+Csv (\begin{DoxyParamCaption}\item[{std\+::map$<$ size\+\_\+t, double $>$}]{results\+Map}{}\end{DoxyParamCaption})}
+
+
+
+Не используется 
+
+\begin{DoxyWarning}{Предупреждения}
+Не используется 
+\end{DoxyWarning}
+\Hypertarget{class_shooting_model_aa4dffbc4added8fb02840e13046f7b2e}\index{ShootingModel@{ShootingModel}!StartCalculations@{StartCalculations}}
+\index{StartCalculations@{StartCalculations}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{StartCalculations()}{StartCalculations()}}
+{\footnotesize\ttfamily \label{class_shooting_model_aa4dffbc4added8fb02840e13046f7b2e} 
+void Shooting\+Model\+::\+Start\+Calculations (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}}}]{weapon\+System}{, }\item[{\mbox{\hyperlink{class_u_a_v}{UAV}}}]{uav}{, }\item[{size\+\_\+t}]{burst\+Length}{, }\item[{int}]{aiming\+Point}{, }\item[{size\+\_\+t}]{simulation\+Count}{}\end{DoxyParamCaption})}
+
+
+
+Не используется 
+
+\begin{DoxyWarning}{Предупреждения}
+Старая функция, не используется 
+\end{DoxyWarning}
+\Hypertarget{class_shooting_model_a9ba8a1e21172f785fedb52037ba76f7a}\index{ShootingModel@{ShootingModel}!StartCalculationsMultipleBarrels@{StartCalculationsMultipleBarrels}}
+\index{StartCalculationsMultipleBarrels@{StartCalculationsMultipleBarrels}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{StartCalculationsMultipleBarrels()}{StartCalculationsMultipleBarrels()}}
+{\footnotesize\ttfamily \label{class_shooting_model_a9ba8a1e21172f785fedb52037ba76f7a} 
+void Shooting\+Model\+::\+Start\+Calculations\+Multiple\+Barrels (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}}}]{weapon\+System}{, }\item[{\mbox{\hyperlink{class_u_a_v}{UAV}}}]{uav}{, }\item[{size\+\_\+t}]{burst\+Length}{, }\item[{int}]{aiming\+Point}{, }\item[{size\+\_\+t}]{simulation\+Count}{, }\item[{size\+\_\+t}]{barrel\+Count}{}\end{DoxyParamCaption})}
+
+
+
+Модель оценки эффективности на картинной плоскости 
+
+Функция обеспечивает расчет ведения стрельбы по БПЛА
+
+
+
+
+\begin{DoxyParams}{Аргументы}
+{\em weapon\+System} & Комплекс поражения БПЛА \\
+\hline
+{\em uav} & Беспилотный летательный аппарат \\
+\hline
+{\em burst\+Length} & Длина очереди \\
+\hline
+{\em aiming\+Point} & Точка прицеливания (Для стрельбы без сопровождения) \\
+\hline
+{\em simulation\+Count} & Количество итераций (Чем больше, тем точнее, но 1000 оптимальный вариант скорость выполнения-\/точность) \\
+\hline
+{\em barrel\+Count} & Количество стволов у вооружения\\
+\hline
+\end{DoxyParams}
+\begin{DoxyWarning}{Предупреждения}
+Модель учитывает только одно попадание по цели 
+
+Модель не учитывает угол падения пули 
+\end{DoxyWarning}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{class_shooting_model_aab825603dfa1ba8aed5e7ae325fca789}\index{ShootingModel@{ShootingModel}!interpol@{interpol}}
+\index{interpol@{interpol}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{interpol}{interpol}}
+{\footnotesize\ttfamily \label{class_shooting_model_aab825603dfa1ba8aed5e7ae325fca789} 
+\mbox{\hyperlink{class_utilities}{Utilities}} Shooting\+Model\+::interpol\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объект для работы с интерполяцией 
+
+\begin{DoxyWarning}{Предупреждения}
+TODO\+: В классе реализованы статичные методы, следовательно вызов объекта убрать 
+\end{DoxyWarning}
+\Hypertarget{class_shooting_model_a9f45ef82bca308c78b4ba9860eed016c}\index{ShootingModel@{ShootingModel}!spreadAt100Meters@{spreadAt100Meters}}
+\index{spreadAt100Meters@{spreadAt100Meters}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{spreadAt100Meters}{spreadAt100Meters}}
+{\footnotesize\ttfamily \label{class_shooting_model_a9f45ef82bca308c78b4ba9860eed016c} 
+double Shooting\+Model\+::spread\+At100\+Meters\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Окружность рассеивания на 100 метрах 
+
+\begin{DoxyWarning}{Предупреждения}
+Не используется 
+\end{DoxyWarning}
+\Hypertarget{class_shooting_model_aaf0ef015fe16153a59c357e8caa0d0fe}\index{ShootingModel@{ShootingModel}!spreadAt100Meters1MOA@{spreadAt100Meters1MOA}}
+\index{spreadAt100Meters1MOA@{spreadAt100Meters1MOA}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{spreadAt100Meters1MOA}{spreadAt100Meters1MOA}}
+{\footnotesize\ttfamily \label{class_shooting_model_aaf0ef015fe16153a59c357e8caa0d0fe} 
+double Shooting\+Model\+::spread\+At100\+Meters1\+MOA\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Окружность рассеивания на 100 метрах при 1 МОА 
+
+\begin{DoxyWarning}{Предупреждения}
+Не используется 
+\end{DoxyWarning}
+\Hypertarget{class_shooting_model_a40041b3aae204c6cb9964c57544dcb10}\index{ShootingModel@{ShootingModel}!tempDistanceToTarget@{tempDistanceToTarget}}
+\index{tempDistanceToTarget@{tempDistanceToTarget}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{tempDistanceToTarget}{tempDistanceToTarget}}
+{\footnotesize\ttfamily \label{class_shooting_model_a40041b3aae204c6cb9964c57544dcb10} 
+std\+::vector$<$double$>$ Shooting\+Model\+::temp\+Distance\+To\+Target\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Временный вектор с наклонной дальностью 
+
+Вектор хранит в себе данные о наклонной дальности на каждый выстрел, например, если выстрелов 25, то элементов вектора будет 25~\newline
+Сделано для того, чтобы не вычислять наклонную дальность на каждой итерации, которых минимум 1000 \Hypertarget{class_shooting_model_a50d3717b745334ff3f5e617b15a8b20a}\index{ShootingModel@{ShootingModel}!tempLeadPoint@{tempLeadPoint}}
+\index{tempLeadPoint@{tempLeadPoint}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{tempLeadPoint}{tempLeadPoint}}
+{\footnotesize\ttfamily \label{class_shooting_model_a50d3717b745334ff3f5e617b15a8b20a} 
+std\+::vector$<$glm\+::dvec3$>$ Shooting\+Model\+::temp\+Lead\+Point\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Временный вектор с точками упреждения 
+
+Вектор хранит в себе данные о точках упреждения на каждый выстрел, например, если выстрелов 25, то элементов вектора будет 25~\newline
+Сделано для того, чтобы не вычислять ТУ на каждой итерации, которых минимум 1000 \Hypertarget{class_shooting_model_a7f3afee375eaeb26b9aff5058836b767}\index{ShootingModel@{ShootingModel}!tempUavProjectionVector@{tempUavProjectionVector}}
+\index{tempUavProjectionVector@{tempUavProjectionVector}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{tempUavProjectionVector}{tempUavProjectionVector}}
+{\footnotesize\ttfamily \label{class_shooting_model_a7f3afee375eaeb26b9aff5058836b767} 
+std\+::vector$<$std\+::vector$<$\mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}}$>$ $>$ Shooting\+Model\+::temp\+Uav\+Projection\+Vector\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Временный вектор с данными проекций для оптимизации вычислений 
+
+Вектор хранит в себе данные о проекции БПЛА на каждый выстрел, например, если выстрелов 25, то элементов вектора будет 25~\newline
+Сделано для того, чтобы не выполнять проецирование БПЛА на каждой итерации, которых минимум 1000 \Hypertarget{class_shooting_model_a63c56e0fce5b43db231d1c8f7622fde3}\index{ShootingModel@{ShootingModel}!xAimingPoint@{xAimingPoint}}
+\index{xAimingPoint@{xAimingPoint}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{xAimingPoint}{xAimingPoint}}
+{\footnotesize\ttfamily \label{class_shooting_model_a63c56e0fce5b43db231d1c8f7622fde3} 
+double Shooting\+Model\+::x\+Aiming\+Point\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Координата (х) смещенной точки прицеливания 
+
+\begin{DoxyWarning}{Предупреждения}
+Не используется 
+\end{DoxyWarning}
+\Hypertarget{class_shooting_model_a67f9c074d1049b91f9cb8670e25f393b}\index{ShootingModel@{ShootingModel}!yAimingPoint@{yAimingPoint}}
+\index{yAimingPoint@{yAimingPoint}!ShootingModel@{ShootingModel}}
+\doxysubsubsection{\texorpdfstring{yAimingPoint}{yAimingPoint}}
+{\footnotesize\ttfamily \label{class_shooting_model_a67f9c074d1049b91f9cb8670e25f393b} 
+double Shooting\+Model\+::y\+Aiming\+Point\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Координата (y) смещенной точки прицеливания 
+
+\begin{DoxyWarning}{Предупреждения}
+Не используется 
+\end{DoxyWarning}
+
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/\+Projects/\+EOCE/include/\+Calculations/Shooting\+Model.\+h\end{DoxyCompactItemize}

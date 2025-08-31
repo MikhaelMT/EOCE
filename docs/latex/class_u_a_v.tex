@@ -1,0 +1,279 @@
+\doxysection{Класс UAV}
+\hypertarget{class_u_a_v}{}\label{class_u_a_v}\index{UAV@{UAV}}
+
+
+Класс БПЛА  
+
+
+
+
+{\ttfamily \#include $<$UAV.\+h$>$}
+
+
+
+Граф связей класса UAV\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=550pt]{class_u_a_v__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_u_a_v_acdca41de257754750cbd9fcd21d6b199}\label{class_u_a_v_acdca41de257754750cbd9fcd21d6b199} 
+void {\bfseries Set\+Id} (int id)
+\item 
+\Hypertarget{class_u_a_v_a1e836093fc93e6b802eb409a9cc4bc62}\label{class_u_a_v_a1e836093fc93e6b802eb409a9cc4bc62} 
+int const \& {\bfseries Get\+Id} () const
+\item 
+\Hypertarget{class_u_a_v_a35ee218c003362263cd848042531f4c7}\label{class_u_a_v_a35ee218c003362263cd848042531f4c7} 
+void {\bfseries Set\+Name} (std\+::string name)
+\item 
+\Hypertarget{class_u_a_v_a86f4f39a2d6357f958b4429759bd4999}\label{class_u_a_v_a86f4f39a2d6357f958b4429759bd4999} 
+std\+::string const \& {\bfseries Get\+Name} () const
+\item 
+\Hypertarget{class_u_a_v_aab14f9fd70582206d517ae42e63caf03}\label{class_u_a_v_aab14f9fd70582206d517ae42e63caf03} 
+void {\bfseries Set\+Max\+Speed} (double max\+Speed)
+\item 
+\Hypertarget{class_u_a_v_ace455f0ff389ed480b292677ce954f94}\label{class_u_a_v_ace455f0ff389ed480b292677ce954f94} 
+double const \& {\bfseries Get\+Max\+Speed} () const
+\item 
+\Hypertarget{class_u_a_v_a61f6488850d10b83c6aba52cc8534b94}\label{class_u_a_v_a61f6488850d10b83c6aba52cc8534b94} 
+void {\bfseries Set\+Acceleration} (double acceleration)
+\item 
+\Hypertarget{class_u_a_v_ad92504cbef45c9b6ac515fdfff97d721}\label{class_u_a_v_ad92504cbef45c9b6ac515fdfff97d721} 
+double const \& {\bfseries Get\+Acceleration} () const
+\item 
+\Hypertarget{class_u_a_v_a6ec46d3d62c2039c3b5c6484a463b1c4}\label{class_u_a_v_a6ec46d3d62c2039c3b5c6484a463b1c4} 
+void {\bfseries Set\+Mass} (double mass)
+\item 
+\Hypertarget{class_u_a_v_a7dbb5c2410fc2a70ff7a41e3fc8ca7da}\label{class_u_a_v_a7dbb5c2410fc2a70ff7a41e3fc8ca7da} 
+double const \& {\bfseries Get\+Mass} () const
+\item 
+\Hypertarget{class_u_a_v_a8a2f8da3c7bb93e9b9541b4bf122135b}\label{class_u_a_v_a8a2f8da3c7bb93e9b9541b4bf122135b} 
+void {\bfseries Set\+Pitching\+Moment} (double pitching\+Moment)
+\item 
+\Hypertarget{class_u_a_v_aba14c00975c661666304e56e08403214}\label{class_u_a_v_aba14c00975c661666304e56e08403214} 
+double const \& {\bfseries Get\+Pitching\+Moment} () const
+\item 
+\Hypertarget{class_u_a_v_a8ee21a2621bc89d0c1d96d032f2f72b9}\label{class_u_a_v_a8ee21a2621bc89d0c1d96d032f2f72b9} 
+void {\bfseries Set\+Yaw\+Moment} (double yaw\+Moment)
+\item 
+\Hypertarget{class_u_a_v_a028f87fbdb33bd7a703dd5bcabb1240b}\label{class_u_a_v_a028f87fbdb33bd7a703dd5bcabb1240b} 
+double const \& {\bfseries Get\+Yaw\+Moment} () const
+\item 
+\Hypertarget{class_u_a_v_a9e8fd244a7841676b04a09637e390902}\label{class_u_a_v_a9e8fd244a7841676b04a09637e390902} 
+void {\bfseries Set\+Roll\+Moment} (double roll\+Moment)
+\item 
+\Hypertarget{class_u_a_v_a3486f0de5ebbb4dcb386d917fc6644c2}\label{class_u_a_v_a3486f0de5ebbb4dcb386d917fc6644c2} 
+double const \& {\bfseries Get\+Roll\+Moment} () const
+\item 
+\Hypertarget{class_u_a_v_a849476a31b3e829696594c195b5819d5}\label{class_u_a_v_a849476a31b3e829696594c195b5819d5} 
+void {\bfseries Set\+World\+Position} ()
+\begin{DoxyCompactList}\small\item\em Метод для переноса центра геометрии на координату 0, 0, 0. \end{DoxyCompactList}\item 
+\Hypertarget{class_u_a_v_a093d36e1fc37f21e911a78923609877f}\label{class_u_a_v_a093d36e1fc37f21e911a78923609877f} 
+void {\bfseries Set\+World\+Position} (glm\+::dvec3 world\+Position)
+\begin{DoxyCompactList}\small\item\em Метод для переноса центра геометрии на координату world\+Position. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_u_a_v_a572832707e45e6ecfa5bce82f8faa98d}{Set\+Geometry\+Properties}} ()
+\begin{DoxyCompactList}\small\item\em Считывает данные геометрии с файла .stl. \end{DoxyCompactList}\item 
+\Hypertarget{class_u_a_v_a9366430d9bd3a758d0bf9417b9b480e3}\label{class_u_a_v_a9366430d9bd3a758d0bf9417b9b480e3} 
+void {\bfseries Rotate\+Geometry} (glm\+::dmat4 rotation\+Matrix)
+\begin{DoxyCompactList}\small\item\em Метод для поворота геометрии на заданную матрицу \end{DoxyCompactList}\item 
+\Hypertarget{class_u_a_v_a513fb80e00cf7fc7f8b1e21427e46256}\label{class_u_a_v_a513fb80e00cf7fc7f8b1e21427e46256} 
+void {\bfseries Rotate\+Geometry} (glm\+::dvec3 euler\+Angles, \mbox{\hyperlink{class_transform_a9de551dc5a76402c19c21281fb4ebb4a}{Transform\+::\+Space}} space=Transform\+::\+Space\+::\+Self)
+\begin{DoxyCompactList}\small\item\em Не реализовано \end{DoxyCompactList}\item 
+\Hypertarget{class_u_a_v_a576b3b2a34b0164807c87fcfa99076e0}\label{class_u_a_v_a576b3b2a34b0164807c87fcfa99076e0} 
+void {\bfseries Rotate\+Geometry} (glm\+::dvec3 axis, double angle, \mbox{\hyperlink{class_transform_a9de551dc5a76402c19c21281fb4ebb4a}{Transform\+::\+Space}} space=Transform\+::\+Space\+::\+Self)
+\begin{DoxyCompactList}\small\item\em Не реализовано \end{DoxyCompactList}\item 
+\Hypertarget{class_u_a_v_a298769d8e7ee518886048fda97f60968}\label{class_u_a_v_a298769d8e7ee518886048fda97f60968} 
+void {\bfseries Rotate\+Geometry} (glm\+::dvec4 quaternion)
+\begin{DoxyCompactList}\small\item\em Не реализовано \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_u_a_v_ab6089e2098eee64f97ad4cf5fdfca4d1}{Set\+File\+Name}} (std\+::string uav\+File\+Name)
+\begin{DoxyCompactList}\small\item\em Метод для задания имени файла \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ \mbox{\hyperlink{class_u_a_v_a4f4bb1aad06824d03ecd0e31b1ac99ac}{Get\+Uav\+Local\+Object\+Geometry}} ()
+\begin{DoxyCompactList}\small\item\em Метод получения точек геометрии БПЛА относительно геометрического центра. \end{DoxyCompactList}\item 
+\Hypertarget{class_u_a_v_aa5d96269b13e59cdcde5fcd8857226c7}\label{class_u_a_v_aa5d96269b13e59cdcde5fcd8857226c7} 
+void {\bfseries Update\+Geometry} ()
+\begin{DoxyCompactList}\small\item\em Метод перевода координат геометрии из uav\+Local\+Object\+Geometry в uav\+World\+Object\+Geometry\+Properties. \end{DoxyCompactList}\item 
+std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ \mbox{\hyperlink{class_u_a_v_ac08dcbc1b2e61ca9f902e254a9498ca9}{Get\+Uav\+Projection\+Object\+Geometry\+Properties}} ()
+\begin{DoxyCompactList}\small\item\em Геттер для получения данных о спроецированной геометрии \end{DoxyCompactList}\item 
+\Hypertarget{class_u_a_v_a7cf3fcc5ae0670004bf571c4a321fd9d}\label{class_u_a_v_a7cf3fcc5ae0670004bf571c4a321fd9d} 
+\mbox{\hyperlink{class_transform}{Transform}} const \& {\bfseries Get\+Transform} () const
+\item 
+void \mbox{\hyperlink{class_u_a_v_a1cc2082dffb89bc895e96167086c9f86}{Projection\+On\+Position}} (glm\+::dvec3 \&view\+Position, glm\+::dvec3 \&lead\+Point)
+\begin{DoxyCompactList}\small\item\em Метод проецирования мировых координат геометрии на плоскость \end{DoxyCompactList}\item 
+\Hypertarget{class_u_a_v_a87f88abeb5c38ced41494029dc9217db}\label{class_u_a_v_a87f88abeb5c38ced41494029dc9217db} 
+void {\bfseries Debug\+Display} ()
+\begin{DoxyCompactList}\small\item\em Временная функция для отладки точек проекции \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые атрибуты}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_u_a_v_a17b99517fba065a336a05c51b1308e58}\label{class_u_a_v_a17b99517fba065a336a05c51b1308e58} 
+\mbox{\hyperlink{class_transform}{Transform}} {\bfseries transform}
+\begin{DoxyCompactList}\small\item\em Параметр для взаимодействия с геометрией, поворотами, скоростью и т.\+д. \end{DoxyCompactList}\item 
+\Hypertarget{class_u_a_v_a235009558191858a6d84670e0c1021b6}\label{class_u_a_v_a235009558191858a6d84670e0c1021b6} 
+glm\+::dvec3 {\bfseries projected\+Lead\+Point}
+\begin{DoxyCompactList}\small\item\em Точка упреждения спроецированная на картинную плоскость \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Защищенные данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_u_a_v_ac1af50d8e262af3661de1e5b850afd68}\label{class_u_a_v_ac1af50d8e262af3661de1e5b850afd68} 
+double {\bfseries take\+Off\+Weight}
+\item 
+\Hypertarget{class_u_a_v_aaed04ff204b2bffd695af12e289b3ce6}\label{class_u_a_v_aaed04ff204b2bffd695af12e289b3ce6} 
+double {\bfseries flight\+Height}
+\item 
+\Hypertarget{class_u_a_v_a593e2a05e2e3b43071213048614890fd}\label{class_u_a_v_a593e2a05e2e3b43071213048614890fd} 
+double {\bfseries flight\+Velocity}
+\item 
+\Hypertarget{class_u_a_v_a0d207620661a29b10c862b99279145b9}\label{class_u_a_v_a0d207620661a29b10c862b99279145b9} 
+double {\bfseries wingspan}
+\item 
+\Hypertarget{class_u_a_v_a22ef26a821065186d54ae18cc8ebb41f}\label{class_u_a_v_a22ef26a821065186d54ae18cc8ebb41f} 
+double {\bfseries uav\+Height}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_u_a_v_a07b93896de5b905d1bf97f36fec457e1}\label{class_u_a_v_a07b93896de5b905d1bf97f36fec457e1} 
+{\footnotesize template$<$class Archive $>$ }\\void {\bfseries serialize} (Archive \&archive)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_u_a_v_ab9c2b237a4b610712b43770047e5c4a1}\label{class_u_a_v_ab9c2b237a4b610712b43770047e5c4a1} 
+int {\bfseries id}
+\item 
+\Hypertarget{class_u_a_v_a7c5232b8f47d25c88d06025b38c3a339}\label{class_u_a_v_a7c5232b8f47d25c88d06025b38c3a339} 
+std\+::string {\bfseries name}
+\item 
+\Hypertarget{class_u_a_v_a7cf55c29e0d3a73c4927d5ffdb500f3f}\label{class_u_a_v_a7cf55c29e0d3a73c4927d5ffdb500f3f} 
+double {\bfseries max\+Speed}
+\item 
+\Hypertarget{class_u_a_v_a7566a4e2d1bf98c8c3106c884fd4dce7}\label{class_u_a_v_a7566a4e2d1bf98c8c3106c884fd4dce7} 
+double {\bfseries acceleration}
+\item 
+\Hypertarget{class_u_a_v_a67f863786b7b33362dbd469025e2f44d}\label{class_u_a_v_a67f863786b7b33362dbd469025e2f44d} 
+double {\bfseries mass}
+\item 
+\Hypertarget{class_u_a_v_aa87cc6a8b2fa9c8ba54cc8a6f2980e5b}\label{class_u_a_v_aa87cc6a8b2fa9c8ba54cc8a6f2980e5b} 
+double {\bfseries pitching\+Moment}
+\item 
+\Hypertarget{class_u_a_v_a4213b4bfc838f799a09daddbea1a8e05}\label{class_u_a_v_a4213b4bfc838f799a09daddbea1a8e05} 
+double {\bfseries yaw\+Moment}
+\item 
+\Hypertarget{class_u_a_v_a2c443b2cd608c6d6ed3e8c3f6050764d}\label{class_u_a_v_a2c443b2cd608c6d6ed3e8c3f6050764d} 
+double {\bfseries roll\+Moment}
+\item 
+\Hypertarget{class_u_a_v_a8695cda0b2a937317f77d5a8d74158a2}\label{class_u_a_v_a8695cda0b2a937317f77d5a8d74158a2} 
+std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ {\bfseries uav\+Local\+Object\+Geometry\+Properties}
+\item 
+\Hypertarget{class_u_a_v_a983d0f37f53cc9f241f668e13d15c934}\label{class_u_a_v_a983d0f37f53cc9f241f668e13d15c934} 
+glm\+::dvec3 {\bfseries x\+Axis}
+\item 
+\Hypertarget{class_u_a_v_ab8b88a6de62b7c475c82e8de6053c830}\label{class_u_a_v_ab8b88a6de62b7c475c82e8de6053c830} 
+glm\+::dvec3 {\bfseries y\+Axis}
+\item 
+\Hypertarget{class_u_a_v_a59ef7efffa352fdd0071bff7f271207e}\label{class_u_a_v_a59ef7efffa352fdd0071bff7f271207e} 
+glm\+::dvec3 {\bfseries z\+Axis}
+\item 
+\Hypertarget{class_u_a_v_a4d2ecac6db45d00505ffc7a407433da1}\label{class_u_a_v_a4d2ecac6db45d00505ffc7a407433da1} 
+glm\+::dvec3 {\bfseries x\+Axis\+On\+Projection}
+\item 
+\Hypertarget{class_u_a_v_a10f554e2f1e45fe17f57e5aa1433ef86}\label{class_u_a_v_a10f554e2f1e45fe17f57e5aa1433ef86} 
+glm\+::dvec3 {\bfseries y\+Axis\+On\+Projection}
+\item 
+\Hypertarget{class_u_a_v_a0000f190eaeb28926adf46d0d3963caf}\label{class_u_a_v_a0000f190eaeb28926adf46d0d3963caf} 
+glm\+::dvec3 {\bfseries z\+Axis\+On\+Projection}
+\item 
+\Hypertarget{class_u_a_v_af016e6c620baa0a466090e4c667cfe40}\label{class_u_a_v_af016e6c620baa0a466090e4c667cfe40} 
+std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ {\bfseries uav\+World\+Object\+Geometry\+Properties}
+\item 
+\Hypertarget{class_u_a_v_abc1a1b89cb5c4dd07e848d0a00f5613a}\label{class_u_a_v_abc1a1b89cb5c4dd07e848d0a00f5613a} 
+std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ {\bfseries uav\+Projection\+Object\+Geometry\+Properties}
+\item 
+\Hypertarget{class_u_a_v_a38c92183c487aa197469bc76b7d7b975}\label{class_u_a_v_a38c92183c487aa197469bc76b7d7b975} 
+glm\+::dvec3 {\bfseries uav\+Projected\+Center}
+\item 
+\Hypertarget{class_u_a_v_a764b76deef981029f19c090ce4a08aaf}\label{class_u_a_v_a764b76deef981029f19c090ce4a08aaf} 
+std\+::string {\bfseries uav\+File\+Name}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс БПЛА 
+
+\doxysubsection{Методы}
+\Hypertarget{class_u_a_v_a4f4bb1aad06824d03ecd0e31b1ac99ac}\index{UAV@{UAV}!GetUavLocalObjectGeometry@{GetUavLocalObjectGeometry}}
+\index{GetUavLocalObjectGeometry@{GetUavLocalObjectGeometry}!UAV@{UAV}}
+\doxysubsubsection{\texorpdfstring{GetUavLocalObjectGeometry()}{GetUavLocalObjectGeometry()}}
+{\footnotesize\ttfamily \label{class_u_a_v_a4f4bb1aad06824d03ecd0e31b1ac99ac} 
+std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ UAV\+::\+Get\+Uav\+Local\+Object\+Geometry (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Метод получения точек геометрии БПЛА относительно геометрического центра. 
+
+Начало координат лежит в геометрическом центре БПЛА (центр масс)~\newline
+Ось Z направлена вдоль продольной оси(оси фюзеляжа), так, чтобы нос БПЛА смотрел в направлении -\/Z \Hypertarget{class_u_a_v_ac08dcbc1b2e61ca9f902e254a9498ca9}\index{UAV@{UAV}!GetUavProjectionObjectGeometryProperties@{GetUavProjectionObjectGeometryProperties}}
+\index{GetUavProjectionObjectGeometryProperties@{GetUavProjectionObjectGeometryProperties}!UAV@{UAV}}
+\doxysubsubsection{\texorpdfstring{GetUavProjectionObjectGeometryProperties()}{GetUavProjectionObjectGeometryProperties()}}
+{\footnotesize\ttfamily \label{class_u_a_v_ac08dcbc1b2e61ca9f902e254a9498ca9} 
+std\+::vector$<$ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Object\+Geometry\+::\+Triangle}} $>$ UAV\+::\+Get\+Uav\+Projection\+Object\+Geometry\+Properties (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Геттер для получения данных о спроецированной геометрии 
+
+\begin{DoxyWarning}{Предупреждения}
+Перед вызовом необходимо выполнить Projection\+On\+Position 
+\end{DoxyWarning}
+\Hypertarget{class_u_a_v_a1cc2082dffb89bc895e96167086c9f86}\index{UAV@{UAV}!ProjectionOnPosition@{ProjectionOnPosition}}
+\index{ProjectionOnPosition@{ProjectionOnPosition}!UAV@{UAV}}
+\doxysubsubsection{\texorpdfstring{ProjectionOnPosition()}{ProjectionOnPosition()}}
+{\footnotesize\ttfamily \label{class_u_a_v_a1cc2082dffb89bc895e96167086c9f86} 
+void UAV\+::\+Projection\+On\+Position (\begin{DoxyParamCaption}\item[{glm\+::dvec3 \&}]{view\+Position}{, }\item[{glm\+::dvec3 \&}]{lead\+Point}{}\end{DoxyParamCaption})}
+
+
+
+Метод проецирования мировых координат геометрии на плоскость 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em view\+Position} & Координата точки лежащей на плоскости (картинной плоскости), в качестве параметра используются координаты комплекса поражения \\
+\hline
+{\em lead\+Point} & Координата точки упреждения, в данном методе является нормалью плоскости\\
+\hline
+\end{DoxyParams}
+Метод записывает данные о координатах спроецированной геометрии на 2D плоскость (XY оси) \Hypertarget{class_u_a_v_ab6089e2098eee64f97ad4cf5fdfca4d1}\index{UAV@{UAV}!SetFileName@{SetFileName}}
+\index{SetFileName@{SetFileName}!UAV@{UAV}}
+\doxysubsubsection{\texorpdfstring{SetFileName()}{SetFileName()}}
+{\footnotesize\ttfamily \label{class_u_a_v_ab6089e2098eee64f97ad4cf5fdfca4d1} 
+void UAV\+::\+Set\+File\+Name (\begin{DoxyParamCaption}\item[{std\+::string}]{uav\+File\+Name}{}\end{DoxyParamCaption})}
+
+
+
+Метод для задания имени файла 
+
+\begin{DoxyWarning}{Предупреждения}
+Обязателен перед вызовом функции Set\+Geometry\+Properties 
+\end{DoxyWarning}
+\Hypertarget{class_u_a_v_a572832707e45e6ecfa5bce82f8faa98d}\index{UAV@{UAV}!SetGeometryProperties@{SetGeometryProperties}}
+\index{SetGeometryProperties@{SetGeometryProperties}!UAV@{UAV}}
+\doxysubsubsection{\texorpdfstring{SetGeometryProperties()}{SetGeometryProperties()}}
+{\footnotesize\ttfamily \label{class_u_a_v_a572832707e45e6ecfa5bce82f8faa98d} 
+void UAV\+::\+Set\+Geometry\+Properties (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Считывает данные геометрии с файла .stl. 
+
+\begin{DoxyWarning}{Предупреждения}
+Перед вызовом, необходимо указать название файла при помощи Set\+File\+Name 
+\end{DoxyWarning}
+
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/\+Projects/\+EOCE/include/\+UAV/UAV.\+h\end{DoxyCompactItemize}

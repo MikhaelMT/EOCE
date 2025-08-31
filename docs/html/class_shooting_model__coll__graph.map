@@ -1,0 +1,5 @@
+<map id="ShootingModel" name="ShootingModel">
+<area shape="rect" id="Node000001" title="Класс стрелкового модуля" alt="" coords="5,160,239,1152"/>
+<area shape="rect" id="Node000002" href="$class_utilities.html" title=" " alt="" coords="85,5,160,96"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="125,96,125,143,120,143,120,96"/>
+</map>

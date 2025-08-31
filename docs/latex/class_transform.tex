@@ -1,0 +1,102 @@
+\doxysection{Класс Transform}
+\hypertarget{class_transform}{}\label{class_transform}\index{Transform@{Transform}}
+
+
+Класс хранящий информацию о геометрических параметрах объекта  
+
+
+
+
+{\ttfamily \#include $<$Transform.\+h$>$}
+
+
+
+Граф связей класса Transform\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=172pt]{class_transform__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые типы}
+\begin{DoxyCompactItemize}
+\item 
+enum class \mbox{\hyperlink{class_transform_a9de551dc5a76402c19c21281fb4ebb4a}{Space}} \{ {\bfseries Worlds}
+, {\bfseries Self}
+ \}
+\begin{DoxyCompactList}\small\item\em Система координат \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_transform_a50a0bc96b2c403ba37cfcc5abb8289fa}\label{class_transform_a50a0bc96b2c403ba37cfcc5abb8289fa} 
+void {\bfseries Rotation\+To\+Quat} (double angle\+Degrees, const glm\+::dvec3 rotation\+Axis)
+\begin{DoxyCompactList}\small\item\em Функция преобразования угла поворота в кватернион \end{DoxyCompactList}\item 
+\Hypertarget{class_transform_a7c8b138267419c239ce245b3915afc9b}\label{class_transform_a7c8b138267419c239ce245b3915afc9b} 
+void {\bfseries Reset\+Rotation} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые атрибуты}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_transform_a627f085281435adc85d74ffbd4a499c6}\label{class_transform_a627f085281435adc85d74ffbd4a499c6} 
+glm\+::dvec3 {\bfseries linear\+Velocity} = glm\+::dvec3(0.\+0, 0.\+0, 0.\+0)
+\begin{DoxyCompactList}\small\item\em Вектор скорости, магнитуда которого в м/с \end{DoxyCompactList}\item 
+\Hypertarget{class_transform_aecfee605af55e0c6e555b5fdfd4f488a}\label{class_transform_aecfee605af55e0c6e555b5fdfd4f488a} 
+glm\+::dvec3 {\bfseries position} = glm\+::dvec3(0.\+0, 0.\+0, 0.\+0)
+\begin{DoxyCompactList}\small\item\em Позиция в глобальной системе координат \end{DoxyCompactList}\item 
+glm\+::dvec3 \mbox{\hyperlink{class_transform_a2a59ee36e01914c88e62cc02f783c63c}{euler\+Angles}} = glm\+::vec3(0.\+0, 0.\+0, 0.\+0)
+\item 
+\Hypertarget{class_transform_ac225e73cb3b384f1e09552226b879cd6}\label{class_transform_ac225e73cb3b384f1e09552226b879cd6} 
+glm\+::dvec3 {\bfseries local\+AxisX} = glm\+::vec3(1.\+0, 0.\+0, 0.\+0)
+\item 
+\Hypertarget{class_transform_affb66a93f84d25bec535d644e18c5bbe}\label{class_transform_affb66a93f84d25bec535d644e18c5bbe} 
+glm\+::dvec3 {\bfseries local\+AxisY} = glm\+::vec3(0.\+0, 1.\+0, 0.\+0)
+\item 
+\Hypertarget{class_transform_af69d18df2d6ff675db54b00c831c2d04}\label{class_transform_af69d18df2d6ff675db54b00c831c2d04} 
+glm\+::dvec3 {\bfseries local\+AxisZ} = glm\+::vec3(0.\+0, 0.\+0, 1.\+0)
+\item 
+\Hypertarget{class_transform_a5eda6d35cb09f8fd98ca8fede015e234}\label{class_transform_a5eda6d35cb09f8fd98ca8fede015e234} 
+glm\+::dquat {\bfseries quaternion} = glm\+::dquat(1.\+0,0.\+0,0.\+0,0.\+0)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_transform_a132c6c9b4191ea02e3285a164500bd4d}\label{class_transform_a132c6c9b4191ea02e3285a164500bd4d} 
+void {\bfseries rotate\+Local\+Axis} ()
+\begin{DoxyCompactList}\small\item\em Функция вращения локальных осей \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс хранящий информацию о геометрических параметрах объекта 
+
+\doxysubsection{Перечисления}
+\Hypertarget{class_transform_a9de551dc5a76402c19c21281fb4ebb4a}\index{Transform@{Transform}!Space@{Space}}
+\index{Space@{Space}!Transform@{Transform}}
+\doxysubsubsection{\texorpdfstring{Space}{Space}}
+{\footnotesize\ttfamily \label{class_transform_a9de551dc5a76402c19c21281fb4ebb4a} 
+enum class \mbox{\hyperlink{class_transform_a9de551dc5a76402c19c21281fb4ebb4a}{Transform\+::\+Space}}\hspace{0.3cm}{\ttfamily [strong]}}
+
+
+
+Система координат 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em Worlds} & Мировая система координат \\
+\hline
+{\em Self} & Локальная система координат \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{class_transform_a2a59ee36e01914c88e62cc02f783c63c}\index{Transform@{Transform}!eulerAngles@{eulerAngles}}
+\index{eulerAngles@{eulerAngles}!Transform@{Transform}}
+\doxysubsubsection{\texorpdfstring{eulerAngles}{eulerAngles}}
+{\footnotesize\ttfamily \label{class_transform_a2a59ee36e01914c88e62cc02f783c63c} 
+glm\+::dvec3 Transform\+::euler\+Angles = glm\+::vec3(0.\+0, 0.\+0, 0.\+0)}
+
+Углы поворота в евклидовом 3-\/х мерном пространстве Используется порядок ZXY вращения? 
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/\+Projects/\+EOCE/include/\+Core/Transform.\+h\end{DoxyCompactItemize}

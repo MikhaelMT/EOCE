@@ -1,0 +1,91 @@
+\doxysection{Shooting\+Model.\+h}
+\hypertarget{_shooting_model_8h_source}{}\label{_shooting_model_8h_source}\index{D:/Projects/EOCE/include/Calculations/ShootingModel.h@{D:/Projects/EOCE/include/Calculations/ShootingModel.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}UAV.h"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}ADSystem.h"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}Ammo.h"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}Utilities.h"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_shooting_model}{ShootingModel}}\ \{}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00012\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_shooting_model_aa4dffbc4added8fb02840e13046f7b2e}{StartCalculations}}(\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeaponSystem}}\ weaponSystem,\ \mbox{\hyperlink{class_u_a_v}{UAV}}\ uav,\ \textcolor{keywordtype}{size\_t}\ burstLength,\ \textcolor{keywordtype}{int}\ aimingPoint,\ \textcolor{keywordtype}{size\_t}\ simulationCount);}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_shooting_model_a9ba8a1e21172f785fedb52037ba76f7a}{StartCalculationsMultipleBarrels}}\ (\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeaponSystem}}\ weaponSystem,\ \mbox{\hyperlink{class_u_a_v}{UAV}}\ uav,\ \textcolor{keywordtype}{size\_t}\ burstLength,\ \textcolor{keywordtype}{int}\ aimingPoint,\ \textcolor{keywordtype}{size\_t}\ simulationCount,\ \textcolor{keywordtype}{size\_t}\ barrelCount);}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00045\ \ \ \ \ glm::dvec2\ \mbox{\hyperlink{class_shooting_model_abc635a9ffe093b08113aa63d51871888}{FindHitPoint}}(glm::dvec2\ aimingPoint,\ glm::dvec2\ distanceErrorPoint,\ \textcolor{keywordtype}{double}\ distanceOfTarget,\ \textcolor{keyword}{const}\ std::map<double,\ MeasuresOfDispersion>\&\ measuresOfDispersionMap);}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00054\ \ \ \ \ std::map\ <double,\ std::pair<double,\ double>>\ \mbox{\hyperlink{class_shooting_model_a0a5a33696f53fb3031baef130913ec8d}{FindHitPoint100M3D}}(glm::dvec2\ aimingPoint,\ \textcolor{keyword}{const}\ std::map<double,\ MeasuresOfDispersion>\&\ measuresOfDispersionMap);}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00058\ \ \ \ \ std::pair\ <double,\ double>\ \mbox{\hyperlink{class_shooting_model_a62bdbaa39495a2b96dbdd5c53a0a03b0}{FindHitPointAngles3D}}(std::map\ <\textcolor{keywordtype}{double},\ std::pair<double,\ double>>\ hitPoint100M3D);}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_shooting_model_ad50488a26f6fdca805e0733bf4b0e7e3}{IsHitRegistration2D}}(std::vector<ObjectGeometry::Triangle>\&\ uavProjection,\ glm::dvec2\&\ hitPoint);}
+\DoxyCodeLine{00065\ }
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_shooting_model_aedb1ea1903de6eb7f7ef5392bb94c7a2}{IsHitRegistration2D}}(std::vector<ObjectGeometry::Triangle>\&\ uavProjection,\ std::vector<glm::dvec2>\&\ hitPoint);}
+\DoxyCodeLine{00072\ }
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_shooting_model_acc2bcfe977f31980394ea70d52359277}{SetStartBurstTime}}(\textcolor{keywordtype}{double}\ startTime);}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00077\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a7bdf37422e498f1f9de45cf1871fcb72}{GetResult}}();}
+\DoxyCodeLine{00078\ \ \ \ \ \textcolor{keywordtype}{double}\ GetFlightTime();}
+\DoxyCodeLine{00079\ \ \ \ \ glm::dvec3\ GetLeadPoint();}
+\DoxyCodeLine{00084\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a82a8a1b29570146e287277f7142c5e04}{GetEndBurstTime}}(\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeaponSystem}}\ weaponSystem,\ \textcolor{keywordtype}{size\_t}\ burstLength);}
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00091\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_shooting_model_a887f5b5ad1dfdbb8327b8023405771e8}{ResultsToCsv}}(std::map<size\_t,\ double>\ resultsMap);}
+\DoxyCodeLine{00092\ }
+\DoxyCodeLine{00094\ \ \ \ \ glm::dvec3\ \mbox{\hyperlink{class_shooting_model_a970b24ed47097ca0c9e544ad208e34bc}{lastUavPosition}}\ =\ glm::dvec3(0.0,0.0,0.0);}
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00096\ \ \ \ \ \textcolor{comment}{//Тест\ методов\ из\ private}}
+\DoxyCodeLine{00097\ \ \ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{class\ }TestDistanceOfTargetProjectionXZ;}
+\DoxyCodeLine{00098\ \ \ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{class\ }TestPointInTriangle;}
+\DoxyCodeLine{00099\ \ \ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{class\ }TestFindHitPoint;}
+\DoxyCodeLine{00100\ \ \ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{class\ }TestFindHitPoint100M;}
+\DoxyCodeLine{00101\ }
+\DoxyCodeLine{00102\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00104\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a1b9b53f17c9e5a794cacfcaf5ff85973}{Sign}}(glm::dvec3\ p1,\ glm::dvec3\ p2,\ glm::dvec3\ p3);}
+\DoxyCodeLine{00105\ }
+\DoxyCodeLine{00113\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{class_shooting_model_a7ae7dd019ddeb980d8b37c1ca603cae1}{PointInTriangle}}(glm::dvec3\ hitPoint,\ glm::dvec3\ p1,\ glm::dvec3\ p2,\ glm::dvec3\ p3);}
+\DoxyCodeLine{00114\ }
+\DoxyCodeLine{00122\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a6aec8d4289abeec917a2d7e13e140601}{FindDistanceOfTargetProjectionXZ}}(glm::dvec3\ antiDroneSystemPosition,\ glm::dvec3\ targetPosition);}
+\DoxyCodeLine{00123\ }
+\DoxyCodeLine{00125\ \ \ \ \ glm::dvec3\ \mbox{\hyperlink{class_shooting_model_a13b4b96feed33bc858debe8f86ab522b}{leadPoint}};}
+\DoxyCodeLine{00127\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a85302da9757b2b6176857149cb114f21}{pi}}\ =\ 3.1415926535;}
+\DoxyCodeLine{00129\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_afeeea4cd109ef14e2bf61784baa43c50}{MOA}};}
+\DoxyCodeLine{00134\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a9f45ef82bca308c78b4ba9860eed016c}{spreadAt100Meters}};}
+\DoxyCodeLine{00139\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_aaf0ef015fe16153a59c357e8caa0d0fe}{spreadAt100Meters1MOA}};}
+\DoxyCodeLine{00144\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a63c56e0fce5b43db231d1c8f7622fde3}{xAimingPoint}};}
+\DoxyCodeLine{00149\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a67f9c074d1049b91f9cb8670e25f393b}{yAimingPoint}};}
+\DoxyCodeLine{00150\ }
+\DoxyCodeLine{00152\ \ \ \ \ std::vector<glm::dvec2>\ \mbox{\hyperlink{class_shooting_model_a7641ebcb947b301f07002b261d356802}{pointsOfImpact}};}
+\DoxyCodeLine{00153\ \ \ \ \ }
+\DoxyCodeLine{00158\ \ \ \ \ \mbox{\hyperlink{class_utilities}{Utilities}}\ \mbox{\hyperlink{class_shooting_model_aab825603dfa1ba8aed5e7ae325fca789}{interpol}};}
+\DoxyCodeLine{00159\ }
+\DoxyCodeLine{00161\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{class_shooting_model_a29fece456c5d9fa5904930f5085f75db}{hitCount}}=0;}
+\DoxyCodeLine{00163\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_ab511335e3a6a56d4474c95266bb71866}{hitsFrequency}};}
+\DoxyCodeLine{00165\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a05b7870393c5d639631b711adc24cbb3}{flightTime}}=0;}
+\DoxyCodeLine{00167\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a011d14d2ac291be6c94f78154c653110}{burstStartTime}}=0;}
+\DoxyCodeLine{00169\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a710d83d23dc8daf639b86667c8ba5da0}{burstEndTime}}=0;}
+\DoxyCodeLine{00170\ }
+\DoxyCodeLine{00176\ \ \ \ \ std::vector<std::vector<ObjectGeometry::Triangle>>\mbox{\hyperlink{class_shooting_model_a7f3afee375eaeb26b9aff5058836b767}{tempUavProjectionVector}};}
+\DoxyCodeLine{00177\ }
+\DoxyCodeLine{00183\ \ \ \ \ std::vector<glm::dvec3>\ \mbox{\hyperlink{class_shooting_model_a50d3717b745334ff3f5e617b15a8b20a}{tempLeadPoint}};}
+\DoxyCodeLine{00184\ }
+\DoxyCodeLine{00190\ \ \ \ \ std::vector<double>\ \mbox{\hyperlink{class_shooting_model_a40041b3aae204c6cb9964c57544dcb10}{tempDistanceToTarget}};}
+\DoxyCodeLine{00191\ }
+\DoxyCodeLine{00193\ \ \ \ \ std::vector<double>\ \mbox{\hyperlink{class_shooting_model_aaa6c608bf1ad8f882fcb2d7485c61525}{distance}};}
+\DoxyCodeLine{00195\ \ \ \ \ std::vector<double>\ \mbox{\hyperlink{class_shooting_model_aa3b2bb599cfd5bd9b13818afd8b8d79e}{dispersionHorizontal}};}
+\DoxyCodeLine{00197\ \ \ \ \ std::vector<double>\ \mbox{\hyperlink{class_shooting_model_ac6fa288caa27ba24a34854cf93c8aa69}{dispersionVertical}};}
+\DoxyCodeLine{00199\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_acaf91e8706696762f3a98eb54cc6abb3}{dispersionHorizontalForTargetDistance}};}
+\DoxyCodeLine{00201\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a82d636116943e4c7c1eda580c929a53b}{dispersionVerticalForTargetDistance}};}
+\DoxyCodeLine{00203\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a7479e9d9aaec396f7101adcf4839f28e}{sigmaX}};}
+\DoxyCodeLine{00205\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a7aa2a938cce5bb038be52c584b511c51}{sigmaY}};}
+\DoxyCodeLine{00207\ \ \ \ \ glm::dvec2\ \mbox{\hyperlink{class_shooting_model_a6f92d6390b4deff36e4a6db091deea37}{hitPointCoordinates}};}
+\DoxyCodeLine{00208\ }
+\DoxyCodeLine{00210\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_ab36d1f7f2e89280cf78b853d958f90ee}{dispersionHorizontal100M}};}
+\DoxyCodeLine{00212\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_shooting_model_a44da2444e61ba48b45efd9dd2813d948}{dispersionVertical100M}};}
+\DoxyCodeLine{00213\ \};}
+
+\end{DoxyCode}

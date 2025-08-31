@@ -1,0 +1,160 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.11.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CE: Исходный файл D:/Projects/EOCE/include/Core/InitialData.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">CE
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.11.0 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',false);
+  $(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){ initResizable(false); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_7a6499598ddcfcabe96e224cb4a6d834.html">Projects</a></li><li class="navelem"><a class="el" href="dir_76e16c9730f4af788c9d1f89ff25d26e.html">EOCE</a></li><li class="navelem"><a class="el" href="dir_b32c09c034a006b1133ede50754fde50.html">include</a></li><li class="navelem"><a class="el" href="dir_06debad976c3aa173678f86723f187fc.html">Core</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">InitialData.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;glm/glm.hpp&quot;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;set&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="foldopen" id="foldopen00009" data-start="{" data-end="};">
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="struct_initial_data.html">    9</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_initial_data.html">InitialData</a> {</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span> </div>
+<div class="foldopen" id="foldopen00011" data-start="{" data-end="};">
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="struct_initial_data_1_1_coordinates.html">   11</a></span>    <span class="keyword">struct </span><a class="code hl_struct" href="struct_initial_data_1_1_coordinates.html">Coordinates</a> {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="struct_initial_data_1_1_coordinates.html#aacac246f84205437aea2d05ec2223333">   13</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_initial_data_1_1_coordinates.html#aacac246f84205437aea2d05ec2223333">range</a>;</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="struct_initial_data_1_1_coordinates.html#a71de60468c4a06e7347dfbc9e770dd76">   15</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_initial_data_1_1_coordinates.html#a71de60468c4a06e7347dfbc9e770dd76">parameter</a>;</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="struct_initial_data_1_1_coordinates.html#ab0bf57ab828e168b3cacd35617b1fc79">   17</a></span>        <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_initial_data_1_1_coordinates.html#ab0bf57ab828e168b3cacd35617b1fc79">height</a>;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    };</div>
+</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="struct_initial_data.html#ab10675b0bf20d3191b4db978fd2e3f71">   20</a></span>    <span class="keywordtype">size_t</span> <a class="code hl_variable" href="struct_initial_data.html#ab10675b0bf20d3191b4db978fd2e3f71">simulationCount</a>;</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="struct_initial_data.html#ad9a8b5770e4ec2d440a023398c02c330">   23</a></span>    std::vector&lt;double&gt; <a class="code hl_variable" href="struct_initial_data.html#ad9a8b5770e4ec2d440a023398c02c330">slantRangeC</a>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="struct_initial_data.html#a971b8d08c8be68d7200ce9c970b18760">   26</a></span>    glm::dvec3 <a class="code hl_variable" href="struct_initial_data.html#a971b8d08c8be68d7200ce9c970b18760">normalizedVectorAngle</a>;</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="struct_initial_data.html#a297a3e5e6d1aca0dca1a69820bdd272e">   29</a></span>    std::vector&lt;Coordinates&gt; <a class="code hl_variable" href="struct_initial_data.html#a297a3e5e6d1aca0dca1a69820bdd272e">initVector</a>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span> </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="struct_initial_data.html#ac53d7ce714ef2d63080a74eb396b14fe">   32</a></span>    glm::dvec3 <a class="code hl_variable" href="struct_initial_data.html#ac53d7ce714ef2d63080a74eb396b14fe">linearVelocity</a>;</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno"><a class="line" href="struct_initial_data.html#aa5fe395d770bbfe6da93c36eafb0e8a1">   35</a></span>    <span class="keywordtype">size_t</span> <a class="code hl_variable" href="struct_initial_data.html#aa5fe395d770bbfe6da93c36eafb0e8a1">burstLength</a>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="struct_initial_data.html#a0b79733c11de5ae9aed08a075f83e79c">   39</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_initial_data.html#a0b79733c11de5ae9aed08a075f83e79c">workTime</a>;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno"><a class="line" href="struct_initial_data.html#a07f7c8c001ba35e458776f5060ea7b6c">   42</a></span>    <span class="keywordtype">size_t</span> <a class="code hl_variable" href="struct_initial_data.html#a07f7c8c001ba35e458776f5060ea7b6c">ammoCapacity</a>;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno"><a class="line" href="struct_initial_data.html#af1600d82a3d5a84f8937e6f9547998bd">   45</a></span>    <span class="keywordtype">size_t</span> <a class="code hl_variable" href="struct_initial_data.html#af1600d82a3d5a84f8937e6f9547998bd">aimPoint</a>;</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span> </div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordtype">size_t</span> GetBurstQuantity()<span class="keyword"> const </span>{ <span class="keywordflow">return</span> <a class="code hl_variable" href="struct_initial_data.html#a07f7c8c001ba35e458776f5060ea7b6c">ammoCapacity</a> / <a class="code hl_variable" href="struct_initial_data.html#aa5fe395d770bbfe6da93c36eafb0e8a1">burstLength</a>; }</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>};</div>
+</div>
+<div class="ttc" id="astruct_initial_data_1_1_coordinates_html"><div class="ttname"><a href="struct_initial_data_1_1_coordinates.html">InitialData::Coordinates</a></div><div class="ttdef"><b>Definition</b> InitialData.h:11</div></div>
+<div class="ttc" id="astruct_initial_data_1_1_coordinates_html_a71de60468c4a06e7347dfbc9e770dd76"><div class="ttname"><a href="struct_initial_data_1_1_coordinates.html#a71de60468c4a06e7347dfbc9e770dd76">InitialData::Coordinates::parameter</a></div><div class="ttdeci">double parameter</div><div class="ttdoc">Курсовой параметр</div><div class="ttdef"><b>Definition</b> InitialData.h:15</div></div>
+<div class="ttc" id="astruct_initial_data_1_1_coordinates_html_aacac246f84205437aea2d05ec2223333"><div class="ttname"><a href="struct_initial_data_1_1_coordinates.html#aacac246f84205437aea2d05ec2223333">InitialData::Coordinates::range</a></div><div class="ttdeci">double range</div><div class="ttdoc">Курсовая дальность</div><div class="ttdef"><b>Definition</b> InitialData.h:13</div></div>
+<div class="ttc" id="astruct_initial_data_1_1_coordinates_html_ab0bf57ab828e168b3cacd35617b1fc79"><div class="ttname"><a href="struct_initial_data_1_1_coordinates.html#ab0bf57ab828e168b3cacd35617b1fc79">InitialData::Coordinates::height</a></div><div class="ttdeci">double height</div><div class="ttdoc">Высота</div><div class="ttdef"><b>Definition</b> InitialData.h:17</div></div>
+<div class="ttc" id="astruct_initial_data_html"><div class="ttname"><a href="struct_initial_data.html">InitialData</a></div><div class="ttdoc">Структура исходных параметров для расчета</div><div class="ttdef"><b>Definition</b> InitialData.h:9</div></div>
+<div class="ttc" id="astruct_initial_data_html_a07f7c8c001ba35e458776f5060ea7b6c"><div class="ttname"><a href="struct_initial_data.html#a07f7c8c001ba35e458776f5060ea7b6c">InitialData::ammoCapacity</a></div><div class="ttdeci">size_t ammoCapacity</div><div class="ttdoc">Боезапас</div><div class="ttdef"><b>Definition</b> InitialData.h:42</div></div>
+<div class="ttc" id="astruct_initial_data_html_a0b79733c11de5ae9aed08a075f83e79c"><div class="ttname"><a href="struct_initial_data.html#a0b79733c11de5ae9aed08a075f83e79c">InitialData::workTime</a></div><div class="ttdeci">double workTime</div><div class="ttdef"><b>Definition</b> InitialData.h:39</div></div>
+<div class="ttc" id="astruct_initial_data_html_a297a3e5e6d1aca0dca1a69820bdd272e"><div class="ttname"><a href="struct_initial_data.html#a297a3e5e6d1aca0dca1a69820bdd272e">InitialData::initVector</a></div><div class="ttdeci">std::vector&lt; Coordinates &gt; initVector</div><div class="ttdoc">Вектор исходных данных, x, y, z.</div><div class="ttdef"><b>Definition</b> InitialData.h:29</div></div>
+<div class="ttc" id="astruct_initial_data_html_a971b8d08c8be68d7200ce9c970b18760"><div class="ttname"><a href="struct_initial_data.html#a971b8d08c8be68d7200ce9c970b18760">InitialData::normalizedVectorAngle</a></div><div class="ttdeci">glm::dvec3 normalizedVectorAngle</div><div class="ttdoc">Нормализованный вектор для определения угла &quot;обзора&quot; БПЛА (угла возвышения) (только для статичной цел...</div><div class="ttdef"><b>Definition</b> InitialData.h:26</div></div>
+<div class="ttc" id="astruct_initial_data_html_aa5fe395d770bbfe6da93c36eafb0e8a1"><div class="ttname"><a href="struct_initial_data.html#aa5fe395d770bbfe6da93c36eafb0e8a1">InitialData::burstLength</a></div><div class="ttdeci">size_t burstLength</div><div class="ttdoc">Длина очереди</div><div class="ttdef"><b>Definition</b> InitialData.h:35</div></div>
+<div class="ttc" id="astruct_initial_data_html_ab10675b0bf20d3191b4db978fd2e3f71"><div class="ttname"><a href="struct_initial_data.html#ab10675b0bf20d3191b4db978fd2e3f71">InitialData::simulationCount</a></div><div class="ttdeci">size_t simulationCount</div><div class="ttdoc">Число симуляций для одной длины очереди burstLength.</div><div class="ttdef"><b>Definition</b> InitialData.h:20</div></div>
+<div class="ttc" id="astruct_initial_data_html_ac53d7ce714ef2d63080a74eb396b14fe"><div class="ttname"><a href="struct_initial_data.html#ac53d7ce714ef2d63080a74eb396b14fe">InitialData::linearVelocity</a></div><div class="ttdeci">glm::dvec3 linearVelocity</div><div class="ttdoc">Вектор скорости</div><div class="ttdef"><b>Definition</b> InitialData.h:32</div></div>
+<div class="ttc" id="astruct_initial_data_html_ad9a8b5770e4ec2d440a023398c02c330"><div class="ttname"><a href="struct_initial_data.html#ad9a8b5770e4ec2d440a023398c02c330">InitialData::slantRangeC</a></div><div class="ttdeci">std::vector&lt; double &gt; slantRangeC</div><div class="ttdoc">Наклонная дальность (только для статичной цели)</div><div class="ttdef"><b>Definition</b> InitialData.h:23</div></div>
+<div class="ttc" id="astruct_initial_data_html_af1600d82a3d5a84f8937e6f9547998bd"><div class="ttname"><a href="struct_initial_data.html#af1600d82a3d5a84f8937e6f9547998bd">InitialData::aimPoint</a></div><div class="ttdeci">size_t aimPoint</div><div class="ttdoc">Номер для точки прицеливания</div><div class="ttdef"><b>Definition</b> InitialData.h:45</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.11.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

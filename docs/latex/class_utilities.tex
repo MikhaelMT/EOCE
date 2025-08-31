@@ -1,0 +1,61 @@
+\doxysection{Класс Utilities}
+\hypertarget{class_utilities}{}\label{class_utilities}\index{Utilities@{Utilities}}
+
+
+Граф связей класса Utilities\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=136pt]{class_utilities__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые типы}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_utilities_acc7bda873cf4518e9df9d9f04f36e918}\label{class_utilities_acc7bda873cf4518e9df9d9f04f36e918} 
+enum \mbox{\hyperlink{class_utilities_acc7bda873cf4518e9df9d9f04f36e918}{Polynomial\+Degree}} \{ {\bfseries three} = 3
+, {\bfseries four} = 4
+ \}
+\begin{DoxyCompactList}\small\item\em Пока реализована возможность считать только для 3 или 4 степени плинома \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static double \mbox{\hyperlink{class_utilities_a39ac9bdc14f871afb49fac9f8a0827cf}{Interpol}} (const std\+::vector$<$ double $>$ \&independent\+Variable, const std\+::vector$<$ double $>$ \&dependent\+Variable, double argument, int polynomial\+Degree)
+\item 
+\Hypertarget{class_utilities_a446ffe53079ecf70fd84dff13976e5fe}\label{class_utilities_a446ffe53079ecf70fd84dff13976e5fe} 
+static double {\bfseries Interpol} (const std\+::map$<$ double, double $>$ \&independent\+And\+Dependent\+Variables, double argument, \mbox{\hyperlink{class_utilities_acc7bda873cf4518e9df9d9f04f36e918}{Polynomial\+Degree}} polynomial\+Degree)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Друзья}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_utilities_a2087262e96f2471aca1addcd976a9a20}\label{class_utilities_a2087262e96f2471aca1addcd976a9a20} 
+class {\bfseries Test\+Approximation}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Методы}
+\Hypertarget{class_utilities_a39ac9bdc14f871afb49fac9f8a0827cf}\index{Utilities@{Utilities}!Interpol@{Interpol}}
+\index{Interpol@{Interpol}!Utilities@{Utilities}}
+\doxysubsubsection{\texorpdfstring{Interpol()}{Interpol()}}
+{\footnotesize\ttfamily \label{class_utilities_a39ac9bdc14f871afb49fac9f8a0827cf} 
+static double Utilities\+::\+Interpol (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ double $>$ \&}]{independent\+Variable}{, }\item[{const std\+::vector$<$ double $>$ \&}]{dependent\+Variable}{, }\item[{double}]{argument}{, }\item[{int}]{polynomial\+Degree}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Метод для аппроксимации данных (вычисление приближенной функции) по известным значениям независимых переменных (x) и зависимых переменных (y) Метод возвращает значение функции для заданного аргумента согласно методу наименьших квадратов (МНК) В качестве модели для аппроксимации используется полином 3 (max погрешность -\/ 4 \%) или 4 (max погрешность -\/ 0,1 \%) степени. Вызов функции через Utilities\+::interpol() 4 аргумент отвечает за выбор полинома, 3 и 4 степени соответственно 
+\begin{DoxyParams}{Аргументы}
+{\em independent\+Variable} & Независимые переменные \\
+\hline
+{\em dependent\+Variable} & Зависимые переменные \\
+\hline
+{\em argument} & Независимая переменная от которой нахожим переменную, например\+: у нас есть параметры рассеивания на 100 и 300 метров, а нам надо найти на 200 метров, аргументом в данном случае является 200 метров \\
+\hline
+{\em polynomial\+Degree} & Степень полинома 3 или 4, более точной является 4 степень \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Значение зависимой переменной заданного аргумента 
+\end{DoxyReturn}
+
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/\+Projects/\+EOCE/include/\+Core/Utilities.\+h\end{DoxyCompactItemize}

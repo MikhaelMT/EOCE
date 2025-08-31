@@ -1,0 +1,77 @@
+\doxysection{Структура Initial\+Data}
+\hypertarget{struct_initial_data}{}\label{struct_initial_data}\index{InitialData@{InitialData}}
+
+
+Структура исходных параметров для расчета  
+
+
+
+
+{\ttfamily \#include $<$Initial\+Data.\+h$>$}
+
+
+
+Граф связей класса Initial\+Data\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=198pt]{struct_initial_data__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct_initial_data_1_1_coordinates}{Coordinates}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{struct_initial_data_adfdeb763fe8c6399dc96b5deaaf4e520}\label{struct_initial_data_adfdeb763fe8c6399dc96b5deaaf4e520} 
+size\+\_\+t {\bfseries Get\+Burst\+Quantity} () const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые атрибуты}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{struct_initial_data_ab10675b0bf20d3191b4db978fd2e3f71}\label{struct_initial_data_ab10675b0bf20d3191b4db978fd2e3f71} 
+size\+\_\+t {\bfseries simulation\+Count}
+\begin{DoxyCompactList}\small\item\em Число симуляций для одной длины очереди burst\+Length. \end{DoxyCompactList}\item 
+\Hypertarget{struct_initial_data_ad9a8b5770e4ec2d440a023398c02c330}\label{struct_initial_data_ad9a8b5770e4ec2d440a023398c02c330} 
+std\+::vector$<$ double $>$ {\bfseries slant\+RangeC}
+\begin{DoxyCompactList}\small\item\em Наклонная дальность (только для статичной цели) \end{DoxyCompactList}\item 
+\Hypertarget{struct_initial_data_a971b8d08c8be68d7200ce9c970b18760}\label{struct_initial_data_a971b8d08c8be68d7200ce9c970b18760} 
+glm\+::dvec3 {\bfseries normalized\+Vector\+Angle}
+\begin{DoxyCompactList}\small\item\em Нормализованный вектор для определения угла "{}обзора"{} БПЛА (угла возвышения) (только для статичной цели) \end{DoxyCompactList}\item 
+\Hypertarget{struct_initial_data_a297a3e5e6d1aca0dca1a69820bdd272e}\label{struct_initial_data_a297a3e5e6d1aca0dca1a69820bdd272e} 
+std\+::vector$<$ \mbox{\hyperlink{struct_initial_data_1_1_coordinates}{Coordinates}} $>$ {\bfseries init\+Vector}
+\begin{DoxyCompactList}\small\item\em Вектор исходных данных, x, y, z. \end{DoxyCompactList}\item 
+\Hypertarget{struct_initial_data_ac53d7ce714ef2d63080a74eb396b14fe}\label{struct_initial_data_ac53d7ce714ef2d63080a74eb396b14fe} 
+glm\+::dvec3 {\bfseries linear\+Velocity}
+\begin{DoxyCompactList}\small\item\em Вектор скорости \end{DoxyCompactList}\item 
+\Hypertarget{struct_initial_data_aa5fe395d770bbfe6da93c36eafb0e8a1}\label{struct_initial_data_aa5fe395d770bbfe6da93c36eafb0e8a1} 
+size\+\_\+t {\bfseries burst\+Length}
+\begin{DoxyCompactList}\small\item\em Длина очереди \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{struct_initial_data_a0b79733c11de5ae9aed08a075f83e79c}{work\+Time}}
+\item 
+\Hypertarget{struct_initial_data_a07f7c8c001ba35e458776f5060ea7b6c}\label{struct_initial_data_a07f7c8c001ba35e458776f5060ea7b6c} 
+size\+\_\+t {\bfseries ammo\+Capacity}
+\begin{DoxyCompactList}\small\item\em Боезапас \end{DoxyCompactList}\item 
+\Hypertarget{struct_initial_data_af1600d82a3d5a84f8937e6f9547998bd}\label{struct_initial_data_af1600d82a3d5a84f8937e6f9547998bd} 
+size\+\_\+t {\bfseries aim\+Point}
+\begin{DoxyCompactList}\small\item\em Номер для точки прицеливания \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Структура исходных параметров для расчета 
+
+\doxysubsection{Данные класса}
+\Hypertarget{struct_initial_data_a0b79733c11de5ae9aed08a075f83e79c}\index{InitialData@{InitialData}!workTime@{workTime}}
+\index{workTime@{workTime}!InitialData@{InitialData}}
+\doxysubsubsection{\texorpdfstring{workTime}{workTime}}
+{\footnotesize\ttfamily \label{struct_initial_data_a0b79733c11de5ae9aed08a075f83e79c} 
+double Initial\+Data\+::work\+Time}
+
+Работное время Временный параметр 
+
+Объявления и описания членов структуры находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/\+Projects/\+EOCE/include/\+Core/Initial\+Data.\+h\end{DoxyCompactItemize}

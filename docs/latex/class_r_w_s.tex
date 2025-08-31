@@ -1,0 +1,135 @@
+\doxysection{Класс RWS}
+\hypertarget{class_r_w_s}{}\label{class_r_w_s}\index{RWS@{RWS}}
+
+
+Граф связей класса RWS\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=550pt]{class_r_w_s__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые типы}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_r_w_s_a35a3141e378c11e902df304d5c7d58c7}\label{class_r_w_s_a35a3141e378c11e902df304d5c7d58c7} 
+enum {\bfseries Type\+Drive} \{ {\bfseries Without\+Servo}
+, {\bfseries With\+Servo}
+ \}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_r_w_s_a21b6dd6bb7d668f819393b6386859578}\label{class_r_w_s_a21b6dd6bb7d668f819393b6386859578} 
+void {\bfseries Set\+Id} (int id)
+\item 
+\Hypertarget{class_r_w_s_a2976ad50bac87638fc8b25836daaebea}\label{class_r_w_s_a2976ad50bac87638fc8b25836daaebea} 
+void {\bfseries Set\+Name} (std\+::string name)
+\item 
+\Hypertarget{class_r_w_s_a6b20d51af8dc2f6d9c99077c8ccfa56b}\label{class_r_w_s_a6b20d51af8dc2f6d9c99077c8ccfa56b} 
+double const \& {\bfseries Get\+Id} () const
+\item 
+\Hypertarget{class_r_w_s_ad43b16e3b797682410b1c9ba224d3069}\label{class_r_w_s_ad43b16e3b797682410b1c9ba224d3069} 
+std\+::string const \& {\bfseries Get\+Name} () const
+\item 
+\Hypertarget{class_r_w_s_a7c0a1309c65f410021942e9ef28d1510}\label{class_r_w_s_a7c0a1309c65f410021942e9ef28d1510} 
+double {\bfseries Find\+Turret\+Rotation\+Time} (\mbox{\hyperlink{class_r_w_s_current_position}{RWSCurrent\+Position}} turret\+Position, \mbox{\hyperlink{class_lead_point_position_for_r_w_s}{Lead\+Point\+Position\+For\+RWS}} lead\+Point\+Pos, \mbox{\hyperlink{class_r_w_s_rotation_parameters}{RWSRotation\+Parameters}} rws\+Rotation\+Parameters, Type\+Drive type\+Of\+Drive)
+\item 
+\Hypertarget{class_r_w_s_a714f25aab7aecd7acf4ee0ec8cdfce96}\label{class_r_w_s_a714f25aab7aecd7acf4ee0ec8cdfce96} 
+glm\+::dvec2 {\bfseries Find\+Aiming\+Point} (double distance\+Of\+Target, double MOA)
+\item 
+\Hypertarget{class_r_w_s_afe721dd0a79cfc4321dd5ed38501bee5}\label{class_r_w_s_afe721dd0a79cfc4321dd5ed38501bee5} 
+glm\+::dvec2 {\bfseries Find\+Vertical\+Offset\+From\+Distance} (double \&distance\+Of\+Target, double sight\+Accuracy, std\+::map$<$ double, double $>$ estimated\+Incidence\+Angle)
+\item 
+\Hypertarget{class_r_w_s_a3256567ce2b1edbc659488c6fef8ac90}\label{class_r_w_s_a3256567ce2b1edbc659488c6fef8ac90} 
+double {\bfseries Find\+Sight\+Accuracy} (double sight\+Accuracy)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_r_w_s_a84d0013b890ef36173e6459366a72142}\label{class_r_w_s_a84d0013b890ef36173e6459366a72142} 
+int {\bfseries id}
+\item 
+\Hypertarget{class_r_w_s_a21f36fff381b3bdc915304452f8aa47a}\label{class_r_w_s_a21f36fff381b3bdc915304452f8aa47a} 
+std\+::string {\bfseries name}
+\item 
+\Hypertarget{class_r_w_s_a81e64ae9c5f8d86040903074eb18aed5}\label{class_r_w_s_a81e64ae9c5f8d86040903074eb18aed5} 
+double {\bfseries current\+Elevation\+Angle}
+\item 
+\Hypertarget{class_r_w_s_a57ffc54d08a508528449f45984b4b940}\label{class_r_w_s_a57ffc54d08a508528449f45984b4b940} 
+double {\bfseries current\+Horizontal\+Angle}
+\item 
+\Hypertarget{class_r_w_s_a3fd06a4825d490f9341d8a9205ae8189}\label{class_r_w_s_a3fd06a4825d490f9341d8a9205ae8189} 
+bool {\bfseries is\+Horizontal\+Rotation} = true
+\item 
+\Hypertarget{class_r_w_s_a2ba6540fb28284ab019f1bad3d1ac335}\label{class_r_w_s_a2ba6540fb28284ab019f1bad3d1ac335} 
+bool {\bfseries is\+Elevation\+Rotation} = true
+\item 
+\Hypertarget{class_r_w_s_ac62a5342400305db1c1d9f998ab60ca3}\label{class_r_w_s_ac62a5342400305db1c1d9f998ab60ca3} 
+double {\bfseries horizontal\+Angle\+Rotation}
+\item 
+\Hypertarget{class_r_w_s_a3b2b3da00367b68613e2107a1f9c5181}\label{class_r_w_s_a3b2b3da00367b68613e2107a1f9c5181} 
+double {\bfseries horizontal\+Rotation\+Time}
+\item 
+\Hypertarget{class_r_w_s_ab3d6cafb3bc19dc8449c1c2dccb57e1b}\label{class_r_w_s_ab3d6cafb3bc19dc8449c1c2dccb57e1b} 
+double {\bfseries elevation\+Angle\+Rotation}
+\item 
+\Hypertarget{class_r_w_s_a122e823c6a15247097e8cdbf6b6c360b}\label{class_r_w_s_a122e823c6a15247097e8cdbf6b6c360b} 
+double {\bfseries elevation\+Rotation\+Time}
+\item 
+\Hypertarget{class_r_w_s_ad69728dd7e715d3d5fc5d7f5524857f1}\label{class_r_w_s_ad69728dd7e715d3d5fc5d7f5524857f1} 
+double {\bfseries distance\+Inaccuracy}
+\item 
+\Hypertarget{class_r_w_s_a4e14f957cd331463247344aeee57e876}\label{class_r_w_s_a4e14f957cd331463247344aeee57e876} 
+std\+::vector$<$ double $>$ {\bfseries distance}
+\item 
+\Hypertarget{class_r_w_s_a7e9e544bb8ad0d94ce740790f6a5824b}\label{class_r_w_s_a7e9e544bb8ad0d94ce740790f6a5824b} 
+std\+::vector$<$ double $>$ {\bfseries incidence\+Angle}
+\item 
+\Hypertarget{class_r_w_s_af738d92fb5c761281b470cc3fd249c56}\label{class_r_w_s_af738d92fb5c761281b470cc3fd249c56} 
+double {\bfseries angle\+For\+Distance\+Inaccuracy}
+\item 
+\Hypertarget{class_r_w_s_a375e8aba692edf28a3a3762b5a943737}\label{class_r_w_s_a375e8aba692edf28a3a3762b5a943737} 
+double {\bfseries E}
+\item 
+\Hypertarget{class_r_w_s_acbb308bde9b70951e6c07c3f7769dd04}\label{class_r_w_s_acbb308bde9b70951e6c07c3f7769dd04} 
+double {\bfseries sigmaY}
+\item 
+\Hypertarget{class_r_w_s_a08f2d76c92ae6654b35c87af08617676}\label{class_r_w_s_a08f2d76c92ae6654b35c87af08617676} 
+double {\bfseries vertical\+Offset\+From\+Distance}
+\item 
+\Hypertarget{class_r_w_s_a6be4b04f100e8efcdcf763e6d3245ddb}\label{class_r_w_s_a6be4b04f100e8efcdcf763e6d3245ddb} 
+\mbox{\hyperlink{class_utilities}{Utilities}} {\bfseries interpol}
+\item 
+\Hypertarget{class_r_w_s_afeede280d998d937e5a4afb4cb102d3d}\label{class_r_w_s_afeede280d998d937e5a4afb4cb102d3d} 
+const double {\bfseries pi} = 3.\+1415926535
+\item 
+\Hypertarget{class_r_w_s_a75c0a3b75e93f421d3ee35e351d8cd22}\label{class_r_w_s_a75c0a3b75e93f421d3ee35e351d8cd22} 
+double {\bfseries spread\+At100\+Meters}
+\item 
+\Hypertarget{class_r_w_s_a4dec7ef31c6b2da723363dd68fd542a1}\label{class_r_w_s_a4dec7ef31c6b2da723363dd68fd542a1} 
+double {\bfseries spread\+At100\+Meters1\+MOA}
+\item 
+\Hypertarget{class_r_w_s_a8d74d7a9eabb51cfaa89dbea3bd5d990}\label{class_r_w_s_a8d74d7a9eabb51cfaa89dbea3bd5d990} 
+double {\bfseries x\+Aiming\+Point}
+\item 
+\Hypertarget{class_r_w_s_a62fa69bfe9ba89f5750b3d565e25327e}\label{class_r_w_s_a62fa69bfe9ba89f5750b3d565e25327e} 
+double {\bfseries y\+Aiming\+Point}
+\item 
+\Hypertarget{class_r_w_s_a8862ce48f4711a026318527d7bed05c0}\label{class_r_w_s_a8862ce48f4711a026318527d7bed05c0} 
+glm\+::vec2 {\bfseries aiming\+Pont\+Coordinates}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Друзья}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_r_w_s_a16b936937e62c7428d2e3a8b0272f2fb}\label{class_r_w_s_a16b936937e62c7428d2e3a8b0272f2fb} 
+class {\bfseries Test\+Find\+Aiming\+Point}
+\item 
+\Hypertarget{class_r_w_s_a9f1a8284b30bd9a7d734e9ea49bff2a9}\label{class_r_w_s_a9f1a8284b30bd9a7d734e9ea49bff2a9} 
+class {\bfseries Test\+Find\+Vertical\+Offset\+From\+Distance}
+\end{DoxyCompactItemize}
+
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/\+Projects/\+EOCE/include/\+Weapon\+System/RWS.\+h\end{DoxyCompactItemize}

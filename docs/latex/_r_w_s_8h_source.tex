@@ -1,0 +1,159 @@
+\doxysection{RWS.\+h}
+\hypertarget{_r_w_s_8h_source}{}\label{_r_w_s_8h_source}\index{D:/Projects/EOCE/include/WeaponSystem/RWS.h@{D:/Projects/EOCE/include/WeaponSystem/RWS.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}Utilities.h"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{comment}{//\ Характеристики\ турели\ (скорость\ вращения,\ max/min\ углы\ возвышения\ и\ поворота\ в\ горизонтали)}}
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_r_w_s_rotation_parameters}{RWSRotationParameters}}}
+\DoxyCodeLine{00011\ \{}
+\DoxyCodeLine{00012\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{comment}{//\ Скорость\ наведения\ в\ горизонтальной\ плоскости\ (град./сек)}}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{void}\ SetTurretHorizontalRotationSpeed(\textcolor{keywordtype}{double}\ horizontalRotationSpeed);}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{comment}{//\ Скорость\ наведения\ в\ вертикальной\ плоскости\ (град./сек)}}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordtype}{void}\ SetTurretElevationRotationSpeed(\textcolor{keywordtype}{double}\ elevationRotationSpeed);}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{comment}{//\ Минимальный\ угол\ возвышения\ }}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordtype}{void}\ SetTurretMinElevationAngle(\textcolor{keywordtype}{double}\ minElevationAngle);}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{comment}{//\ Максимальный\ угол\ возвышения\ }}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keywordtype}{void}\ SetTurretMaxElevationAngle(\textcolor{keywordtype}{double}\ maxElevationAngle);}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{comment}{//\ Минимальный\ горизонтальный\ угол\ поворота}}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{void}\ SetTurretMinHorizontalAngle(\textcolor{keywordtype}{double}\ minHorizontalAngle);}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{comment}{//\ Максимальный\ горизонтальный\ угол\ поворота}}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{void}\ SetTurretMaxHorizontalAngle(\textcolor{keywordtype}{double}\ maxHorizontalAngle);}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetTurretHorizontalRotationSpeed()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetTurretElevationRotationSpeed()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetTurretMinElevationAngle()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetTurretMaxElevationAngle()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetTurretMinHorizontalAngle()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetTurretMaxHorizontalAngle()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00034\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{double}\ horizontalRotationSpeed;}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keywordtype}{double}\ elevationRotationSpeed;}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{double}\ minElevationAngle;}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{double}\ maxElevationAngle;}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{double}\ minHorizontalAngle;}
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keywordtype}{double}\ maxHorizontalAngle;}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \};}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00047\ \textcolor{comment}{//\ Разворот\ турели\ в\ локальной\ системе\ координат}}
+\DoxyCodeLine{00048\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_r_w_s_current_position}{RWSCurrentPosition}}}
+\DoxyCodeLine{00049\ \{}
+\DoxyCodeLine{00050\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{keywordtype}{void}\ SetTurretCurrentHorizontalAngle(\textcolor{keywordtype}{double}\ currentHorizontalAngle);}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keywordtype}{void}\ SetTurretCurrentElevationAngle(\textcolor{keywordtype}{double}\ currentElevationAngle);}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordtype}{double}\ GetTurretCurrentHorizontalAngle();}
+\DoxyCodeLine{00055\ \ \ \ \ \textcolor{keywordtype}{double}\ GetTurretCurrentElevationAngle();}
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00058\ \ \ \ \ \textcolor{keywordtype}{double}\ turretCurrentElevationAngle;}
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{keywordtype}{double}\ turretCurrentHorizontalAngle;}
+\DoxyCodeLine{00060\ \};}
+\DoxyCodeLine{00061\ }
+\DoxyCodeLine{00062\ \textcolor{comment}{//\ Положение\ цели\ относительно\ локальной\ СК\ турели}}
+\DoxyCodeLine{00063\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_lead_point_position_for_r_w_s}{LeadPointPositionForRWS}}}
+\DoxyCodeLine{00064\ \{}
+\DoxyCodeLine{00065\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordtype}{void}\ SetHorizontalAngleToLeadPoint(\textcolor{keywordtype}{double}\ horizontalAngleToLeadPoint);}
+\DoxyCodeLine{00067\ \ \ \ \ \textcolor{keywordtype}{void}\ SetElevationAngleToLeadPoint(\textcolor{keywordtype}{double}\ elevationAngleToLeadPoint);}
+\DoxyCodeLine{00068\ }
+\DoxyCodeLine{00069\ \ \ \ \ \textcolor{keywordtype}{double}\ GetHorizontalAngleToLeadPoint();}
+\DoxyCodeLine{00070\ \ \ \ \ \textcolor{keywordtype}{double}\ GetElevationAngleToLeadPoint();}
+\DoxyCodeLine{00071\ }
+\DoxyCodeLine{00072\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00073\ \ \ \ \ \textcolor{keywordtype}{double}\ horizontalAngleToLeadPoint;}
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keywordtype}{double}\ elevationAngleToLeadPoint;}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \};}
+\DoxyCodeLine{00077\ }
+\DoxyCodeLine{00078\ \textcolor{comment}{//Remote\ Weapon\ System}}
+\DoxyCodeLine{00079\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_r_w_s}{RWS}}\ \{}
+\DoxyCodeLine{00080\ }
+\DoxyCodeLine{00081\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00082\ }
+\DoxyCodeLine{00083\ \ \ \ \ \textcolor{comment}{//\ БЛОК\ ТУРЕЛИ}}
+\DoxyCodeLine{00084\ }
+\DoxyCodeLine{00085\ \ \ \ \ \textcolor{keywordtype}{void}\ SetId(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id});}
+\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keywordtype}{void}\ SetName(std::string\ name);}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetId()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00089\ \ \ \ \ std::string\ \textcolor{keyword}{const}\&\ GetName()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00090\ }
+\DoxyCodeLine{00091\ \ \ \ \ \textcolor{comment}{//\ Тип\ приводов\ в\ турели\ (последовательная\ или\ параллельная\ работа\ приводов)}}
+\DoxyCodeLine{00092\ \ \ \ \ \textcolor{keyword}{enum}\ TypeDrive\ \{\ WithoutServo,\ WithServo\ \};}
+\DoxyCodeLine{00093\ \ \ \ \ \textcolor{comment}{//\ Определение\ возможности\ и\ времени\ установки\ требуемого\ разворота\ пушки\ }}
+\DoxyCodeLine{00094\ \ \ \ \ \textcolor{keywordtype}{double}\ FindTurretRotationTime(\mbox{\hyperlink{class_r_w_s_current_position}{RWSCurrentPosition}}\ turretPosition,\ \mbox{\hyperlink{class_lead_point_position_for_r_w_s}{LeadPointPositionForRWS}}\ leadPointPos,\ \mbox{\hyperlink{class_r_w_s_rotation_parameters}{RWSRotationParameters}}\ rwsRotationParameters,\ TypeDrive\ typeOfDrive);}
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00096\ }
+\DoxyCodeLine{00097\ \ \ \ \ \textcolor{comment}{//\ БЛОК\ ПРИЦЕЛЬНОГО\ КОМПЛЕКСА}}
+\DoxyCodeLine{00098\ }
+\DoxyCodeLine{00099\ \ \ \ \ \textcolor{comment}{//\ Смещение\ средней\ точки\ попадания\ (СТП)\ за\ счет\ погрешности\ определения\ координаты\ точки\ прицеливания\ }}
+\DoxyCodeLine{00100\ \ \ \ \ \textcolor{comment}{//\ Оптика\ наводится\ не\ точно\ в\ геометрический\ центр\ БПЛА}}
+\DoxyCodeLine{00101\ \ \ \ \ glm::dvec2\ FindAimingPoint(\textcolor{keywordtype}{double}\ distanceOfTarget,\ \textcolor{keywordtype}{double}\ MOA);}
+\DoxyCodeLine{00102\ }
+\DoxyCodeLine{00103\ \ \ \ \ \textcolor{comment}{//\ Смещение\ СТП\ за\ счет\ погрешности\ определения\ дальности\ лазерным\ прицелом-\/дальномером\ (в\ дальнейшем\ нужно\ корректировать,\ пока\ метод\ приближенный)}}
+\DoxyCodeLine{00104\ \ \ \ \ \textcolor{comment}{//\ Если\ дальность\ до\ цели\ определена\ меньше\ реальной,\ то\ СТП\ будет\ ниже\ геометрического\ центра}}
+\DoxyCodeLine{00105\ \ \ \ \ \textcolor{comment}{//\ Если\ дальность\ до\ цели\ определена\ больше\ реальной,\ то\ СТП\ будет\ выше}}
+\DoxyCodeLine{00106\ \ \ \ \ \textcolor{comment}{//\ Сейчас\ ошибка\ считается\ по\ методике\ стрельбы\ в\ горизонте,\ а\ не\ "{}вверх"{}}}
+\DoxyCodeLine{00107\ \ \ \ \ glm::dvec2\ FindVerticalOffsetFromDistance(\textcolor{keywordtype}{double}\&\ distanceOfTarget,\ \textcolor{keywordtype}{double}\ sightAccuracy,\ std::map\ <double,\ double>\ estimatedIncidenceAngle);}
+\DoxyCodeLine{00108\ }
+\DoxyCodeLine{00109\ \ \ \ \ \textcolor{comment}{//\ Ошибка\ определения\ дальности\ лазерным\ дальномером}}
+\DoxyCodeLine{00110\ \ \ \ \ \textcolor{keywordtype}{double}\ FindSightAccuracy(\textcolor{keywordtype}{double}\ sightAccuracy);}
+\DoxyCodeLine{00111\ }
+\DoxyCodeLine{00112\ \ \ \ \ \textcolor{comment}{//\ Тест\ методов}}
+\DoxyCodeLine{00113\ \ \ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{class\ }TestFindAimingPoint;}
+\DoxyCodeLine{00114\ \ \ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{class\ }TestFindVerticalOffsetFromDistance;}
+\DoxyCodeLine{00115\ }
+\DoxyCodeLine{00116\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00117\ }
+\DoxyCodeLine{00118\ \ \ \ \ \textcolor{keywordtype}{int}\ id;}
+\DoxyCodeLine{00119\ \ \ \ \ std::string\ name;}
+\DoxyCodeLine{00120\ \ \ \ \ \textcolor{keywordtype}{double}\ currentElevationAngle;}
+\DoxyCodeLine{00121\ \ \ \ \ \textcolor{keywordtype}{double}\ currentHorizontalAngle;}
+\DoxyCodeLine{00122\ \ \ \ \ \textcolor{keywordtype}{bool}\ \ \ isHorizontalRotation\ =\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00123\ \ \ \ \ \textcolor{keywordtype}{bool}\ \ \ isElevationRotation\ \ =\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00124\ \ \ \ \ \textcolor{keywordtype}{double}\ horizontalAngleRotation;}
+\DoxyCodeLine{00125\ \ \ \ \ \textcolor{keywordtype}{double}\ horizontalRotationTime;}
+\DoxyCodeLine{00126\ \ \ \ \ \textcolor{keywordtype}{double}\ elevationAngleRotation;}
+\DoxyCodeLine{00127\ \ \ \ \ \textcolor{keywordtype}{double}\ elevationRotationTime;}
+\DoxyCodeLine{00128\ }
+\DoxyCodeLine{00129\ \ \ \ \ \textcolor{comment}{//Ошибка\ определения\ дальности}}
+\DoxyCodeLine{00130\ \ \ \ \ \textcolor{keywordtype}{double}\ distanceInaccuracy;}
+\DoxyCodeLine{00131\ \ \ \ \ std::vector<double>\ distance;}
+\DoxyCodeLine{00132\ \ \ \ \ std::vector<double>\ incidenceAngle;}
+\DoxyCodeLine{00133\ \ \ \ \ \textcolor{keywordtype}{double}\ angleForDistanceInaccuracy;}
+\DoxyCodeLine{00134\ \ \ \ \ \textcolor{comment}{//Срединная\ ошибка\ стрельбы\ по\ вертикали}}
+\DoxyCodeLine{00135\ \ \ \ \ \textcolor{keywordtype}{double}\ E;}
+\DoxyCodeLine{00136\ \ \ \ \ \textcolor{keywordtype}{double}\ sigmaY;}
+\DoxyCodeLine{00137\ \ \ \ \ \textcolor{keywordtype}{double}\ verticalOffsetFromDistance;}
+\DoxyCodeLine{00138\ }
+\DoxyCodeLine{00139\ \ \ \ \ \mbox{\hyperlink{class_utilities}{Utilities}}\ interpol;}
+\DoxyCodeLine{00140\ }
+\DoxyCodeLine{00141\ \ \ \ \ \textcolor{comment}{//Число\ Пи}}
+\DoxyCodeLine{00142\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{double}\ pi\ =\ 3.1415926535;}
+\DoxyCodeLine{00143\ \ \ \ \ \textcolor{comment}{//Окружность\ рассеивания\ на\ 100\ метрах}}
+\DoxyCodeLine{00144\ \ \ \ \ \textcolor{keywordtype}{double}\ spreadAt100Meters;}
+\DoxyCodeLine{00145\ \ \ \ \ \textcolor{comment}{//Окружность\ рассеивания\ на\ 100\ метрах\ при\ 1\ МОА}}
+\DoxyCodeLine{00146\ \ \ \ \ \textcolor{keywordtype}{double}\ spreadAt100Meters1MOA;}
+\DoxyCodeLine{00147\ \ \ \ \ \textcolor{comment}{//Координата\ (х)\ смещенной\ точки\ прицеливания}}
+\DoxyCodeLine{00148\ \ \ \ \ \textcolor{keywordtype}{double}\ xAimingPoint;}
+\DoxyCodeLine{00149\ \ \ \ \ \textcolor{comment}{//Координата\ (y)\ смещенной\ точки\ прицеливания}}
+\DoxyCodeLine{00150\ \ \ \ \ \textcolor{keywordtype}{double}\ yAimingPoint;}
+\DoxyCodeLine{00151\ \ \ \ \ \textcolor{comment}{//Вектор\ координат\ смещенной\ точки\ прицеливания\ в\ картинной\ плоскости}}
+\DoxyCodeLine{00152\ \ \ \ \ glm::vec2\ aimingPontCoordinates;}
+\DoxyCodeLine{00153\ \};}
+
+\end{DoxyCode}

@@ -1,0 +1,110 @@
+\doxysection{Database.\+h}
+\hypertarget{_database_8h_source}{}\label{_database_8h_source}\index{D:/Projects/EOCE/include/Database/Database.h@{D:/Projects/EOCE/include/Database/Database.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}sqlite3.h"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}RWS.h"{}}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ "{}SmallArms.h"{}}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ "{}Ammo.h"{}}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ "{}UAV.h"{}}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_small_arms_table_data}{SmallArmsTableData}};}
+\DoxyCodeLine{00015\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_ammo_table_data}{AmmoTableData}};}
+\DoxyCodeLine{00016\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_aircraft_table_data}{AircraftTableData}};}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \textcolor{comment}{//Текст\ в\ программе\ используется\ в\ кодировке\ cp1251,\ но\ в\ базе\ данных\ хранится\ Utf-\/8}}
+\DoxyCodeLine{00019\ \textcolor{comment}{//При\ добавлении\ и\ изменении\ функций\ необходимо\ учитывать\ кодировку\ текстовых\ файлов}}
+\DoxyCodeLine{00020\ \textcolor{comment}{//Updated:\ Текст\ в\ программе\ в\ кодировке\ UTF-\/8,\ но\ функции\ перевода\ кодировок\ остались,\ возможны\ проблемы\ с\ совместимостью}}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00023\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_database}{Database}}}
+\DoxyCodeLine{00024\ \{}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00028\ \ \ \ \ \mbox{\hyperlink{class_database_a4703c80e6969d33565ea340f768fdadf}{Database}}();}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a58cfff6f7874cc02e87b43dfcf82f0b9}{InsertSmallArmsTable}}(std::string\ name,\ \textcolor{keywordtype}{double}\ rateOfFire);}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a57189b2a3fd6bb44ad39fa69e24cc72e}{InsertRWSTable}}(std::string\ name,\ \textcolor{keywordtype}{double}\ horizontalRotationSpeed,\ \textcolor{keywordtype}{double}\ verticalRotationSpeed);}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a83481a24a33f8671077a1057239a35f3}{InsertAmmoTable}}(std::string\ name,\ \textcolor{keywordtype}{double}\ caliber,\ \textcolor{keywordtype}{double}\ maxRange,\ \textcolor{keywordtype}{double}\ mass,}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ muzzleVelocity,\ \mbox{\hyperlink{class_ammo}{Ammo}}\ ammo);}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a095a2e56ab0aa218e7099b91850be1d5}{InsertAircraftTable}}(std::string\ name,\ \textcolor{keywordtype}{double}\ maxSpeed,\ \textcolor{keywordtype}{double}\ acceleration,\ \textcolor{keywordtype}{double}\ mass,\ \textcolor{keywordtype}{double}\ pitchingMoment,\ \textcolor{keywordtype}{double}\ yawMoment,\ \textcolor{keywordtype}{double}\ rollMoment,\ \mbox{\hyperlink{class_u_a_v}{UAV}}\ uav);}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{comment}{//====================================================================================================================================================================/}}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a41ee68cebf1829ed08791b15330a98ac}{DeleteSmallArmsTableRow}}(\textcolor{keywordtype}{int}\ rowId);}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_adfd716d4af9a221f954b563c0b486b86}{DeleteRWSTableRow}}(\textcolor{keywordtype}{int}\ rowId);}
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a3de052f320594a509fe89c1ceb36f0c6}{DeleteAmmoTableRow}}(\textcolor{keywordtype}{int}\ rowId);}
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a309a54cc43145dc7897d341a6a51f2b6}{DeleteAircraftTableRow}}(\textcolor{keywordtype}{int}\ rowId);}
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{comment}{//====================================================================================================================================================================/}}
+\DoxyCodeLine{00050\ \ \ \ \ }
+\DoxyCodeLine{00052\ \ \ \ \ std::vector<SmallArmsTableData>\ \mbox{\hyperlink{class_database_af27b492ba479cb0019d1d984bb99b6a7}{ReadSmallArmsTable}}();}
+\DoxyCodeLine{00054\ \ \ \ \ std::vector<AmmoTableData>\ \mbox{\hyperlink{class_database_ad2d772a57fcece8ab27f009759a088e6}{ReadAmmoTable}}();}
+\DoxyCodeLine{00056\ \ \ \ \ std::vector<AircraftTableData>\ \mbox{\hyperlink{class_database_a08c0a1064ff6a298df652a1b64c82759}{ReadAircraftTable}}();}
+\DoxyCodeLine{00057\ }
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a474a5d6fc196c03492819508097ee670}{GetSmallArmsData}}(\textcolor{keywordtype}{int}\ rowId,\ \mbox{\hyperlink{class_small_arms}{SmallArms}}\&\ smallArmsObject);}
+\DoxyCodeLine{00064\ }
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a7f8907b522135a4877feb640d44368b3}{GetRWSData}}(\textcolor{keywordtype}{int}\ rowId,\ \mbox{\hyperlink{class_r_w_s}{RWS}}\&\ rwsObject,\ \mbox{\hyperlink{class_r_w_s_rotation_parameters}{RWSRotationParameters}}\&\ rwsRotationParameters);}
+\DoxyCodeLine{00077\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_acfa3ecb8a70ebd782d00fa9e518b2862}{GetAmmoData}}(\textcolor{keywordtype}{int}\ rowId,\ \mbox{\hyperlink{class_ammo}{Ammo}}\&\ ammoObject);}
+\DoxyCodeLine{00083\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a54e6b59aae16f80c2ec13ea08c496526}{GetUAVData}}(\textcolor{keywordtype}{int}\ rowId,\ \mbox{\hyperlink{class_u_a_v}{UAV}}\&\ uavObject);}
+\DoxyCodeLine{00084\ \ \ \ \ \textcolor{comment}{//====================================================================================================================================================================/}}
+\DoxyCodeLine{00085\ }
+\DoxyCodeLine{00086\ \ \ \ \ \textcolor{comment}{//Редактирование\ строк\ в\ БД}}
+\DoxyCodeLine{00087\ \ \ \ \ \textcolor{keywordtype}{void}\ EditSmallArmsTableRow(\textcolor{keywordtype}{int}\ rowId,\ std::string\ name,\ \textcolor{keywordtype}{double}\ rateOfFire);}
+\DoxyCodeLine{00088\ \ \ \ \ \textcolor{keywordtype}{void}\ EditRWSTableRow(\textcolor{keywordtype}{int}\ rowId,\ std::string\ name,\ \textcolor{keywordtype}{double}\ horizontalRotationSpeed,\ \textcolor{keywordtype}{double}\ verticalRotationSpeed);}
+\DoxyCodeLine{00089\ \ \ \ \ \textcolor{keywordtype}{void}\ EditAmmoTableRow(\textcolor{keywordtype}{int}\ rowId,\ std::string\ name,\ \textcolor{keywordtype}{double}\ caliber,\ \textcolor{keywordtype}{double}\ maxRange,\ \textcolor{keywordtype}{double}\ mass,}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ muzzleVelocity,\ \mbox{\hyperlink{class_ammo}{Ammo}}\ ammo);}
+\DoxyCodeLine{00091\ \ \ \ \ \textcolor{keywordtype}{void}\ EditAircraftTableRow(\textcolor{keywordtype}{int}\ rowId,\ std::string\ name,\ \textcolor{keywordtype}{double}\ maxSpeed,\ \textcolor{keywordtype}{double}\ acceleration,\ \textcolor{keywordtype}{double}\ mass,\ \textcolor{keywordtype}{double}\ pitchingMoment,\ \textcolor{keywordtype}{double}\ yawMoment,\ \textcolor{keywordtype}{double}\ rollMoment,\ \mbox{\hyperlink{class_u_a_v}{UAV}}\ uav);}
+\DoxyCodeLine{00092\ \ \ \ \ \textcolor{comment}{//====================================================================================================================================================================/}}
+\DoxyCodeLine{00093\ }
+\DoxyCodeLine{00094\ \ \ \ \ }
+\DoxyCodeLine{00095\ \ \ \ \ \mbox{\hyperlink{class_database}{\string~Database}}();}
+\DoxyCodeLine{00096\ }
+\DoxyCodeLine{00097\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00098\ \ \ \ \ std::string\ smallArmsTable;}
+\DoxyCodeLine{00099\ \ \ \ \ std::string\ rwsTable;}
+\DoxyCodeLine{00100\ \ \ \ \ std::string\ ammoTable;}
+\DoxyCodeLine{00101\ \ \ \ \ std::string\ trajectoryTable;}
+\DoxyCodeLine{00102\ \ \ \ \ std::string\ aircraftTable;}
+\DoxyCodeLine{00104\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a1ff34665c09a975289d68d4eafc42c1d}{ConvertCp1251ToUtf\_8}}(std::string\&\ sourceString,\ std::string\&\ outputString);}
+\DoxyCodeLine{00106\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a64c8bcb029c7649dfcb6c5f69e8470a0}{ConvertUtf8ToCp1251}}(std::string\&\ sourceString,\ std::string\&\ outputString);}
+\DoxyCodeLine{00107\ }
+\DoxyCodeLine{00108\ \ \ \ \ sqlite3*\ db;}
+\DoxyCodeLine{00109\ \ \ \ \ \textcolor{keywordtype}{void}\ HandleDatabaseError(\textcolor{keywordtype}{int}\ databaseOperation,\ \textcolor{keywordtype}{char}*\ messageError);}
+\DoxyCodeLine{00111\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_database_a9475ca5e987bc19f93a3502007b08301}{ConnectDatabase}}();}
+\DoxyCodeLine{00112\ \ \ \ \ }
+\DoxyCodeLine{00113\ \};}
+\DoxyCodeLine{00114\ }
+\DoxyCodeLine{00117\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_small_arms_table_data}{SmallArmsTableData}}\ \{}
+\DoxyCodeLine{00118\ \ \ \ \ \textcolor{keywordtype}{int}\ id;}
+\DoxyCodeLine{00119\ \ \ \ \ std::string\ name;}
+\DoxyCodeLine{00120\ \ \ \ \ \textcolor{keywordtype}{double}\ rateOfFire;}
+\DoxyCodeLine{00121\ \};}
+\DoxyCodeLine{00122\ }
+\DoxyCodeLine{00125\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_ammo_table_data}{AmmoTableData}}\ \{}
+\DoxyCodeLine{00126\ \ \ \ \ \textcolor{keywordtype}{int}\ id;}
+\DoxyCodeLine{00127\ \ \ \ \ std::string\ name;}
+\DoxyCodeLine{00128\ \ \ \ \ \textcolor{keywordtype}{double}\ caliber;}
+\DoxyCodeLine{00129\ \ \ \ \ \textcolor{keywordtype}{double}\ maxRange;}
+\DoxyCodeLine{00130\ \ \ \ \ \textcolor{keywordtype}{double}\ mass;}
+\DoxyCodeLine{00131\ \ \ \ \ \textcolor{keywordtype}{double}\ muzzleVelocity;}
+\DoxyCodeLine{00132\ \ \ \ \ std::string\ dispersionEtaAndAngles;}
+\DoxyCodeLine{00133\ \};}
+\DoxyCodeLine{00134\ }
+\DoxyCodeLine{00137\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_aircraft_table_data}{AircraftTableData}}\ \{}
+\DoxyCodeLine{00138\ \ \ \ \ \textcolor{keywordtype}{int}\ id;}
+\DoxyCodeLine{00139\ \ \ \ \ std::string\ name;}
+\DoxyCodeLine{00140\ \ \ \ \ \textcolor{keywordtype}{double}\ maxSpeed;}
+\DoxyCodeLine{00141\ \ \ \ \ \textcolor{keywordtype}{double}\ acceleration;}
+\DoxyCodeLine{00142\ \ \ \ \ \textcolor{keywordtype}{double}\ mass;}
+\DoxyCodeLine{00143\ \ \ \ \ \textcolor{keywordtype}{double}\ pitch;}
+\DoxyCodeLine{00144\ \ \ \ \ \textcolor{keywordtype}{double}\ roll;}
+\DoxyCodeLine{00145\ \ \ \ \ \textcolor{keywordtype}{double}\ yaw;}
+\DoxyCodeLine{00146\ \ \ \ \ std::string\ model3D;}
+\DoxyCodeLine{00147\ \};}
+
+\end{DoxyCode}

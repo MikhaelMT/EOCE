@@ -1,0 +1,31 @@
+\doxysection{Utilities.\+h}
+\hypertarget{_utilities_8h_source}{}\label{_utilities_8h_source}\index{D:/Projects/EOCE/include/Core/Utilities.h@{D:/Projects/EOCE/include/Core/Utilities.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#include\ "{}glm/glm.hpp"{}}}
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_utilities}{Utilities}}}
+\DoxyCodeLine{00006\ \{}
+\DoxyCodeLine{00007\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keyword}{enum}\ \mbox{\hyperlink{class_utilities_acc7bda873cf4518e9df9d9f04f36e918}{PolynomialDegree}}\ \{\ three\ =\ 3,\ four\ =\ 4\ \};}
+\DoxyCodeLine{00011\ }
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_utilities_a39ac9bdc14f871afb49fac9f8a0827cf}{Interpol}}(\textcolor{keyword}{const}\ std::vector<double>\&\ independentVariable,\ \textcolor{keyword}{const}\ std::vector<double>\&\ dependentVariable,\ \textcolor{keywordtype}{double}\ argument,\ \textcolor{keywordtype}{int}\ polynomialDegree);}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{comment}{//\ Микро\ рефакторинг\ аппроксимации\ с\ сохранением\ функционала}}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{static}\ \mbox{\hyperlink{class_utilities_a39ac9bdc14f871afb49fac9f8a0827cf}{Interpol}}(\textcolor{keyword}{const}\ std::map<double,\ double>\&\ independentAndDependentVariables,\ \textcolor{keywordtype}{double}\ argument,\ \mbox{\hyperlink{class_utilities_acc7bda873cf4518e9df9d9f04f36e918}{PolynomialDegree}}\ polynomialDegree);}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{comment}{//\ Метод\ для\ теста}}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keyword}{friend}\ \textcolor{keyword}{class\ }TestApproximation;}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \ \ \ \ }
+\DoxyCodeLine{00036\ \ \ \ \ }
+\DoxyCodeLine{00037\ \};}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ }
+
+\end{DoxyCode}

@@ -1,0 +1,28 @@
+\doxysection{logger.\+h}
+\hypertarget{logger_8h_source}{}\label{logger_8h_source}\index{D:/Projects/EOCE/include/Core/logger.h@{D:/Projects/EOCE/include/Core/logger.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ LOGGER\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ LOGGER\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <spdlog/spdlog.h>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <spdlog/sinks/rotating\_file\_sink.h>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <sstream>}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_logger}{Logger}}}
+\DoxyCodeLine{00011\ \{}
+\DoxyCodeLine{00012\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_logger_a4f4ecd47f89133020443b2d6ac6fadaf}{writeLog}}(\textcolor{keyword}{const}\ std::string\&\ message,\ spdlog::level::level\_enum\ level);}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_logger_a6559ceeaae67cbed2dd2106fb76afee3}{writeLogData}}(\textcolor{keyword}{const}\ std::string\&\ message,\ spdlog::level::level\_enum\ level);}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keyword}{static}\ std::string\ pairToString(\textcolor{keyword}{const}\ std::pair<double,\ double>\&\ p);}
+\DoxyCodeLine{00026\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00027\ \textcolor{comment}{//\ \ static\ auto\ logger1\ =\ spdlog::rotating\_logger\_mt("{}logger"{},\ "{}logs/Data.log"{},\ 5\ *\ 1024\ *\ 1024,\ 3);}}
+\DoxyCodeLine{00028\ \ \ \ \ }
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keyword}{static}\ std::shared\_ptr<spdlog::logger>\ \mbox{\hyperlink{class_logger_addfaa761d431ad78e5a2acedc5ef4564}{getLoggerData}}();}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keyword}{static}\ std::shared\_ptr<spdlog::logger>\ \mbox{\hyperlink{class_logger_a813f52462f712d80979108d8fbd2882f}{getLoggerImportantData}}();}
+\DoxyCodeLine{00033\ \};}
+\DoxyCodeLine{00034\ }
+\DoxyCodeLine{00035\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ LOGGER\_H}}
+
+\end{DoxyCode}

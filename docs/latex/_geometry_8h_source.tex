@@ -1,0 +1,41 @@
+\doxysection{Geometry.\+h}
+\hypertarget{_geometry_8h_source}{}\label{_geometry_8h_source}\index{D:/Projects/EOCE/include/Core/Geometry.h@{D:/Projects/EOCE/include/Core/Geometry.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <glm/glm.hpp>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}cereal/cereal.hpp"{}}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <cereal/archives/json.hpp>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <cereal/types/vector.hpp>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <cereal/access.hpp>}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00012\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_geometry_g_l_t_f}{GeometryGLTF}}\ \{}
+\DoxyCodeLine{00013\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00014\ \ \ \ \ \mbox{\hyperlink{class_geometry_g_l_t_f}{GeometryGLTF}}();}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_geometry_g_l_t_f_1_1_polygon}{Polygon}}\ \{}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ std::vector<glm::dvec3>\ vertices;}
+\DoxyCodeLine{00018\ \ \ \ \ \};}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_geometry_g_l_t_f_1_1_triangle}{Triangle}}\ \{}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ glm::dvec3\ vertex1\ =\ glm::dvec3(0.0,\ 0.0,\ 0.0);}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ glm::dvec3\ vertex2\ =\ glm::dvec3(0.0,\ 0.0,\ 0.0);}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ glm::dvec3\ vertex3\ =\ glm::dvec3(0.0,\ 0.0,\ 0.0);}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_geometry_g_l_t_f_1_1_triangle}{Triangle}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_geometry_g_l_t_f_1_1_triangle}{Triangle}}(glm::dvec3\ v1p,\ glm::dvec3\ v2p,\ glm::dvec3\ v3p)\ :\ vertex1(v1p),\ vertex2(v2p),\ vertex3(v3p)\ \{\}}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{class_geometry_g_l_t_f_1_1_triangle_a63ad8010fa862b209105202bd344b83a}{index}};}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \textcolor{keyword}{friend}\ cereal::access;}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ Archive>}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_geometry_g_l_t_f_1_1_triangle_ad9566805ba5b75104b88d6c3497029eb}{serialize}}(Archive\&\ archive)\ \{}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \ \ \ \ archive(vertex1,\ vertex2,\ vertex3);}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00036\ \ \ \ \ \};}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00039\ \};}
+\DoxyCodeLine{00040\ }
+
+\end{DoxyCode}

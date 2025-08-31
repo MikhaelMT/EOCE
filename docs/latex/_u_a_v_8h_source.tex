@@ -1,0 +1,140 @@
+\doxysection{UAV.\+h}
+\hypertarget{_u_a_v_8h_source}{}\label{_u_a_v_8h_source}\index{D:/Projects/EOCE/include/UAV/UAV.h@{D:/Projects/EOCE/include/UAV/UAV.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}parse\_stl.h"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}stl\_reader.h"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}cereal/cereal.hpp"{}}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <cereal/archives/json.hpp>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <cereal/types/vector.hpp>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <cereal/access.hpp>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ "{}glm/glm.hpp"{}}}
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <glm/gtc/matrix\_transform.hpp>}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#define\ GLM\_ENABLE\_EXPERIMENTAL}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ <glm/gtx/vector\_angle.hpp>}}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \textcolor{preprocessor}{\#include\ "{}Transform.h"{}}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_object_geometry}{ObjectGeometry}}\ \{}
+\DoxyCodeLine{00022\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_object_geometry_1_1_triangle}{Triangle}}\ \{}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ glm::dvec3\ vertex1\ =\ glm::dvec3(0.0,\ 0.0,\ 0.0);}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ glm::dvec3\ vertex2\ =\ glm::dvec3(0.0,\ 0.0,\ 0.0);}
+\DoxyCodeLine{00028\ \ \ \ \ \ \ \ \ glm::dvec3\ vertex3\ =\ glm::dvec3(0.0,\ 0.0,\ 0.0);}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Triangle}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{class_object_geometry_1_1_triangle}{Triangle}}(glm::dvec3\ v1p,\ glm::dvec3\ v2p,\ glm::dvec3\ v3p)\ :\ vertex1(v1p),\ vertex2(v2p),\ vertex3(v3p)\ \{\}}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \textcolor{comment}{//Шаблон\ сериализации\ данных\ для\ сохранения/загрузки\ данных\ в/из\ JSON\ }}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \textcolor{keyword}{friend}\ cereal::access;}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ Archive>}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ serialize(Archive\&\ archive)\ \{}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ archive(vertex1,\ vertex2,\ vertex3);}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00039\ \ \ \ \ \};}
+\DoxyCodeLine{00040\ \};}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \textcolor{comment}{//Шаблон\ сериализации\ кастомного\ типа\ данных\ dvec3}}
+\DoxyCodeLine{00043\ \textcolor{keyword}{namespace\ }cereal\ \{}
+\DoxyCodeLine{00044\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ Archive>}
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{void}\ serialize(Archive\&\ ar,\ glm::dvec3\&\ vec)\ \{}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ ar(vec.x,\ vec.y,\ vec.z);}
+\DoxyCodeLine{00047\ \ \ \ \ \}}
+\DoxyCodeLine{00048\ \};}
+\DoxyCodeLine{00051\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_u_a_v}{UAV}}}
+\DoxyCodeLine{00052\ \{}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00056\ }
+\DoxyCodeLine{00057\ \ \ \ \ \mbox{\hyperlink{class_u_a_v}{UAV}}();}
+\DoxyCodeLine{00059\ \ \ \ \ \mbox{\hyperlink{class_transform}{Transform}}\ \mbox{\hyperlink{class_u_a_v_a17b99517fba065a336a05c51b1308e58}{transform}};}
+\DoxyCodeLine{00060\ \ \ \ \ \textcolor{keywordtype}{void}\ SetId(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id});}
+\DoxyCodeLine{00061\ \ \ \ \ \textcolor{keywordtype}{int}\ \textcolor{keyword}{const}\&\ GetId()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00062\ \ \ \ \ \textcolor{keywordtype}{void}\ SetName(std::string\ name);}
+\DoxyCodeLine{00063\ \ \ \ \ std::string\ \textcolor{keyword}{const}\&\ GetName()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keywordtype}{void}\ SetMaxSpeed(\textcolor{keywordtype}{double}\ maxSpeed);}
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetMaxSpeed()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{keywordtype}{void}\ SetAcceleration(\textcolor{keywordtype}{double}\ acceleration);}
+\DoxyCodeLine{00067\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetAcceleration()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00068\ \ \ \ \ \textcolor{keywordtype}{void}\ SetMass(\textcolor{keywordtype}{double}\ mass);}
+\DoxyCodeLine{00069\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetMass()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00070\ \ \ \ \ \textcolor{keywordtype}{void}\ SetPitchingMoment(\textcolor{keywordtype}{double}\ pitchingMoment);}
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetPitchingMoment()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00072\ \ \ \ \ \textcolor{keywordtype}{void}\ SetYawMoment(\textcolor{keywordtype}{double}\ yawMoment);}
+\DoxyCodeLine{00073\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetYawMoment()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00074\ \ \ \ \ \textcolor{keywordtype}{void}\ SetRollMoment(\textcolor{keywordtype}{double}\ rollMoment);}
+\DoxyCodeLine{00075\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetRollMoment()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00076\ }
+\DoxyCodeLine{00078\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_u_a_v_a849476a31b3e829696594c195b5819d5}{SetWorldPosition}}();}
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_u_a_v_a093d36e1fc37f21e911a78923609877f}{SetWorldPosition}}(glm::dvec3\ worldPosition);}
+\DoxyCodeLine{00084\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_u_a_v_a572832707e45e6ecfa5bce82f8faa98d}{SetGeometryProperties}}();}
+\DoxyCodeLine{00086\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_u_a_v_a9366430d9bd3a758d0bf9417b9b480e3}{RotateGeometry}}(glm::dmat4\ rotationMatrix);}
+\DoxyCodeLine{00087\ }
+\DoxyCodeLine{00089\ \ \ \ \ \textcolor{comment}{//Поворот\ ZXY\ вокруг\ мировой\ системы\ координат\ или\ локальной\ системы\ координат}}
+\DoxyCodeLine{00090\ \ \ \ \ \textcolor{comment}{//Применяет\ поворот\ на\ eulerAngles.z\ градусов\ вокруг\ оси\ Z,\ eulerAngles.x\ градусов\ вокруг\ оси\ X\ и\ eulerAngles.y\ градусов\ вокруг\ оси\ Y(в\ указанном\ порядке).}}
+\DoxyCodeLine{00091\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_u_a_v_a513fb80e00cf7fc7f8b1e21427e46256}{RotateGeometry}}(glm::dvec3\ eulerAngles,\ \mbox{\hyperlink{class_transform_a9de551dc5a76402c19c21281fb4ebb4a}{Transform::Space}}\ space=\ Transform::Space::Self);}
+\DoxyCodeLine{00093\ \ \ \ \ \textcolor{comment}{//Поворачивает\ объект\ вокруг\ заданной\ оси\ на\ число\ градусов,\ определяемое\ заданным\ углом.}}
+\DoxyCodeLine{00094\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_u_a_v_a576b3b2a34b0164807c87fcfa99076e0}{RotateGeometry}}(glm::dvec3\ axis,\ \textcolor{keywordtype}{double}\ angle,\ \mbox{\hyperlink{class_transform_a9de551dc5a76402c19c21281fb4ebb4a}{Transform::Space}}\ space=\ Transform::Space::Self);}
+\DoxyCodeLine{00096\ \ \ \ \ \textcolor{comment}{//Поворот\ с\ использованием\ кватерниона}}
+\DoxyCodeLine{00097\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_u_a_v_a298769d8e7ee518886048fda97f60968}{RotateGeometry}}(glm::dvec4\ quaternion);}
+\DoxyCodeLine{00103\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_u_a_v_ab6089e2098eee64f97ad4cf5fdfca4d1}{SetFileName}}(std::string\ uavFileName);}
+\DoxyCodeLine{00109\ \ \ \ \ std::vector<ObjectGeometry::Triangle>\ \mbox{\hyperlink{class_u_a_v_a4f4bb1aad06824d03ecd0e31b1ac99ac}{GetUavLocalObjectGeometry}}();}
+\DoxyCodeLine{00111\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_u_a_v_aa5d96269b13e59cdcde5fcd8857226c7}{UpdateGeometry}}();}
+\DoxyCodeLine{00116\ \ \ \ \ std::vector<ObjectGeometry::Triangle>\ \mbox{\hyperlink{class_u_a_v_ac08dcbc1b2e61ca9f902e254a9498ca9}{GetUavProjectionObjectGeometryProperties}}();}
+\DoxyCodeLine{00117\ }
+\DoxyCodeLine{00118\ \ \ \ \ \mbox{\hyperlink{class_transform}{Transform}}\ \textcolor{keyword}{const}\&\ GetTransform()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00126\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_u_a_v_a1cc2082dffb89bc895e96167086c9f86}{ProjectionOnPosition}}(glm::dvec3\ \&viewPosition,\ glm::dvec3\ \&leadPoint);}
+\DoxyCodeLine{00128\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_u_a_v_a87f88abeb5c38ced41494029dc9217db}{DebugDisplay}}();}
+\DoxyCodeLine{00130\ \ \ \ \ glm::dvec3\ \mbox{\hyperlink{class_u_a_v_a235009558191858a6d84670e0c1021b6}{projectedLeadPoint}};}
+\DoxyCodeLine{00131\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00132\ \ \ \ \ }
+\DoxyCodeLine{00133\ \ \ \ \ \textcolor{keywordtype}{int}\ id;}
+\DoxyCodeLine{00134\ \ \ \ \ std::string\ name;}
+\DoxyCodeLine{00135\ \ \ \ \ \textcolor{keywordtype}{double}\ maxSpeed;}
+\DoxyCodeLine{00136\ \ \ \ \ \textcolor{keywordtype}{double}\ acceleration;}
+\DoxyCodeLine{00137\ \ \ \ \ \textcolor{keywordtype}{double}\ mass;}
+\DoxyCodeLine{00138\ \ \ \ \ \textcolor{keywordtype}{double}\ pitchingMoment;}
+\DoxyCodeLine{00139\ \ \ \ \ \textcolor{keywordtype}{double}\ yawMoment;}
+\DoxyCodeLine{00140\ \ \ \ \ \textcolor{keywordtype}{double}\ rollMoment;}
+\DoxyCodeLine{00141\ \ \ \ \ \textcolor{comment}{//MAX\_SPEED,\ ACCELERATION,\ MASS,\ PITCHING\_MOMENT,\ YAW\_MOMENT,\ ROLL\_MOMENT,\ \_3D\_MODEL}}
+\DoxyCodeLine{00142\ }
+\DoxyCodeLine{00143\ \ \ \ \ }
+\DoxyCodeLine{00144\ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{00145\ \ \ \ \ \textcolor{keywordtype}{double}\ takeOffWeight;\textcolor{comment}{//Взлетная\ масса,\ кг}}
+\DoxyCodeLine{00146\ \ \ \ \ \textcolor{keywordtype}{double}\ flightHeight;\textcolor{comment}{//Высота\ полета,\ м}}
+\DoxyCodeLine{00147\ \ \ \ \ \textcolor{keywordtype}{double}\ flightVelocity;\textcolor{comment}{//Скорость\ полета,\ м/с}}
+\DoxyCodeLine{00148\ \ \ \ \ \textcolor{keywordtype}{double}\ wingspan;\textcolor{comment}{//Размах\ крыльев,\ м}}
+\DoxyCodeLine{00149\ \ \ \ \ \textcolor{keywordtype}{double}\ uavHeight;\textcolor{comment}{//Высота\ БПЛА,м}}
+\DoxyCodeLine{00150\ }
+\DoxyCodeLine{00151\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00152\ \ \ \ \ std::vector<ObjectGeometry::Triangle>uavLocalObjectGeometryProperties;}
+\DoxyCodeLine{00153\ \ \ \ \ glm::dvec3\ xAxis;}
+\DoxyCodeLine{00154\ \ \ \ \ glm::dvec3\ yAxis;}
+\DoxyCodeLine{00155\ \ \ \ \ glm::dvec3\ zAxis;}
+\DoxyCodeLine{00156\ \ \ \ \ glm::dvec3\ xAxisOnProjection;}
+\DoxyCodeLine{00157\ \ \ \ \ glm::dvec3\ yAxisOnProjection;}
+\DoxyCodeLine{00158\ \ \ \ \ glm::dvec3\ zAxisOnProjection;}
+\DoxyCodeLine{00159\ \ \ \ \ std::vector<ObjectGeometry::Triangle>uavWorldObjectGeometryProperties;}
+\DoxyCodeLine{00160\ \ \ \ \ std::vector<ObjectGeometry::Triangle>uavProjectionObjectGeometryProperties;}
+\DoxyCodeLine{00161\ \ \ \ \ glm::dvec3\ uavProjectedCenter;}
+\DoxyCodeLine{00162\ \ \ \ \ std::string\ uavFileName;}
+\DoxyCodeLine{00163\ }
+\DoxyCodeLine{00164\ \ \ \ \ \textcolor{comment}{//Шаблон\ сериализации\ данных\ для\ сохранения/загрузки\ данных\ в/из\ JSON\ }}
+\DoxyCodeLine{00165\ \ \ \ \ \textcolor{keyword}{friend}\ cereal::access;}
+\DoxyCodeLine{00166\ \ \ \ \ \textcolor{keyword}{template}\ <\textcolor{keyword}{class}\ Archive>}
+\DoxyCodeLine{00167\ \ \ \ \ \textcolor{keywordtype}{void}\ serialize(Archive\&\ archive)\ \{}
+\DoxyCodeLine{00168\ \ \ \ \ \ \ \ \ archive(uavLocalObjectGeometryProperties);}
+\DoxyCodeLine{00169\ \ \ \ \ \}}
+\DoxyCodeLine{00170\ }
+\DoxyCodeLine{00171\ \};}
+\DoxyCodeLine{00172\ }
+
+\end{DoxyCode}

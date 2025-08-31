@@ -1,0 +1,65 @@
+\doxysection{FCS.\+h}
+\hypertarget{_f_c_s_8h_source}{}\label{_f_c_s_8h_source}\index{D:/Projects/EOCE/include/WeaponSystem/FCS.h@{D:/Projects/EOCE/include/WeaponSystem/FCS.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}glm/glm.hpp"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}UAV.h"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00009\ \textcolor{comment}{//Класс\ СУО}}
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_fire_control_system}{FireControlSystem}}\ \{}
+\DoxyCodeLine{00011\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keyword}{enum\ class}\ TargetMovement\ \{\ rectilinear,\ hypothetical\ \};}
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{keyword}{enum\ class}\ TypeOfLead\ \ \ \ \ \{\ withoutTracking,\ tracking\ \};}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \ \ \ \ \mbox{\hyperlink{class_fire_control_system}{FireControlSystem}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00016\ }
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{class_fire_control_system}{FireControlSystem}}(TargetMovement\ typeOfMovement)}
+\DoxyCodeLine{00018\ \ \ \ \ \ \ \ \ :\ typeOfMovement(typeOfMovement),\ leadPoint(0.0,\ 0.0,\ 0.0),\ eta(0.0)\ \{\};}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{comment}{//Функция\ для\ расчета\ упрежденной\ точки,\ без\ учета\ маневра\ и\ ускорения\ (только\ прямолинейное\ и\ равномерное\ движение\ цели)}}
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{comment}{//Примечание:\ moveDirection\ указан\ в\ локальных\ координатах}}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{comment}{//Скорость\ в\ м/с}}
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{comment}{//Точка\ прицеливания\ =\ 1}}
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{keywordtype}{void}\ CalculateLeadPointViaSpeed(glm::dvec3\ shootingPosition,\ glm::dvec3\ targetPosition,\ glm::dvec3\ moveDirection,\ \textcolor{keywordtype}{double}\ speed,\ \textcolor{keywordtype}{double}\ distanceToTarget,\ std::map<double,\ double>\ estimatedTimeToArrivalMap);}
+\DoxyCodeLine{00025\ \ \ \ \ }
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{comment}{//Функция\ для\ выбора\ упрежденной\ точки}}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{comment}{//Точка\ прицеливания\ =\ 1,\ является\ результатом\ работы\ функции\ CalculateLeadPointViaSpeed\ или\ аналогичной\ функции}}
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{comment}{//Точки\ прицеливания\ =\ 2,\ 3,\ 4\ и\ т.д.\ рассчитываются\ на\ основании\ времени\ между\ выстрелами(timeBetweenShots)}}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{comment}{//Примечание:\ при\ выборе\ упрежденной\ точки,\ время\ полета\ до\ цели\ (ETA)\ рассчитывается\ как\ ETA+(timeBetweenShots*aimingPoint)}}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{void}\ CalculateLeadPointViaSpeedAndAimPoint(glm::dvec3\ shootingPosition,\ glm::dvec3\ targetPosition,\ glm::dvec3\ moveDirection,\ \textcolor{keywordtype}{int}\ aimingPoint,\ \textcolor{keywordtype}{double}\ timeBetweenShots,\ \textcolor{keywordtype}{double}\ speed,}
+\DoxyCodeLine{00031\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ distanceToTarget,\ std::map<double,\ double>\ estimatedTimeToArrivalMap);}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{void}\ CalculateLeadPointViaSpeedAndAimPoint(glm::dvec3\ shootingPosition,\ glm::dvec3\ targetPosition,\ glm::dvec3\ velocity,\ \textcolor{keywordtype}{int}\ aimingPoint,\ \textcolor{keywordtype}{double}\ timeBetweenShots,}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ distanceToTarget,\ std::map<double,\ double>\ estimatedTimeToArrivalMap);}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{comment}{//TODO:\ функция\ ниже}}
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{comment}{//void\ CalculateRawLeadPoint(glm::dvec3\ targetPosition,\ glm::dvec3\ targetVelocity,\ double\ distanceToTarget,\ std::map<double,\ double>\ estimatedTimeToArrivalMap);}}
+\DoxyCodeLine{00038\ }
+\DoxyCodeLine{00039\ \ \ \ \ glm::dvec3\ \textcolor{keyword}{const}\&\ GetLeadPoint()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetETA()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{void}\ SetTargetMovement(TargetMovement\ typeOfMovement);}
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keywordtype}{void}\ SetTypeOfLead(TypeOfLead\ typeOfLead);}
+\DoxyCodeLine{00044\ \ \ \ \ TypeOfLead\ typeOfLead\ =\ TypeOfLead::withoutTracking;}
+\DoxyCodeLine{00045\ }
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00047\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{comment}{//\ Точка\ упреждения\ считается\ исходя\ из\ данных\ о\ положении\ и\ скорости\ летательного\ аппарата}}
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{comment}{//\ Есть\ 2\ варианта\ расчета\ точки\ упреждения}}
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{comment}{//\ 1.\ Прямолинейный\ -\/\ вариант\ при\ котором\ точка\ упреждения\ берется\ исходя\ из\ данных\ о\ скорости\ (и\ ускорения)\ }}
+\DoxyCodeLine{00051\ \ \ \ \ \textcolor{comment}{//\ и\ направления\ движения\ без\ учета\ маневров}}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{comment}{//\ 2.\ "{}Гипотетический"{}\ -\/\ вариант\ при\ котором\ учитывается\ маневр\ цели}}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordtype}{double}\ FindETA(glm::dvec3\ shootingPosition,\ glm::dvec3\ targetPosition,\ glm::dvec3\ velocity,\ \textcolor{keywordtype}{double}\ distanceToTarget,\ std::map<double,\ double>\ estimatedTimeToArrivalMap);}
+\DoxyCodeLine{00055\ \ \ \ \ TargetMovement\ typeOfMovement\ =\ TargetMovement::rectilinear;}
+\DoxyCodeLine{00056\ \ \ \ \ \textcolor{keywordtype}{double}\ eta;}
+\DoxyCodeLine{00057\ \ \ \ \ glm::dvec3\ leadPoint;}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ \};}
+
+\end{DoxyCode}

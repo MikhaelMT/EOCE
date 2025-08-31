@@ -1,0 +1,34 @@
+\doxysection{Transform.\+h}
+\hypertarget{_transform_8h_source}{}\label{_transform_8h_source}\index{D:/Projects/EOCE/include/Core/Transform.h@{D:/Projects/EOCE/include/Core/Transform.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}glm/glm.hpp"{}}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}glm/gtc/quaternion.hpp"{}}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ <cctype>}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_transform}{Transform}}\ \{}
+\DoxyCodeLine{00011\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keyword}{enum\ class}\ \mbox{\hyperlink{class_transform_a9de551dc5a76402c19c21281fb4ebb4a}{Space}}\ \{}
+\DoxyCodeLine{00018\ \ \ \ \ \ \ \ \ Worlds,\ Self}
+\DoxyCodeLine{00019\ \ \ \ \ \};}
+\DoxyCodeLine{00020\ \ \ \ \ \mbox{\hyperlink{class_transform}{Transform}}()\ =\ \textcolor{keywordflow}{default};}
+\DoxyCodeLine{00022\ \ \ \ \ glm::dvec3\ \mbox{\hyperlink{class_transform_a627f085281435adc85d74ffbd4a499c6}{linearVelocity}}\ =\ glm::dvec3(0.0,\ 0.0,\ 0.0);}
+\DoxyCodeLine{00024\ \ \ \ \ glm::dvec3\ \mbox{\hyperlink{class_transform_aecfee605af55e0c6e555b5fdfd4f488a}{position}}\ =\ glm::dvec3(0.0,\ 0.0,\ 0.0);}
+\DoxyCodeLine{00027\ \ \ \ \ glm::dvec3\ \mbox{\hyperlink{class_transform_a2a59ee36e01914c88e62cc02f783c63c}{eulerAngles}}\ =\ glm::vec3(0.0,\ 0.0,\ 0.0);}
+\DoxyCodeLine{00028\ \ \ \ \ }
+\DoxyCodeLine{00029\ \ \ \ \ glm::dvec3\ localAxisX\ =\ glm::vec3(1.0,\ 0.0,\ 0.0);}
+\DoxyCodeLine{00030\ \ \ \ \ glm::dvec3\ localAxisY\ =\ glm::vec3(0.0,\ 1.0,\ 0.0);}
+\DoxyCodeLine{00031\ \ \ \ \ glm::dvec3\ localAxisZ\ =\ glm::vec3(0.0,\ 0.0,\ 1.0);}
+\DoxyCodeLine{00032\ \ \ \ \ glm::dquat\ quaternion\ =\ glm::dquat(1.0,0.0,0.0,0.0);}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_transform_a50a0bc96b2c403ba37cfcc5abb8289fa}{RotationToQuat}}(\textcolor{keywordtype}{double}\ angleDegrees,\ \textcolor{keyword}{const}\ glm::dvec3\ rotationAxis);}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{void}\ ResetRotation();}
+\DoxyCodeLine{00036\ \ \ \ \ }
+\DoxyCodeLine{00037\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_transform_a132c6c9b4191ea02e3285a164500bd4d}{rotateLocalAxis}}();}
+\DoxyCodeLine{00040\ \};}
+
+\end{DoxyCode}

@@ -1,0 +1,191 @@
+\doxysection{Класс Ammo}
+\hypertarget{class_ammo}{}\label{class_ammo}\index{Ammo@{Ammo}}
+
+
+Класс патрона  
+
+
+
+
+{\ttfamily \#include $<$Ammo.\+h$>$}
+
+
+
+Граф связей класса Ammo\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=550pt]{class_ammo__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_ammo_aaed6d206eb01be09ffa17d7f40763b7d}\label{class_ammo_aaed6d206eb01be09ffa17d7f40763b7d} 
+void {\bfseries Set\+Id} (int id)
+\item 
+\Hypertarget{class_ammo_ac28b9348f0a28f0714732e3dc8f8501a}\label{class_ammo_ac28b9348f0a28f0714732e3dc8f8501a} 
+void {\bfseries Set\+Name} (std\+::string name)
+\item 
+\Hypertarget{class_ammo_a5055a21c9887cd1bb852adfb29582198}\label{class_ammo_a5055a21c9887cd1bb852adfb29582198} 
+void {\bfseries Set\+Caliber} (double caliber)
+\item 
+\Hypertarget{class_ammo_aa999734aaba611779c962e9166c07d0e}\label{class_ammo_aa999734aaba611779c962e9166c07d0e} 
+void {\bfseries Set\+Max\+Range} (double max\+Range)
+\item 
+\Hypertarget{class_ammo_a48e9fbdd40b125afe9ebff5bdfe3c695}\label{class_ammo_a48e9fbdd40b125afe9ebff5bdfe3c695} 
+void {\bfseries Set\+Mass} (double mass)
+\item 
+\Hypertarget{class_ammo_a9529c5e4116889e35a161bb9c9778b4b}\label{class_ammo_a9529c5e4116889e35a161bb9c9778b4b} 
+void {\bfseries Set\+Muzzle\+Velocity} (double muzzle\+Velocity)
+\item 
+\Hypertarget{class_ammo_a4428bfa3e998babc66e7bed39680ce02}\label{class_ammo_a4428bfa3e998babc66e7bed39680ce02} 
+std\+::map$<$ double, double $>$ \& {\bfseries Get\+Estimated\+Time\+Arrival} ()
+\item 
+\Hypertarget{class_ammo_a2dd84a4be8aade6f5380f7f4535b0c72}\label{class_ammo_a2dd84a4be8aade6f5380f7f4535b0c72} 
+void {\bfseries Insert\+Estimated\+Time\+To\+Arrival} (double distance, double estimated\+Time\+To\+Arrival)
+\begin{DoxyCompactList}\small\item\em Метод для заполнения переменной estimated\+Time\+To\+Arrival. \end{DoxyCompactList}\item 
+\Hypertarget{class_ammo_ab271d3a74b74669247838dfb587f4478}\label{class_ammo_ab271d3a74b74669247838dfb587f4478} 
+void {\bfseries Insert\+Estimated\+Angle\+Of\+Incidence} (double distance, double angle\+Of\+Incidence)
+\begin{DoxyCompactList}\small\item\em Метод для заполнения переменной estimated\+Angle\+Of\+Incidence. \end{DoxyCompactList}\item 
+\Hypertarget{class_ammo_a3aa213b003da3ed7ba7893c31289fc55}\label{class_ammo_a3aa213b003da3ed7ba7893c31289fc55} 
+void {\bfseries Insert\+Measures\+Of\+Dispersion} (double distance, double dispersion\+Horizontal, double dispersion\+Vertical, double mean\+DeviationX, double mean\+DeviationY)
+\begin{DoxyCompactList}\small\item\em Метод для заполнения переменной measures\+Of\+Dispersion\+Map. \end{DoxyCompactList}\item 
+\Hypertarget{class_ammo_a2f906b54e641e47188110f96a1e46e30}\label{class_ammo_a2f906b54e641e47188110f96a1e46e30} 
+void {\bfseries Replace\+Exist\+Dispersion\+Horizontal} (double distance, double dispersion\+Horizontal)
+\item 
+\Hypertarget{class_ammo_abe138861794c9827c66e51ae4217196e}\label{class_ammo_abe138861794c9827c66e51ae4217196e} 
+void {\bfseries Replace\+Exist\+Dispersion\+Vertical} (double distance, double dispersion\+Vertical)
+\item 
+\Hypertarget{class_ammo_af54966e1f9db1ffa9c1ba5a3793e74b5}\label{class_ammo_af54966e1f9db1ffa9c1ba5a3793e74b5} 
+void {\bfseries Replace\+Exist\+Mean\+DeviationX} (double distance, double mean\+DeviationX)
+\item 
+\Hypertarget{class_ammo_a811734d11f5ac277c553075082e07111}\label{class_ammo_a811734d11f5ac277c553075082e07111} 
+void {\bfseries Replace\+Exist\+Mean\+DeviationY} (double distance, double mean\+DeviationY)
+\item 
+\Hypertarget{class_ammo_ad48f6a8d4ad86ea86b15e72e80b748cf}\label{class_ammo_ad48f6a8d4ad86ea86b15e72e80b748cf} 
+double const \& {\bfseries Get\+Id} () const
+\item 
+\Hypertarget{class_ammo_a9df9b6d3348d85bc00f52d8fb75afcc9}\label{class_ammo_a9df9b6d3348d85bc00f52d8fb75afcc9} 
+std\+::string const \& {\bfseries Get\+Name} () const
+\item 
+\Hypertarget{class_ammo_a8d360331a2db4e60a347d091841efdd1}\label{class_ammo_a8d360331a2db4e60a347d091841efdd1} 
+double const \& {\bfseries Get\+Caliber} () const
+\item 
+\Hypertarget{class_ammo_a35ed3e8f22a627971eac77930c8984fa}\label{class_ammo_a35ed3e8f22a627971eac77930c8984fa} 
+double const \& {\bfseries Get\+Max\+Range} () const
+\item 
+\Hypertarget{class_ammo_a90215131dbebc7c238255c55ece903fd}\label{class_ammo_a90215131dbebc7c238255c55ece903fd} 
+double const \& {\bfseries Get\+Mass} () const
+\item 
+\Hypertarget{class_ammo_ac725e8b1a55901484e28097985f1b51a}\label{class_ammo_ac725e8b1a55901484e28097985f1b51a} 
+double const \& {\bfseries Get\+Muzzle\+Velocity} () const
+\item 
+std\+::map$<$ double, \mbox{\hyperlink{class_measures_of_dispersion}{Measures\+Of\+Dispersion}} $>$ \mbox{\hyperlink{class_ammo_ae83df91e0e968fd4f70284403b564f82}{Save\+Measures\+Of\+Dispersion\+To\+DB}} () const
+\item 
+std\+::map$<$ double, \mbox{\hyperlink{class_measures_of_dispersion}{Measures\+Of\+Dispersion}} $>$ \& \mbox{\hyperlink{class_ammo_a6118a9757ce420d07fc48a438dd46437}{Load\+Measures\+Of\+Dispersion\+From\+DB}} ()
+\item 
+\Hypertarget{class_ammo_a52cfd408b1b3aa88ede0f20fd3470892}\label{class_ammo_a52cfd408b1b3aa88ede0f20fd3470892} 
+double const \& {\bfseries Get\+Dispersion\+Horizontal} (double distance) const
+\item 
+\Hypertarget{class_ammo_a27f105279e851c12d617ef303e0b7075}\label{class_ammo_a27f105279e851c12d617ef303e0b7075} 
+double const \& {\bfseries Get\+Dispersion\+Vertical} (double distance) const
+\item 
+\Hypertarget{class_ammo_a39c550688a18452d11cb6c522c984627}\label{class_ammo_a39c550688a18452d11cb6c522c984627} 
+double const \& {\bfseries Get\+Mean\+DeviationX} (double distance) const
+\item 
+\Hypertarget{class_ammo_ad483ce5547391712210c9d5b1399dd2f}\label{class_ammo_ad483ce5547391712210c9d5b1399dd2f} 
+double const \& {\bfseries Get\+Mean\+DeviationY} (double distance) const
+\item 
+\Hypertarget{class_ammo_a81b60f2b8a8917ada77953ea86395655}\label{class_ammo_a81b60f2b8a8917ada77953ea86395655} 
+std\+::map$<$ double, \mbox{\hyperlink{class_measures_of_dispersion}{Measures\+Of\+Dispersion}} $>$ const \& {\bfseries Get\+Measures\+Of\+Dispersion\+Map} () const
+\item 
+\Hypertarget{class_ammo_a2a30c5c993f1e7440d31a7be33095238}\label{class_ammo_a2a30c5c993f1e7440d31a7be33095238} 
+std\+::map$<$ double, double $>$ const \& {\bfseries Get\+Estimated\+Time\+To\+Arrival\+Map} () const
+\item 
+double \mbox{\hyperlink{class_ammo_addfe596833b2b10ea8c0d852428159df}{Get\+Estimated\+Time\+To\+Arrival}} (double distance\+To\+Target)
+\begin{DoxyCompactList}\small\item\em Метод для получения времени полета пули \end{DoxyCompactList}\item 
+\Hypertarget{class_ammo_a0db5e92de7dcd67626114ea13c6c9e97}\label{class_ammo_a0db5e92de7dcd67626114ea13c6c9e97} 
+std\+::map$<$ double, double $>$ const \& {\bfseries Get\+Estimated\+Angle\+Of\+Incidence\+Map} () const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_ammo_a8ef7dd86dd00ec44391b34d48d13ad09}\label{class_ammo_a8ef7dd86dd00ec44391b34d48d13ad09} 
+{\footnotesize template$<$class Archive $>$ }\\void {\bfseries serialize} (Archive \&archive)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_ammo_aeaa2f43656edd97b97559a5e3876da07}\label{class_ammo_aeaa2f43656edd97b97559a5e3876da07} 
+int {\bfseries id}
+\item 
+\Hypertarget{class_ammo_aa2c51af885675945b41a7d5581898dc7}\label{class_ammo_aa2c51af885675945b41a7d5581898dc7} 
+std\+::string {\bfseries name}
+\item 
+\Hypertarget{class_ammo_aec099bacfe062b8c147dd6253ab01f43}\label{class_ammo_aec099bacfe062b8c147dd6253ab01f43} 
+double {\bfseries caliber}
+\item 
+\Hypertarget{class_ammo_a98f0aaa86c55c1251da34d180487a538}\label{class_ammo_a98f0aaa86c55c1251da34d180487a538} 
+double {\bfseries max\+Range}
+\item 
+\Hypertarget{class_ammo_a16034b39d8114078308e7804770d15b7}\label{class_ammo_a16034b39d8114078308e7804770d15b7} 
+double {\bfseries mass}
+\item 
+\Hypertarget{class_ammo_a14fa7dd02a85b5726999d9e110e2f497}\label{class_ammo_a14fa7dd02a85b5726999d9e110e2f497} 
+double {\bfseries muzzle\+Velocity}
+\item 
+\Hypertarget{class_ammo_adbc79508482a40e524adb1c3f40b5c6e}\label{class_ammo_adbc79508482a40e524adb1c3f40b5c6e} 
+std\+::map$<$ double, double $>$ {\bfseries estimated\+Time\+To\+Arrival\+Map}
+\item 
+\Hypertarget{class_ammo_a5b86b5d3abe4dd3500f3ae02ec429610}\label{class_ammo_a5b86b5d3abe4dd3500f3ae02ec429610} 
+std\+::map$<$ double, \mbox{\hyperlink{class_measures_of_dispersion}{Measures\+Of\+Dispersion}} $>$ {\bfseries measures\+Of\+Dispersion\+Map}
+\item 
+\Hypertarget{class_ammo_a68c3d1c38b9727be662c6c74e7d0f153}\label{class_ammo_a68c3d1c38b9727be662c6c74e7d0f153} 
+std\+::map$<$ double, double $>$ {\bfseries estimated\+Angle\+Of\+Incidence}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс патрона 
+
+\doxysubsection{Методы}
+\Hypertarget{class_ammo_addfe596833b2b10ea8c0d852428159df}\index{Ammo@{Ammo}!GetEstimatedTimeToArrival@{GetEstimatedTimeToArrival}}
+\index{GetEstimatedTimeToArrival@{GetEstimatedTimeToArrival}!Ammo@{Ammo}}
+\doxysubsubsection{\texorpdfstring{GetEstimatedTimeToArrival()}{GetEstimatedTimeToArrival()}}
+{\footnotesize\ttfamily \label{class_ammo_addfe596833b2b10ea8c0d852428159df} 
+double Ammo\+::\+Get\+Estimated\+Time\+To\+Arrival (\begin{DoxyParamCaption}\item[{double}]{distance\+To\+Target}{}\end{DoxyParamCaption})}
+
+
+
+Метод для получения времени полета пули 
+
+\begin{DoxyWarning}{Предупреждения}
+Перед использованием метода необходимо заполнить переменную estimated\+Time\+To\+Arrival\+Map~\newline
+
+
+Для получения времени полета пули используется метод интерполяции полинома 4 порядка 
+\end{DoxyWarning}
+\Hypertarget{class_ammo_a6118a9757ce420d07fc48a438dd46437}\index{Ammo@{Ammo}!LoadMeasuresOfDispersionFromDB@{LoadMeasuresOfDispersionFromDB}}
+\index{LoadMeasuresOfDispersionFromDB@{LoadMeasuresOfDispersionFromDB}!Ammo@{Ammo}}
+\doxysubsubsection{\texorpdfstring{LoadMeasuresOfDispersionFromDB()}{LoadMeasuresOfDispersionFromDB()}}
+{\footnotesize\ttfamily \label{class_ammo_a6118a9757ce420d07fc48a438dd46437} 
+std\+::map$<$ double, \mbox{\hyperlink{class_measures_of_dispersion}{Measures\+Of\+Dispersion}} $>$ \& Ammo\+::\+Load\+Measures\+Of\+Dispersion\+From\+DB (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Возвращает}
+measures\+Of\+Dispersion\+Map 
+\end{DoxyReturn}
+\Hypertarget{class_ammo_ae83df91e0e968fd4f70284403b564f82}\index{Ammo@{Ammo}!SaveMeasuresOfDispersionToDB@{SaveMeasuresOfDispersionToDB}}
+\index{SaveMeasuresOfDispersionToDB@{SaveMeasuresOfDispersionToDB}!Ammo@{Ammo}}
+\doxysubsubsection{\texorpdfstring{SaveMeasuresOfDispersionToDB()}{SaveMeasuresOfDispersionToDB()}}
+{\footnotesize\ttfamily \label{class_ammo_ae83df91e0e968fd4f70284403b564f82} 
+std\+::map$<$ double, \mbox{\hyperlink{class_measures_of_dispersion}{Measures\+Of\+Dispersion}} $>$ Ammo\+::\+Save\+Measures\+Of\+Dispersion\+To\+DB (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+\begin{DoxyReturn}{Возвращает}
+measures\+Of\+Dispersion\+Map 
+\end{DoxyReturn}
+
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/\+Projects/\+EOCE/include/\+Weapon\+System/Ammo.\+h\end{DoxyCompactItemize}

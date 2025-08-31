@@ -1,0 +1,40 @@
+\doxysection{Initial\+Data.\+h}
+\hypertarget{_initial_data_8h_source}{}\label{_initial_data_8h_source}\index{D:/Projects/EOCE/include/Core/InitialData.h@{D:/Projects/EOCE/include/Core/InitialData.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ "{}glm/glm.hpp"{}}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <set>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_initial_data}{InitialData}}\ \{}
+\DoxyCodeLine{00010\ }
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keyword}{struct\ }\mbox{\hyperlink{struct_initial_data_1_1_coordinates}{Coordinates}}\ \{}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{struct_initial_data_1_1_coordinates_aacac246f84205437aea2d05ec2223333}{range}};}
+\DoxyCodeLine{00015\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{struct_initial_data_1_1_coordinates_a71de60468c4a06e7347dfbc9e770dd76}{parameter}};}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{struct_initial_data_1_1_coordinates_ab0bf57ab828e168b3cacd35617b1fc79}{height}};}
+\DoxyCodeLine{00018\ \ \ \ \ \};}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{struct_initial_data_ab10675b0bf20d3191b4db978fd2e3f71}{simulationCount}};}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00023\ \ \ \ \ std::vector<double>\ \mbox{\hyperlink{struct_initial_data_ad9a8b5770e4ec2d440a023398c02c330}{slantRangeC}};}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00026\ \ \ \ \ glm::dvec3\ \mbox{\hyperlink{struct_initial_data_a971b8d08c8be68d7200ce9c970b18760}{normalizedVectorAngle}};}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00029\ \ \ \ \ std::vector<Coordinates>\ \mbox{\hyperlink{struct_initial_data_a297a3e5e6d1aca0dca1a69820bdd272e}{initVector}};}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00032\ \ \ \ \ glm::dvec3\ \mbox{\hyperlink{struct_initial_data_ac53d7ce714ef2d63080a74eb396b14fe}{linearVelocity}};}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{struct_initial_data_aa5fe395d770bbfe6da93c36eafb0e8a1}{burstLength}};}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{struct_initial_data_a0b79733c11de5ae9aed08a075f83e79c}{workTime}};}
+\DoxyCodeLine{00040\ }
+\DoxyCodeLine{00042\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{struct_initial_data_a07f7c8c001ba35e458776f5060ea7b6c}{ammoCapacity}};}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \mbox{\hyperlink{struct_initial_data_af1600d82a3d5a84f8937e6f9547998bd}{aimPoint}};}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00047\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ GetBurstQuantity()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{struct_initial_data_a07f7c8c001ba35e458776f5060ea7b6c}{ammoCapacity}}\ /\ \mbox{\hyperlink{struct_initial_data_aa5fe395d770bbfe6da93c36eafb0e8a1}{burstLength}};\ \}}
+\DoxyCodeLine{00048\ \};}
+
+\end{DoxyCode}

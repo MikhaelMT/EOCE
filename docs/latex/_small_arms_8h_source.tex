@@ -1,0 +1,33 @@
+\doxysection{Small\+Arms.\+h}
+\hypertarget{_small_arms_8h_source}{}\label{_small_arms_8h_source}\index{D:/Projects/EOCE/include/WeaponSystem/SmallArms.h@{D:/Projects/EOCE/include/WeaponSystem/SmallArms.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_small_arms}{SmallArms}}\ \{}
+\DoxyCodeLine{00008\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00009\ \ \ \ \ \textcolor{keywordtype}{void}\ SetId(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id});}
+\DoxyCodeLine{00010\ \ \ \ \ \textcolor{keywordtype}{void}\ SetName(std::string\ name);}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keywordtype}{void}\ SetRateOfFire(\textcolor{keywordtype}{double}\ rateOfFire);}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{comment}{//void\ InsertEstimatedAngleOfIncidence(double\ distance,\ double\ angleOfIncidence);}}
+\DoxyCodeLine{00013\ }
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetId()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00015\ \ \ \ \ std::string\ \textcolor{keyword}{const}\&\ GetName()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keywordtype}{double}\ \textcolor{keyword}{const}\&\ GetRateOfFire()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_small_arms_a6de1d5e00baed07018626abcb4d26a67}{GetTimeBetweenShots}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00023\ }
+\DoxyCodeLine{00024\ \ \ \ \ \textcolor{comment}{//std::map<double,\ double>\ const\&\ GetEstimatedAngleOfIncidence()\ const;}}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00028\ \ \ \ \ \textcolor{keywordtype}{int}\ id;}
+\DoxyCodeLine{00029\ \ \ \ \ std::string\ name;}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{double}\ rateOfFire;}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \};}
+
+\end{DoxyCode}

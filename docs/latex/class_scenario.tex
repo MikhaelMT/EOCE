@@ -1,0 +1,119 @@
+\doxysection{Класс Scenario}
+\hypertarget{class_scenario}{}\label{class_scenario}\index{Scenario@{Scenario}}
+
+
+Класс для вызова различных сценариев стрельбы по цели  
+
+
+
+
+{\ttfamily \#include $<$Scenario.\+h$>$}
+
+
+
+Граф связей класса Scenario\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=157pt]{class_scenario__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые типы}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_scenario_aeffce9d131280eb88e6d77e60bcdd4f6}\label{class_scenario_aeffce9d131280eb88e6d77e60bcdd4f6} 
+enum class \mbox{\hyperlink{class_scenario_aeffce9d131280eb88e6d77e60bcdd4f6}{Scenario\+Type}} \{ {\bfseries Static}
+, {\bfseries Noze\+Dive}
+, {\bfseries Fly\+Past}
+ \}
+\begin{DoxyCompactList}\small\item\em Перечисление для хранения типа сценария \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{class_scenario_a6cee723813d834693b726f8d3e5409ed}{Static\+Target}} (\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}} weapon\+System, \mbox{\hyperlink{class_u_a_v}{UAV}} uav, \mbox{\hyperlink{struct_initial_data}{Initial\+Data}} initial\+Data)
+\begin{DoxyCompactList}\small\item\em Функция стрельбы по статичной цели \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_scenario_a324e4fd2f44af680fc758447e987e4ff}{Nose\+Dive}} (\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}} weapon\+System, \mbox{\hyperlink{class_u_a_v}{UAV}} uav, \mbox{\hyperlink{struct_initial_data}{Initial\+Data}} initial\+Data)
+\begin{DoxyCompactList}\small\item\em Функция стрельбы по пикирующей цели \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_scenario_a5cb6fa95fdc524357f3378a7faff8d9f}{Fly\+Past}} (\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}} weapon\+System, \mbox{\hyperlink{class_u_a_v}{UAV}} uav, \mbox{\hyperlink{struct_initial_data}{Initial\+Data}} initial\+Data)
+\begin{DoxyCompactList}\small\item\em Функция стрельбы по цели, пролетающей мимо комплекса \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для вызова различных сценариев стрельбы по цели 
+
+Сценарии\+:~\newline
+ -\/Сценарий стрельбы по статичной цели;~\newline
+ -\/Сценарий стрельбы по пикирующей цели;~\newline
+ -\/Сценарий стрельбы по цели, пролетающей мимо комплекса;~\newline
+ ~\newline
+Примечание\+: конкретная стрельба по цели осуществляется через класс \doxylink{class_shooting_model}{Shooting\+Model} 
+
+\doxysubsection{Методы}
+\Hypertarget{class_scenario_a5cb6fa95fdc524357f3378a7faff8d9f}\index{Scenario@{Scenario}!FlyPast@{FlyPast}}
+\index{FlyPast@{FlyPast}!Scenario@{Scenario}}
+\doxysubsubsection{\texorpdfstring{FlyPast()}{FlyPast()}}
+{\footnotesize\ttfamily \label{class_scenario_a5cb6fa95fdc524357f3378a7faff8d9f} 
+void Scenario\+::\+Fly\+Past (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}}}]{weapon\+System}{, }\item[{\mbox{\hyperlink{class_u_a_v}{UAV}}}]{uav}{, }\item[{\mbox{\hyperlink{struct_initial_data}{Initial\+Data}}}]{initial\+Data}{}\end{DoxyParamCaption})}
+
+
+
+Функция стрельбы по цели, пролетающей мимо комплекса 
+
+В результате выполнения функции будут получены результаты в папку RESULTS
+
+
+\begin{DoxyParams}{Аргументы}
+{\em weapon\+System} & комплекс противодействия БПЛА \\
+\hline
+{\em uav} & БПЛА \\
+\hline
+{\em initial\+Data} & исходные данные для расчета \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_scenario_a324e4fd2f44af680fc758447e987e4ff}\index{Scenario@{Scenario}!NoseDive@{NoseDive}}
+\index{NoseDive@{NoseDive}!Scenario@{Scenario}}
+\doxysubsubsection{\texorpdfstring{NoseDive()}{NoseDive()}}
+{\footnotesize\ttfamily \label{class_scenario_a324e4fd2f44af680fc758447e987e4ff} 
+void Scenario\+::\+Nose\+Dive (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}}}]{weapon\+System}{, }\item[{\mbox{\hyperlink{class_u_a_v}{UAV}}}]{uav}{, }\item[{\mbox{\hyperlink{struct_initial_data}{Initial\+Data}}}]{initial\+Data}{}\end{DoxyParamCaption})}
+
+
+
+Функция стрельбы по пикирующей цели 
+
+В результате выполнения функции будут получены результаты в папку RESULTS
+
+
+\begin{DoxyParams}{Аргументы}
+{\em weapon\+System} & комплекс противодействия БПЛА \\
+\hline
+{\em uav} & БПЛА \\
+\hline
+{\em initial\+Data} & исходные данные для расчета \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_scenario_a6cee723813d834693b726f8d3e5409ed}\index{Scenario@{Scenario}!StaticTarget@{StaticTarget}}
+\index{StaticTarget@{StaticTarget}!Scenario@{Scenario}}
+\doxysubsubsection{\texorpdfstring{StaticTarget()}{StaticTarget()}}
+{\footnotesize\ttfamily \label{class_scenario_a6cee723813d834693b726f8d3e5409ed} 
+void Scenario\+::\+Static\+Target (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{class_a_d_s_p_weapon_system}{ADSPWeapon\+System}}}]{weapon\+System}{, }\item[{\mbox{\hyperlink{class_u_a_v}{UAV}}}]{uav}{, }\item[{\mbox{\hyperlink{struct_initial_data}{Initial\+Data}}}]{initial\+Data}{}\end{DoxyParamCaption})}
+
+
+
+Функция стрельбы по статичной цели 
+
+В результате выполнения функции будут получены результаты в папку RESULTS
+
+
+\begin{DoxyParams}{Аргументы}
+{\em weapon\+System} & комплекс противодействия БПЛА \\
+\hline
+{\em uav} & БПЛА \\
+\hline
+{\em initial\+Data} & исходные данные для расчета \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/\+Projects/\+EOCE/include/\+Calculations/Scenario.\+h\end{DoxyCompactItemize}

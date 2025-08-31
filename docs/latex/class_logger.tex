@@ -1,0 +1,100 @@
+\doxysection{Класс Logger}
+\hypertarget{class_logger}{}\label{class_logger}\index{Logger@{Logger}}
+
+
+Класс для написания логов  
+
+
+
+
+{\ttfamily \#include $<$logger.\+h$>$}
+
+
+
+Граф связей класса Logger\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=209pt]{class_logger__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static void \mbox{\hyperlink{class_logger_a4f4ecd47f89133020443b2d6ac6fadaf}{write\+Log}} (const std\+::string \&message, spdlog\+::level\+::level\+\_\+enum level)
+\begin{DoxyCompactList}\small\item\em Функция для записи данных в файл data.\+log. \end{DoxyCompactList}\item 
+static void \mbox{\hyperlink{class_logger_a6559ceeaae67cbed2dd2106fb76afee3}{write\+Log\+Data}} (const std\+::string \&message, spdlog\+::level\+::level\+\_\+enum level)
+\begin{DoxyCompactList}\small\item\em Функция для записи данных в файл important\+Data.\+log. \end{DoxyCompactList}\item 
+\Hypertarget{class_logger_adc4c17ef6c5713dbbc7adca3ebbd484d}\label{class_logger_adc4c17ef6c5713dbbc7adca3ebbd484d} 
+static std\+::string {\bfseries pair\+To\+String} (const std\+::pair$<$ double, double $>$ \&p)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static std\+::shared\+\_\+ptr$<$ spdlog\+::logger $>$ \mbox{\hyperlink{class_logger_addfaa761d431ad78e5a2acedc5ef4564}{get\+Logger\+Data}} ()
+\item 
+static std\+::shared\+\_\+ptr$<$ spdlog\+::logger $>$ \mbox{\hyperlink{class_logger_a813f52462f712d80979108d8fbd2882f}{get\+Logger\+Important\+Data}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для написания логов 
+
+\doxysubsection{Методы}
+\Hypertarget{class_logger_addfaa761d431ad78e5a2acedc5ef4564}\index{Logger@{Logger}!getLoggerData@{getLoggerData}}
+\index{getLoggerData@{getLoggerData}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{getLoggerData()}{getLoggerData()}}
+{\footnotesize\ttfamily \label{class_logger_addfaa761d431ad78e5a2acedc5ef4564} 
+static std\+::shared\+\_\+ptr$<$ spdlog\+::logger $>$ Logger\+::get\+Logger\+Data (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\begin{DoxyReturn}{Возвращает}
+logger spdlog\+::rotating\+\_\+logger\+\_\+mt("{}logger"{}, "{}logs/\+Data.\+log"{}, 50 \texorpdfstring{$\ast$}{*} 1024 \texorpdfstring{$\ast$}{*} 1024, 10); 
+\end{DoxyReturn}
+\Hypertarget{class_logger_a813f52462f712d80979108d8fbd2882f}\index{Logger@{Logger}!getLoggerImportantData@{getLoggerImportantData}}
+\index{getLoggerImportantData@{getLoggerImportantData}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{getLoggerImportantData()}{getLoggerImportantData()}}
+{\footnotesize\ttfamily \label{class_logger_a813f52462f712d80979108d8fbd2882f} 
+static std\+::shared\+\_\+ptr$<$ spdlog\+::logger $>$ Logger\+::get\+Logger\+Important\+Data (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+\begin{DoxyReturn}{Возвращает}
+logger spdlog\+::rotating\+\_\+logger\+\_\+mt("{}logger\+Important\+Data"{}, "{}logs/\+Important\+Data.\+log"{}, 50 \texorpdfstring{$\ast$}{*} 1024 \texorpdfstring{$\ast$}{*} 1024, 10); 
+\end{DoxyReturn}
+\Hypertarget{class_logger_a4f4ecd47f89133020443b2d6ac6fadaf}\index{Logger@{Logger}!writeLog@{writeLog}}
+\index{writeLog@{writeLog}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{writeLog()}{writeLog()}}
+{\footnotesize\ttfamily \label{class_logger_a4f4ecd47f89133020443b2d6ac6fadaf} 
+static void Logger\+::write\+Log (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message}{, }\item[{spdlog\+::level\+::level\+\_\+enum}]{level}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Функция для записи данных в файл data.\+log. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em message} & Строка для записи в файл \\
+\hline
+{\em level} & Уровень записи (см. документацию spdlog) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_logger_a6559ceeaae67cbed2dd2106fb76afee3}\index{Logger@{Logger}!writeLogData@{writeLogData}}
+\index{writeLogData@{writeLogData}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{writeLogData()}{writeLogData()}}
+{\footnotesize\ttfamily \label{class_logger_a6559ceeaae67cbed2dd2106fb76afee3} 
+static void Logger\+::write\+Log\+Data (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{message}{, }\item[{spdlog\+::level\+::level\+\_\+enum}]{level}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Функция для записи данных в файл important\+Data.\+log. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em message} & Строка для записи в файл \\
+\hline
+{\em level} & Уровень записи (см. документацию spdlog) \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/\+Projects/\+EOCE/include/\+Core/logger.\+h\end{DoxyCompactItemize}

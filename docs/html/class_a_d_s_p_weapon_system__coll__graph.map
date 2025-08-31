@@ -1,0 +1,15 @@
+<map id="ADSPWeaponSystem" name="ADSPWeaponSystem">
+<area shape="rect" id="Node000001" title="Класс комплекса поражения" alt="" coords="382,1168,522,1237"/>
+<area shape="rect" id="Node000002" href="$class_transform.html" title="Класс хранящий информацию о геометрических параметрах объекта" alt="" coords="5,501,128,763"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="55,762,56,846,67,937,78,982,94,1025,115,1065,142,1102,165,1124,190,1143,248,1170,309,1187,366,1196,365,1201,307,1192,246,1175,188,1147,161,1128,138,1106,111,1068,89,1027,73,983,62,938,50,847,50,762"/>
+<area shape="rect" id="Node000003" href="$class_small_arms.html" title="                            " alt="" coords="153,512,320,752"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="244,751,253,833,270,923,296,1016,314,1060,334,1103,356,1132,382,1156,379,1160,352,1135,330,1105,309,1062,291,1017,265,924,248,833,239,752"/>
+<area shape="rect" id="Node000004" href="$class_r_w_s.html" title=" " alt="" coords="344,288,561,976"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="455,976,455,1151,450,1151,450,976"/>
+<area shape="rect" id="Node000005" href="$class_utilities.html" title=" " alt="" coords="415,5,490,96"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="455,96,455,271,450,271,450,96"/>
+<area shape="rect" id="Node000006" href="$class_ammo.html" title="Класс патрона" alt="" coords="585,160,816,1104"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="587,1085,574,1106,550,1135,522,1160,519,1156,546,1131,570,1102,583,1082"/>
+<area shape="rect" id="Node000007" href="$class_fire_control_system.html" title=" " alt="" coords="840,453,1041,811"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="943,811,932,888,912,966,897,1004,879,1041,856,1075,830,1106,810,1121,781,1135,706,1159,620,1178,539,1192,538,1187,619,1173,705,1154,779,1130,807,1116,826,1102,852,1072,874,1038,892,1002,907,965,927,887,938,810"/>
+</map>

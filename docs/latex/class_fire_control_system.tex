@@ -1,0 +1,80 @@
+\doxysection{Класс Fire\+Control\+System}
+\hypertarget{class_fire_control_system}{}\label{class_fire_control_system}\index{FireControlSystem@{FireControlSystem}}
+
+
+Граф связей класса Fire\+Control\+System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=231pt]{class_fire_control_system__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые типы}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_fire_control_system_adb7333045e97a3045e1c0e98fc07439d}\label{class_fire_control_system_adb7333045e97a3045e1c0e98fc07439d} 
+enum class {\bfseries Target\+Movement} \{ {\bfseries rectilinear}
+, {\bfseries hypothetical}
+ \}
+\item 
+\Hypertarget{class_fire_control_system_aa3ae3a4a1492f061b0f0de29a8c542b8}\label{class_fire_control_system_aa3ae3a4a1492f061b0f0de29a8c542b8} 
+enum class {\bfseries Type\+Of\+Lead} \{ {\bfseries without\+Tracking}
+, {\bfseries tracking}
+ \}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_fire_control_system_ab34cb676828d5ad2cbf6432739e84789}\label{class_fire_control_system_ab34cb676828d5ad2cbf6432739e84789} 
+{\bfseries Fire\+Control\+System} (Target\+Movement type\+Of\+Movement)
+\item 
+\Hypertarget{class_fire_control_system_a074bbe8eca0df860e0397f2d8157fb6b}\label{class_fire_control_system_a074bbe8eca0df860e0397f2d8157fb6b} 
+void {\bfseries Calculate\+Lead\+Point\+Via\+Speed} (glm\+::dvec3 shooting\+Position, glm\+::dvec3 target\+Position, glm\+::dvec3 move\+Direction, double speed, double distance\+To\+Target, std\+::map$<$ double, double $>$ estimated\+Time\+To\+Arrival\+Map)
+\item 
+\Hypertarget{class_fire_control_system_aa79d0d63fb37699cb663e28c57f59652}\label{class_fire_control_system_aa79d0d63fb37699cb663e28c57f59652} 
+void {\bfseries Calculate\+Lead\+Point\+Via\+Speed\+And\+Aim\+Point} (glm\+::dvec3 shooting\+Position, glm\+::dvec3 target\+Position, glm\+::dvec3 move\+Direction, int aiming\+Point, double time\+Between\+Shots, double speed, double distance\+To\+Target, std\+::map$<$ double, double $>$ estimated\+Time\+To\+Arrival\+Map)
+\item 
+\Hypertarget{class_fire_control_system_a58577c0d8ecdaf184958ada7b4a1a7c2}\label{class_fire_control_system_a58577c0d8ecdaf184958ada7b4a1a7c2} 
+void {\bfseries Calculate\+Lead\+Point\+Via\+Speed\+And\+Aim\+Point} (glm\+::dvec3 shooting\+Position, glm\+::dvec3 target\+Position, glm\+::dvec3 velocity, int aiming\+Point, double time\+Between\+Shots, double distance\+To\+Target, std\+::map$<$ double, double $>$ estimated\+Time\+To\+Arrival\+Map)
+\item 
+\Hypertarget{class_fire_control_system_a0502d17b24e9d4cb4acbd0ef124b5ab5}\label{class_fire_control_system_a0502d17b24e9d4cb4acbd0ef124b5ab5} 
+glm\+::dvec3 const \& {\bfseries Get\+Lead\+Point} () const
+\item 
+\Hypertarget{class_fire_control_system_aa2dc93363d40e05c953e4af8eb1aa840}\label{class_fire_control_system_aa2dc93363d40e05c953e4af8eb1aa840} 
+double const \& {\bfseries Get\+ETA} () const
+\item 
+\Hypertarget{class_fire_control_system_aa350c433f34298f061790b5b54dd6ee9}\label{class_fire_control_system_aa350c433f34298f061790b5b54dd6ee9} 
+void {\bfseries Set\+Target\+Movement} (Target\+Movement type\+Of\+Movement)
+\item 
+\Hypertarget{class_fire_control_system_a5bfd5333071f89246a0d9ad36268b171}\label{class_fire_control_system_a5bfd5333071f89246a0d9ad36268b171} 
+void {\bfseries Set\+Type\+Of\+Lead} (Type\+Of\+Lead type\+Of\+Lead)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые атрибуты}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_fire_control_system_a0532282fda942dc780f352ebac822586}\label{class_fire_control_system_a0532282fda942dc780f352ebac822586} 
+Type\+Of\+Lead {\bfseries type\+Of\+Lead} = Type\+Of\+Lead\+::without\+Tracking
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_fire_control_system_ace4fe2ccf9e02eb22e497ae27acd8c34}\label{class_fire_control_system_ace4fe2ccf9e02eb22e497ae27acd8c34} 
+double {\bfseries Find\+ETA} (glm\+::dvec3 shooting\+Position, glm\+::dvec3 target\+Position, glm\+::dvec3 velocity, double distance\+To\+Target, std\+::map$<$ double, double $>$ estimated\+Time\+To\+Arrival\+Map)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_fire_control_system_a46850b2f432fb9630abddaf04790852e}\label{class_fire_control_system_a46850b2f432fb9630abddaf04790852e} 
+Target\+Movement {\bfseries type\+Of\+Movement} = Target\+Movement\+::rectilinear
+\item 
+\Hypertarget{class_fire_control_system_a10295cc08f00d63ae5ec07dbe0fb2375}\label{class_fire_control_system_a10295cc08f00d63ae5ec07dbe0fb2375} 
+double {\bfseries eta}
+\item 
+\Hypertarget{class_fire_control_system_a53d126162698fd55e65bf7a5c2bce53c}\label{class_fire_control_system_a53d126162698fd55e65bf7a5c2bce53c} 
+glm\+::dvec3 {\bfseries lead\+Point}
+\end{DoxyCompactItemize}
+
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/\+Projects/\+EOCE/include/\+Weapon\+System/FCS.\+h\end{DoxyCompactItemize}

@@ -1,0 +1,196 @@
+\doxysection{Класс Database}
+\hypertarget{class_database}{}\label{class_database}\index{Database@{Database}}
+
+
+Класс взаимодействия с базой данных  
+
+
+
+
+{\ttfamily \#include $<$Database.\+h$>$}
+
+
+
+Граф связей класса Database\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=550pt]{class_database__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_database_a4703c80e6969d33565ea340f768fdadf}\label{class_database_a4703c80e6969d33565ea340f768fdadf} 
+{\bfseries Database} ()
+\begin{DoxyCompactList}\small\item\em При создании объекта происходит подключение базы данных \end{DoxyCompactList}\item 
+\Hypertarget{class_database_a58cfff6f7874cc02e87b43dfcf82f0b9}\label{class_database_a58cfff6f7874cc02e87b43dfcf82f0b9} 
+void {\bfseries Insert\+Small\+Arms\+Table} (std\+::string name, double rate\+Of\+Fire)
+\begin{DoxyCompactList}\small\item\em Ввод строки в таблицу стрелкового вооружения \end{DoxyCompactList}\item 
+\Hypertarget{class_database_a57189b2a3fd6bb44ad39fa69e24cc72e}\label{class_database_a57189b2a3fd6bb44ad39fa69e24cc72e} 
+void {\bfseries Insert\+RWSTable} (std\+::string name, double horizontal\+Rotation\+Speed, double vertical\+Rotation\+Speed)
+\begin{DoxyCompactList}\small\item\em Ввод строки в таблицу ДУБМ \end{DoxyCompactList}\item 
+\Hypertarget{class_database_a83481a24a33f8671077a1057239a35f3}\label{class_database_a83481a24a33f8671077a1057239a35f3} 
+void {\bfseries Insert\+Ammo\+Table} (std\+::string name, double caliber, double max\+Range, double mass, double muzzle\+Velocity, \mbox{\hyperlink{class_ammo}{Ammo}} ammo)
+\begin{DoxyCompactList}\small\item\em Ввод строки в таблицу патрона \end{DoxyCompactList}\item 
+\Hypertarget{class_database_a095a2e56ab0aa218e7099b91850be1d5}\label{class_database_a095a2e56ab0aa218e7099b91850be1d5} 
+void {\bfseries Insert\+Aircraft\+Table} (std\+::string name, double max\+Speed, double acceleration, double mass, double pitching\+Moment, double yaw\+Moment, double roll\+Moment, \mbox{\hyperlink{class_u_a_v}{UAV}} uav)
+\begin{DoxyCompactList}\small\item\em Ввод строки в таблицу БПЛА \end{DoxyCompactList}\item 
+\Hypertarget{class_database_a41ee68cebf1829ed08791b15330a98ac}\label{class_database_a41ee68cebf1829ed08791b15330a98ac} 
+void {\bfseries Delete\+Small\+Arms\+Table\+Row} (int row\+Id)
+\begin{DoxyCompactList}\small\item\em Удаление строки из таблицы стрелкового вооружения \end{DoxyCompactList}\item 
+\Hypertarget{class_database_adfd716d4af9a221f954b563c0b486b86}\label{class_database_adfd716d4af9a221f954b563c0b486b86} 
+void {\bfseries Delete\+RWSTable\+Row} (int row\+Id)
+\begin{DoxyCompactList}\small\item\em Удаление строки из таблицы ДУБМ \end{DoxyCompactList}\item 
+\Hypertarget{class_database_a3de052f320594a509fe89c1ceb36f0c6}\label{class_database_a3de052f320594a509fe89c1ceb36f0c6} 
+void {\bfseries Delete\+Ammo\+Table\+Row} (int row\+Id)
+\begin{DoxyCompactList}\small\item\em Удаление строки из таблицы патрона \end{DoxyCompactList}\item 
+\Hypertarget{class_database_a309a54cc43145dc7897d341a6a51f2b6}\label{class_database_a309a54cc43145dc7897d341a6a51f2b6} 
+void {\bfseries Delete\+Aircraft\+Table\+Row} (int row\+Id)
+\begin{DoxyCompactList}\small\item\em Удаление строки из таблицы БПЛА \end{DoxyCompactList}\item 
+\Hypertarget{class_database_af27b492ba479cb0019d1d984bb99b6a7}\label{class_database_af27b492ba479cb0019d1d984bb99b6a7} 
+std\+::vector$<$ \mbox{\hyperlink{struct_small_arms_table_data}{Small\+Arms\+Table\+Data}} $>$ {\bfseries Read\+Small\+Arms\+Table} ()
+\begin{DoxyCompactList}\small\item\em Возвращаем элементы таблицы \end{DoxyCompactList}\item 
+\Hypertarget{class_database_ad2d772a57fcece8ab27f009759a088e6}\label{class_database_ad2d772a57fcece8ab27f009759a088e6} 
+std\+::vector$<$ \mbox{\hyperlink{struct_ammo_table_data}{Ammo\+Table\+Data}} $>$ {\bfseries Read\+Ammo\+Table} ()
+\begin{DoxyCompactList}\small\item\em Возвращаем элементы таблицы \end{DoxyCompactList}\item 
+\Hypertarget{class_database_a08c0a1064ff6a298df652a1b64c82759}\label{class_database_a08c0a1064ff6a298df652a1b64c82759} 
+std\+::vector$<$ \mbox{\hyperlink{struct_aircraft_table_data}{Aircraft\+Table\+Data}} $>$ {\bfseries Read\+Aircraft\+Table} ()
+\begin{DoxyCompactList}\small\item\em Возвращаем элементы таблицы \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_database_a474a5d6fc196c03492819508097ee670}{Get\+Small\+Arms\+Data}} (int row\+Id, \mbox{\hyperlink{class_small_arms}{Small\+Arms}} \&small\+Arms\+Object)
+\begin{DoxyCompactList}\small\item\em Получение значений выбранной строки из БД \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_database_a7f8907b522135a4877feb640d44368b3}{Get\+RWSData}} (int row\+Id, \mbox{\hyperlink{class_r_w_s}{RWS}} \&rws\+Object, \mbox{\hyperlink{class_r_w_s_rotation_parameters}{RWSRotation\+Parameters}} \&rws\+Rotation\+Parameters)
+\begin{DoxyCompactList}\small\item\em Получение значений выбранной строки из БД \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_database_acfa3ecb8a70ebd782d00fa9e518b2862}{Get\+Ammo\+Data}} (int row\+Id, \mbox{\hyperlink{class_ammo}{Ammo}} \&ammo\+Object)
+\begin{DoxyCompactList}\small\item\em Получение значений выбранной строки из БД \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_database_a54e6b59aae16f80c2ec13ea08c496526}{Get\+UAVData}} (int row\+Id, \mbox{\hyperlink{class_u_a_v}{UAV}} \&uav\+Object)
+\begin{DoxyCompactList}\small\item\em Получение значений выбранной строки из БД \end{DoxyCompactList}\item 
+\Hypertarget{class_database_a60a90e4fb97ff964b20e91aa0dd59dff}\label{class_database_a60a90e4fb97ff964b20e91aa0dd59dff} 
+void {\bfseries Edit\+Small\+Arms\+Table\+Row} (int row\+Id, std\+::string name, double rate\+Of\+Fire)
+\item 
+\Hypertarget{class_database_a5b5958361bd3c66566bb0fdb85b07494}\label{class_database_a5b5958361bd3c66566bb0fdb85b07494} 
+void {\bfseries Edit\+RWSTable\+Row} (int row\+Id, std\+::string name, double horizontal\+Rotation\+Speed, double vertical\+Rotation\+Speed)
+\item 
+\Hypertarget{class_database_a8cbb97ca3c813c53bc69775230ac8fe8}\label{class_database_a8cbb97ca3c813c53bc69775230ac8fe8} 
+void {\bfseries Edit\+Ammo\+Table\+Row} (int row\+Id, std\+::string name, double caliber, double max\+Range, double mass, double muzzle\+Velocity, \mbox{\hyperlink{class_ammo}{Ammo}} ammo)
+\item 
+\Hypertarget{class_database_a6e8cf97f194cb8eccc6f5cbd7583cb56}\label{class_database_a6e8cf97f194cb8eccc6f5cbd7583cb56} 
+void {\bfseries Edit\+Aircraft\+Table\+Row} (int row\+Id, std\+::string name, double max\+Speed, double acceleration, double mass, double pitching\+Moment, double yaw\+Moment, double roll\+Moment, \mbox{\hyperlink{class_u_a_v}{UAV}} uav)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_database_a1ff34665c09a975289d68d4eafc42c1d}\label{class_database_a1ff34665c09a975289d68d4eafc42c1d} 
+void {\bfseries Convert\+Cp1251\+To\+Utf\+\_\+8} (std\+::string \&source\+String, std\+::string \&output\+String)
+\begin{DoxyCompactList}\small\item\em Перевод строки из одной кодировки в другую \end{DoxyCompactList}\item 
+\Hypertarget{class_database_a64c8bcb029c7649dfcb6c5f69e8470a0}\label{class_database_a64c8bcb029c7649dfcb6c5f69e8470a0} 
+void {\bfseries Convert\+Utf8\+To\+Cp1251} (std\+::string \&source\+String, std\+::string \&output\+String)
+\begin{DoxyCompactList}\small\item\em Перевод строки из одной кодировки в другую \end{DoxyCompactList}\item 
+\Hypertarget{class_database_a2c807eb25e0bc3741e3d5b06e300b1a0}\label{class_database_a2c807eb25e0bc3741e3d5b06e300b1a0} 
+void {\bfseries Handle\+Database\+Error} (int database\+Operation, char \texorpdfstring{$\ast$}{*}message\+Error)
+\item 
+\Hypertarget{class_database_a9475ca5e987bc19f93a3502007b08301}\label{class_database_a9475ca5e987bc19f93a3502007b08301} 
+void {\bfseries Connect\+Database} ()
+\begin{DoxyCompactList}\small\item\em Подключение, открытие и создание таблиц по необходимости базы данных \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_database_a99f5ce6437d747bdf3badc6c16e0ee80}\label{class_database_a99f5ce6437d747bdf3badc6c16e0ee80} 
+std\+::string {\bfseries small\+Arms\+Table}
+\item 
+\Hypertarget{class_database_a768563b5c35237674e3633358692fa5b}\label{class_database_a768563b5c35237674e3633358692fa5b} 
+std\+::string {\bfseries rws\+Table}
+\item 
+\Hypertarget{class_database_a9bf682219623c33456a41fe06ed5788a}\label{class_database_a9bf682219623c33456a41fe06ed5788a} 
+std\+::string {\bfseries ammo\+Table}
+\item 
+\Hypertarget{class_database_a3d3755761ce43444024e3c64c73e4cd4}\label{class_database_a3d3755761ce43444024e3c64c73e4cd4} 
+std\+::string {\bfseries trajectory\+Table}
+\item 
+\Hypertarget{class_database_aea020fc3eaa1ab644a9688d7dcbdc433}\label{class_database_aea020fc3eaa1ab644a9688d7dcbdc433} 
+std\+::string {\bfseries aircraft\+Table}
+\item 
+\Hypertarget{class_database_ab863759c5f56be3683aaa4797c0fc9e6}\label{class_database_ab863759c5f56be3683aaa4797c0fc9e6} 
+sqlite3 \texorpdfstring{$\ast$}{*} {\bfseries db}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс взаимодействия с базой данных 
+
+\doxysubsection{Методы}
+\Hypertarget{class_database_acfa3ecb8a70ebd782d00fa9e518b2862}\index{Database@{Database}!GetAmmoData@{GetAmmoData}}
+\index{GetAmmoData@{GetAmmoData}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{GetAmmoData()}{GetAmmoData()}}
+{\footnotesize\ttfamily \label{class_database_acfa3ecb8a70ebd782d00fa9e518b2862} 
+void Database\+::\+Get\+Ammo\+Data (\begin{DoxyParamCaption}\item[{int}]{row\+Id}{, }\item[{\mbox{\hyperlink{class_ammo}{Ammo}} \&}]{ammo\+Object}{}\end{DoxyParamCaption})}
+
+
+
+Получение значений выбранной строки из БД 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em row\+Id} & id строки в БД \\
+\hline
+\mbox{\texttt{ out}}  & {\em ammo\+Object} & объект патрона \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_database_a7f8907b522135a4877feb640d44368b3}\index{Database@{Database}!GetRWSData@{GetRWSData}}
+\index{GetRWSData@{GetRWSData}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{GetRWSData()}{GetRWSData()}}
+{\footnotesize\ttfamily \label{class_database_a7f8907b522135a4877feb640d44368b3} 
+void Database\+::\+Get\+RWSData (\begin{DoxyParamCaption}\item[{int}]{row\+Id}{, }\item[{\mbox{\hyperlink{class_r_w_s}{RWS}} \&}]{rws\+Object}{, }\item[{\mbox{\hyperlink{class_r_w_s_rotation_parameters}{RWSRotation\+Parameters}} \&}]{rws\+Rotation\+Parameters}{}\end{DoxyParamCaption})}
+
+
+
+Получение значений выбранной строки из БД 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em row\+Id} & id строки в БД \\
+\hline
+\mbox{\texttt{ out}}  & {\em rws\+Object} & объект ДУБМ \\
+\hline
+\mbox{\texttt{ out}}  & {\em rws\+Rotation\+Parameters} & объект параметров поворота \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_database_a474a5d6fc196c03492819508097ee670}\index{Database@{Database}!GetSmallArmsData@{GetSmallArmsData}}
+\index{GetSmallArmsData@{GetSmallArmsData}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{GetSmallArmsData()}{GetSmallArmsData()}}
+{\footnotesize\ttfamily \label{class_database_a474a5d6fc196c03492819508097ee670} 
+void Database\+::\+Get\+Small\+Arms\+Data (\begin{DoxyParamCaption}\item[{int}]{row\+Id}{, }\item[{\mbox{\hyperlink{class_small_arms}{Small\+Arms}} \&}]{small\+Arms\+Object}{}\end{DoxyParamCaption})}
+
+
+
+Получение значений выбранной строки из БД 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em row\+Id} & id строки в БД \\
+\hline
+\mbox{\texttt{ out}}  & {\em small\+Arms\+Object} & объект стрелкового вооружения \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_database_a54e6b59aae16f80c2ec13ea08c496526}\index{Database@{Database}!GetUAVData@{GetUAVData}}
+\index{GetUAVData@{GetUAVData}!Database@{Database}}
+\doxysubsubsection{\texorpdfstring{GetUAVData()}{GetUAVData()}}
+{\footnotesize\ttfamily \label{class_database_a54e6b59aae16f80c2ec13ea08c496526} 
+void Database\+::\+Get\+UAVData (\begin{DoxyParamCaption}\item[{int}]{row\+Id}{, }\item[{\mbox{\hyperlink{class_u_a_v}{UAV}} \&}]{uav\+Object}{}\end{DoxyParamCaption})}
+
+
+
+Получение значений выбранной строки из БД 
+
+
+\begin{DoxyParams}[1]{Аргументы}
+\mbox{\texttt{ in}}  & {\em row\+Id} & id строки в БД \\
+\hline
+\mbox{\texttt{ out}}  & {\em uav\+Object} & объект БПЛА \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+D\+:/\+Projects/\+EOCE/include/\+Database/Database.\+h\end{DoxyCompactItemize}

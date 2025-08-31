@@ -1,0 +1,5 @@
+<map id="UAV" name="UAV">
+<area shape="rect" id="Node000001" title="Класс БПЛА" alt="" coords="5,331,237,1605"/>
+<area shape="rect" id="Node000002" href="$class_transform.html" title="Класс хранящий информацию о геометрических параметрах объекта" alt="" coords="60,5,183,267"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,266,124,314,119,314,119,266"/>
+</map>

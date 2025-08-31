@@ -1,0 +1,268 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.11.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CE: Исходный файл D:/Projects/EOCE/include/UAV/UAV.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">CE
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.11.0 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',false);
+  $(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){ initResizable(false); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_7a6499598ddcfcabe96e224cb4a6d834.html">Projects</a></li><li class="navelem"><a class="el" href="dir_76e16c9730f4af788c9d1f89ff25d26e.html">EOCE</a></li><li class="navelem"><a class="el" href="dir_b32c09c034a006b1133ede50754fde50.html">include</a></li><li class="navelem"><a class="el" href="dir_5e7f1a03c3162d7685b71b6d51067aaa.html">UAV</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="headertitle"><div class="title">UAV.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#pragma once</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span> </div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;parse_stl.h&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &quot;stl_reader.h&quot;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;cereal/cereal.hpp&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;cereal/archives/json.hpp&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="preprocessor">#include &lt;cereal/types/vector.hpp&gt;</span></div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;cereal/access.hpp&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &quot;glm/glm.hpp&quot;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="preprocessor">#include &lt;glm/gtc/matrix_transform.hpp&gt;</span></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="preprocessor">#define GLM_ENABLE_EXPERIMENTAL</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#include &lt;glm/gtx/vector_angle.hpp&gt;</span></div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span> </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="preprocessor">#include &quot;Transform.h&quot;</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="foldopen" id="foldopen00021" data-start="{" data-end="};">
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="class_object_geometry.html">   21</a></span><span class="keyword">class </span><a class="code hl_class" href="class_object_geometry.html">ObjectGeometry</a> {</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">public</span>:</div>
+<div class="foldopen" id="foldopen00024" data-start="{" data-end="};">
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno"><a class="line" href="class_object_geometry_1_1_triangle.html">   24</a></span>    <span class="keyword">class </span><a class="code hl_class" href="class_object_geometry_1_1_triangle.html">Triangle</a> {</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>    <span class="keyword">public</span>:</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>        glm::dvec3 vertex1 = glm::dvec3(0.0, 0.0, 0.0);</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>        glm::dvec3 vertex2 = glm::dvec3(0.0, 0.0, 0.0);</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>        glm::dvec3 vertex3 = glm::dvec3(0.0, 0.0, 0.0);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>        <a class="code hl_class" href="class_object_geometry_1_1_triangle.html">Triangle</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>        <a class="code hl_class" href="class_object_geometry_1_1_triangle.html">Triangle</a>(glm::dvec3 v1p, glm::dvec3 v2p, glm::dvec3 v3p) : vertex1(v1p), vertex2(v2p), vertex3(v3p) {}</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>    <span class="keyword">private</span>:</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>        <span class="comment">//Шаблон сериализации данных для сохранения/загрузки данных в/из JSON </span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>        <span class="keyword">friend</span> cereal::access;</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>        <span class="keyword">template</span> &lt;<span class="keyword">class</span> Archive&gt;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>        <span class="keywordtype">void</span> serialize(Archive&amp; archive) {</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>            archive(vertex1, vertex2, vertex3);</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>        }</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>        </div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    };</div>
+</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>};</div>
+</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span> </div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="comment">//Шаблон сериализации кастомного типа данных dvec3</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="keyword">namespace </span>cereal {</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keyword">template</span> &lt;<span class="keyword">class</span> Archive&gt;</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keywordtype">void</span> serialize(Archive&amp; ar, glm::dvec3&amp; vec) {</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        ar(vec.x, vec.y, vec.z);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    }</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>};</div>
+<div class="foldopen" id="foldopen00051" data-start="{" data-end="};">
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno"><a class="line" href="class_u_a_v.html">   51</a></span><span class="keyword">class </span><a class="code hl_class" href="class_u_a_v.html">UAV</a></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>{</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span> </div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <a class="code hl_class" href="class_u_a_v.html">UAV</a>();</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a17b99517fba065a336a05c51b1308e58">   59</a></span>    <a class="code hl_class" href="class_transform.html">Transform</a> <a class="code hl_variable" href="class_u_a_v.html#a17b99517fba065a336a05c51b1308e58">transform</a>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordtype">void</span> SetId(<span class="keywordtype">int</span> <span class="keywordtype">id</span>);</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keywordtype">int</span> <span class="keyword">const</span>&amp; GetId() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keywordtype">void</span> SetName(std::string name);</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>    std::string <span class="keyword">const</span>&amp; GetName() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keywordtype">void</span> SetMaxSpeed(<span class="keywordtype">double</span> maxSpeed);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    <span class="keywordtype">double</span> <span class="keyword">const</span>&amp; GetMaxSpeed() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keywordtype">void</span> SetAcceleration(<span class="keywordtype">double</span> acceleration);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>    <span class="keywordtype">double</span> <span class="keyword">const</span>&amp; GetAcceleration() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <span class="keywordtype">void</span> SetMass(<span class="keywordtype">double</span> mass);</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <span class="keywordtype">double</span> <span class="keyword">const</span>&amp; GetMass() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>    <span class="keywordtype">void</span> SetPitchingMoment(<span class="keywordtype">double</span> pitchingMoment);</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>    <span class="keywordtype">double</span> <span class="keyword">const</span>&amp; GetPitchingMoment() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    <span class="keywordtype">void</span> SetYawMoment(<span class="keywordtype">double</span> yawMoment);</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <span class="keywordtype">double</span> <span class="keyword">const</span>&amp; GetYawMoment() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keywordtype">void</span> SetRollMoment(<span class="keywordtype">double</span> rollMoment);</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>    <span class="keywordtype">double</span> <span class="keyword">const</span>&amp; GetRollMoment() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a849476a31b3e829696594c195b5819d5">   78</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_a_v.html#a849476a31b3e829696594c195b5819d5">SetWorldPosition</a>();</div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a093d36e1fc37f21e911a78923609877f">   80</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_a_v.html#a093d36e1fc37f21e911a78923609877f">SetWorldPosition</a>(glm::dvec3 worldPosition);</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a572832707e45e6ecfa5bce82f8faa98d">   84</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_a_v.html#a572832707e45e6ecfa5bce82f8faa98d">SetGeometryProperties</a>();</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a9366430d9bd3a758d0bf9417b9b480e3">   86</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_a_v.html#a9366430d9bd3a758d0bf9417b9b480e3">RotateGeometry</a>(glm::dmat4 rotationMatrix);</div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span> </div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span>    <span class="comment">//Поворот ZXY вокруг мировой системы координат или локальной системы координат</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    <span class="comment">//Применяет поворот на eulerAngles.z градусов вокруг оси Z, eulerAngles.x градусов вокруг оси X и eulerAngles.y градусов вокруг оси Y(в указанном порядке).</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a513fb80e00cf7fc7f8b1e21427e46256">   91</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_a_v.html#a513fb80e00cf7fc7f8b1e21427e46256">RotateGeometry</a>(glm::dvec3 eulerAngles, <a class="code hl_enumeration" href="class_transform.html#a9de551dc5a76402c19c21281fb4ebb4a">Transform::Space</a> space= Transform::Space::Self);</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span>    <span class="comment">//Поворачивает объект вокруг заданной оси на число градусов, определяемое заданным углом.</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a576b3b2a34b0164807c87fcfa99076e0">   94</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_a_v.html#a576b3b2a34b0164807c87fcfa99076e0">RotateGeometry</a>(glm::dvec3 axis, <span class="keywordtype">double</span> angle, <a class="code hl_enumeration" href="class_transform.html#a9de551dc5a76402c19c21281fb4ebb4a">Transform::Space</a> space= Transform::Space::Self);</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span>    <span class="comment">//Поворот с использованием кватерниона</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a298769d8e7ee518886048fda97f60968">   97</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_a_v.html#a298769d8e7ee518886048fda97f60968">RotateGeometry</a>(glm::dvec4 quaternion);</div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno"><a class="line" href="class_u_a_v.html#ab6089e2098eee64f97ad4cf5fdfca4d1">  103</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_a_v.html#ab6089e2098eee64f97ad4cf5fdfca4d1">SetFileName</a>(std::string uavFileName);</div>
+<div class="line"><a id="l00109" name="l00109"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a4f4bb1aad06824d03ecd0e31b1ac99ac">  109</a></span>    std::vector&lt;ObjectGeometry::Triangle&gt; <a class="code hl_function" href="class_u_a_v.html#a4f4bb1aad06824d03ecd0e31b1ac99ac">GetUavLocalObjectGeometry</a>();</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno"><a class="line" href="class_u_a_v.html#aa5d96269b13e59cdcde5fcd8857226c7">  111</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_a_v.html#aa5d96269b13e59cdcde5fcd8857226c7">UpdateGeometry</a>();</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno"><a class="line" href="class_u_a_v.html#ac08dcbc1b2e61ca9f902e254a9498ca9">  116</a></span>    std::vector&lt;ObjectGeometry::Triangle&gt; <a class="code hl_function" href="class_u_a_v.html#ac08dcbc1b2e61ca9f902e254a9498ca9">GetUavProjectionObjectGeometryProperties</a>();</div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span> </div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>    <a class="code hl_class" href="class_transform.html">Transform</a> <span class="keyword">const</span>&amp; GetTransform() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a1cc2082dffb89bc895e96167086c9f86">  126</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_a_v.html#a1cc2082dffb89bc895e96167086c9f86">ProjectionOnPosition</a>(glm::dvec3 &amp;viewPosition, glm::dvec3 &amp;leadPoint);</div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a87f88abeb5c38ced41494029dc9217db">  128</a></span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_u_a_v.html#a87f88abeb5c38ced41494029dc9217db">DebugDisplay</a>();</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="class_u_a_v.html#a235009558191858a6d84670e0c1021b6">  130</a></span>    glm::dvec3 <a class="code hl_variable" href="class_u_a_v.html#a235009558191858a6d84670e0c1021b6">projectedLeadPoint</a>;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    </div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>    <span class="keywordtype">int</span> id;</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span>    std::string name;</div>
+<div class="line"><a id="l00135" name="l00135"></a><span class="lineno">  135</span>    <span class="keywordtype">double</span> maxSpeed;</div>
+<div class="line"><a id="l00136" name="l00136"></a><span class="lineno">  136</span>    <span class="keywordtype">double</span> acceleration;</div>
+<div class="line"><a id="l00137" name="l00137"></a><span class="lineno">  137</span>    <span class="keywordtype">double</span> mass;</div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    <span class="keywordtype">double</span> pitchingMoment;</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>    <span class="keywordtype">double</span> yawMoment;</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>    <span class="keywordtype">double</span> rollMoment;</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    <span class="comment">//MAX_SPEED, ACCELERATION, MASS, PITCHING_MOMENT, YAW_MOMENT, ROLL_MOMENT, _3D_MODEL</span></div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span> </div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    </div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span><span class="keyword">protected</span>:</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span>    <span class="keywordtype">double</span> takeOffWeight;<span class="comment">//Взлетная масса, кг</span></div>
+<div class="line"><a id="l00146" name="l00146"></a><span class="lineno">  146</span>    <span class="keywordtype">double</span> flightHeight;<span class="comment">//Высота полета, м</span></div>
+<div class="line"><a id="l00147" name="l00147"></a><span class="lineno">  147</span>    <span class="keywordtype">double</span> flightVelocity;<span class="comment">//Скорость полета, м/с</span></div>
+<div class="line"><a id="l00148" name="l00148"></a><span class="lineno">  148</span>    <span class="keywordtype">double</span> wingspan;<span class="comment">//Размах крыльев, м</span></div>
+<div class="line"><a id="l00149" name="l00149"></a><span class="lineno">  149</span>    <span class="keywordtype">double</span> uavHeight;<span class="comment">//Высота БПЛА,м</span></div>
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno">  150</span> </div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    std::vector&lt;ObjectGeometry::Triangle&gt;uavLocalObjectGeometryProperties;</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span>    glm::dvec3 xAxis;</div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    glm::dvec3 yAxis;</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    glm::dvec3 zAxis;</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>    glm::dvec3 xAxisOnProjection;</div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span>    glm::dvec3 yAxisOnProjection;</div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>    glm::dvec3 zAxisOnProjection;</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>    std::vector&lt;ObjectGeometry::Triangle&gt;uavWorldObjectGeometryProperties;</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>    std::vector&lt;ObjectGeometry::Triangle&gt;uavProjectionObjectGeometryProperties;</div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>    glm::dvec3 uavProjectedCenter;</div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span>    std::string uavFileName;</div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span> </div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>    <span class="comment">//Шаблон сериализации данных для сохранения/загрузки данных в/из JSON </span></div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>    <span class="keyword">friend</span> cereal::access;</div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>    <span class="keyword">template</span> &lt;<span class="keyword">class</span> Archive&gt;</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span>    <span class="keywordtype">void</span> serialize(Archive&amp; archive) {</div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>        archive(uavLocalObjectGeometryProperties);</div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>    }</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span> </div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span>};</div>
+</div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span> </div>
+<div class="ttc" id="aclass_object_geometry_1_1_triangle_html"><div class="ttname"><a href="class_object_geometry_1_1_triangle.html">ObjectGeometry::Triangle</a></div><div class="ttdoc">Класс для хранения геометрии треугольника</div><div class="ttdef"><b>Definition</b> UAV.h:24</div></div>
+<div class="ttc" id="aclass_object_geometry_html"><div class="ttname"><a href="class_object_geometry.html">ObjectGeometry</a></div><div class="ttdoc">Класс для хранения геометрии</div><div class="ttdef"><b>Definition</b> UAV.h:21</div></div>
+<div class="ttc" id="aclass_transform_html"><div class="ttname"><a href="class_transform.html">Transform</a></div><div class="ttdoc">Класс хранящий информацию о геометрических параметрах объекта</div><div class="ttdef"><b>Definition</b> Transform.h:10</div></div>
+<div class="ttc" id="aclass_transform_html_a9de551dc5a76402c19c21281fb4ebb4a"><div class="ttname"><a href="class_transform.html#a9de551dc5a76402c19c21281fb4ebb4a">Transform::Space</a></div><div class="ttdeci">Space</div><div class="ttdoc">Система координат</div><div class="ttdef"><b>Definition</b> Transform.h:17</div></div>
+<div class="ttc" id="aclass_u_a_v_html"><div class="ttname"><a href="class_u_a_v.html">UAV</a></div><div class="ttdoc">Класс БПЛА</div><div class="ttdef"><b>Definition</b> UAV.h:52</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a093d36e1fc37f21e911a78923609877f"><div class="ttname"><a href="class_u_a_v.html#a093d36e1fc37f21e911a78923609877f">UAV::SetWorldPosition</a></div><div class="ttdeci">void SetWorldPosition(glm::dvec3 worldPosition)</div><div class="ttdoc">Метод для переноса центра геометрии на координату worldPosition.</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a17b99517fba065a336a05c51b1308e58"><div class="ttname"><a href="class_u_a_v.html#a17b99517fba065a336a05c51b1308e58">UAV::transform</a></div><div class="ttdeci">Transform transform</div><div class="ttdoc">Параметр для взаимодействия с геометрией, поворотами, скоростью и т.д.</div><div class="ttdef"><b>Definition</b> UAV.h:59</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a1cc2082dffb89bc895e96167086c9f86"><div class="ttname"><a href="class_u_a_v.html#a1cc2082dffb89bc895e96167086c9f86">UAV::ProjectionOnPosition</a></div><div class="ttdeci">void ProjectionOnPosition(glm::dvec3 &amp;viewPosition, glm::dvec3 &amp;leadPoint)</div><div class="ttdoc">Метод проецирования мировых координат геометрии на плоскость</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a235009558191858a6d84670e0c1021b6"><div class="ttname"><a href="class_u_a_v.html#a235009558191858a6d84670e0c1021b6">UAV::projectedLeadPoint</a></div><div class="ttdeci">glm::dvec3 projectedLeadPoint</div><div class="ttdoc">Точка упреждения спроецированная на картинную плоскость</div><div class="ttdef"><b>Definition</b> UAV.h:130</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a298769d8e7ee518886048fda97f60968"><div class="ttname"><a href="class_u_a_v.html#a298769d8e7ee518886048fda97f60968">UAV::RotateGeometry</a></div><div class="ttdeci">void RotateGeometry(glm::dvec4 quaternion)</div><div class="ttdoc">Не реализовано</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a4f4bb1aad06824d03ecd0e31b1ac99ac"><div class="ttname"><a href="class_u_a_v.html#a4f4bb1aad06824d03ecd0e31b1ac99ac">UAV::GetUavLocalObjectGeometry</a></div><div class="ttdeci">std::vector&lt; ObjectGeometry::Triangle &gt; GetUavLocalObjectGeometry()</div><div class="ttdoc">Метод получения точек геометрии БПЛА относительно геометрического центра.</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a513fb80e00cf7fc7f8b1e21427e46256"><div class="ttname"><a href="class_u_a_v.html#a513fb80e00cf7fc7f8b1e21427e46256">UAV::RotateGeometry</a></div><div class="ttdeci">void RotateGeometry(glm::dvec3 eulerAngles, Transform::Space space=Transform::Space::Self)</div><div class="ttdoc">Не реализовано</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a572832707e45e6ecfa5bce82f8faa98d"><div class="ttname"><a href="class_u_a_v.html#a572832707e45e6ecfa5bce82f8faa98d">UAV::SetGeometryProperties</a></div><div class="ttdeci">void SetGeometryProperties()</div><div class="ttdoc">Считывает данные геометрии с файла .stl.</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a576b3b2a34b0164807c87fcfa99076e0"><div class="ttname"><a href="class_u_a_v.html#a576b3b2a34b0164807c87fcfa99076e0">UAV::RotateGeometry</a></div><div class="ttdeci">void RotateGeometry(glm::dvec3 axis, double angle, Transform::Space space=Transform::Space::Self)</div><div class="ttdoc">Не реализовано</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a849476a31b3e829696594c195b5819d5"><div class="ttname"><a href="class_u_a_v.html#a849476a31b3e829696594c195b5819d5">UAV::SetWorldPosition</a></div><div class="ttdeci">void SetWorldPosition()</div><div class="ttdoc">Метод для переноса центра геометрии на координату 0, 0, 0.</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a87f88abeb5c38ced41494029dc9217db"><div class="ttname"><a href="class_u_a_v.html#a87f88abeb5c38ced41494029dc9217db">UAV::DebugDisplay</a></div><div class="ttdeci">void DebugDisplay()</div><div class="ttdoc">Временная функция для отладки точек проекции</div></div>
+<div class="ttc" id="aclass_u_a_v_html_a9366430d9bd3a758d0bf9417b9b480e3"><div class="ttname"><a href="class_u_a_v.html#a9366430d9bd3a758d0bf9417b9b480e3">UAV::RotateGeometry</a></div><div class="ttdeci">void RotateGeometry(glm::dmat4 rotationMatrix)</div><div class="ttdoc">Метод для поворота геометрии на заданную матрицу</div></div>
+<div class="ttc" id="aclass_u_a_v_html_aa5d96269b13e59cdcde5fcd8857226c7"><div class="ttname"><a href="class_u_a_v.html#aa5d96269b13e59cdcde5fcd8857226c7">UAV::UpdateGeometry</a></div><div class="ttdeci">void UpdateGeometry()</div><div class="ttdoc">Метод перевода координат геометрии из uavLocalObjectGeometry в uavWorldObjectGeometryProperties.</div></div>
+<div class="ttc" id="aclass_u_a_v_html_ab6089e2098eee64f97ad4cf5fdfca4d1"><div class="ttname"><a href="class_u_a_v.html#ab6089e2098eee64f97ad4cf5fdfca4d1">UAV::SetFileName</a></div><div class="ttdeci">void SetFileName(std::string uavFileName)</div><div class="ttdoc">Метод для задания имени файла</div></div>
+<div class="ttc" id="aclass_u_a_v_html_ac08dcbc1b2e61ca9f902e254a9498ca9"><div class="ttname"><a href="class_u_a_v.html#ac08dcbc1b2e61ca9f902e254a9498ca9">UAV::GetUavProjectionObjectGeometryProperties</a></div><div class="ttdeci">std::vector&lt; ObjectGeometry::Triangle &gt; GetUavProjectionObjectGeometryProperties()</div><div class="ttdoc">Геттер для получения данных о спроецированной геометрии</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.11.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

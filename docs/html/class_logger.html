@@ -1,0 +1,272 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.11.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>CE: Класс Logger</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">CE
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.11.0 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() { codefold.init(0); });
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',false);
+  $(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function(){ initResizable(false); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div id="doc-content">
+<div class="header">
+  <div class="summary">
+<a href="#pub-static-methods">Открытые статические члены</a> &#124;
+<a href="#pri-static-methods">Закрытые статические члены</a> &#124;
+<a href="class_logger-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс Logger</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс для написания логов  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="logger_8h_source.html">logger.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф связей класса Logger:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="class_logger__coll__graph.svg" width="183" height="166"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:a4f4ecd47f89133020443b2d6ac6fadaf" id="r_a4f4ecd47f89133020443b2d6ac6fadaf"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f4ecd47f89133020443b2d6ac6fadaf">writeLog</a> (const std::string &amp;message, spdlog::level::level_enum level)</td></tr>
+<tr class="memdesc:a4f4ecd47f89133020443b2d6ac6fadaf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Функция для записи данных в файл data.log.  <br /></td></tr>
+<tr class="separator:a4f4ecd47f89133020443b2d6ac6fadaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6559ceeaae67cbed2dd2106fb76afee3" id="r_a6559ceeaae67cbed2dd2106fb76afee3"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6559ceeaae67cbed2dd2106fb76afee3">writeLogData</a> (const std::string &amp;message, spdlog::level::level_enum level)</td></tr>
+<tr class="memdesc:a6559ceeaae67cbed2dd2106fb76afee3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Функция для записи данных в файл importantData.log.  <br /></td></tr>
+<tr class="separator:a6559ceeaae67cbed2dd2106fb76afee3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adc4c17ef6c5713dbbc7adca3ebbd484d" id="r_adc4c17ef6c5713dbbc7adca3ebbd484d"><td class="memItemLeft" align="right" valign="top"><a id="adc4c17ef6c5713dbbc7adca3ebbd484d" name="adc4c17ef6c5713dbbc7adca3ebbd484d"></a>
+static std::string&#160;</td><td class="memItemRight" valign="bottom"><b>pairToString</b> (const std::pair&lt; double, double &gt; &amp;p)</td></tr>
+<tr class="separator:adc4c17ef6c5713dbbc7adca3ebbd484d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pri-static-methods" name="pri-static-methods"></a>
+Закрытые статические члены</h2></td></tr>
+<tr class="memitem:addfaa761d431ad78e5a2acedc5ef4564" id="r_addfaa761d431ad78e5a2acedc5ef4564"><td class="memItemLeft" align="right" valign="top">static std::shared_ptr&lt; spdlog::logger &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#addfaa761d431ad78e5a2acedc5ef4564">getLoggerData</a> ()</td></tr>
+<tr class="separator:addfaa761d431ad78e5a2acedc5ef4564"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a813f52462f712d80979108d8fbd2882f" id="r_a813f52462f712d80979108d8fbd2882f"><td class="memItemLeft" align="right" valign="top">static std::shared_ptr&lt; spdlog::logger &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a813f52462f712d80979108d8fbd2882f">getLoggerImportantData</a> ()</td></tr>
+<tr class="separator:a813f52462f712d80979108d8fbd2882f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс для написания логов </p>
+</div><h2 class="groupheader">Методы</h2>
+<a id="addfaa761d431ad78e5a2acedc5ef4564" name="addfaa761d431ad78e5a2acedc5ef4564"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#addfaa761d431ad78e5a2acedc5ef4564">&#9670;&#160;</a></span>getLoggerData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static std::shared_ptr&lt; spdlog::logger &gt; Logger::getLoggerData </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Возвращает</dt><dd>logger spdlog::rotating_logger_mt("logger", "logs/Data.log", 50 * 1024 * 1024, 10); </dd></dl>
+
+</div>
+</div>
+<a id="a813f52462f712d80979108d8fbd2882f" name="a813f52462f712d80979108d8fbd2882f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a813f52462f712d80979108d8fbd2882f">&#9670;&#160;</a></span>getLoggerImportantData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static std::shared_ptr&lt; spdlog::logger &gt; Logger::getLoggerImportantData </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Возвращает</dt><dd>logger spdlog::rotating_logger_mt("loggerImportantData", "logs/ImportantData.log", 50 * 1024 * 1024, 10); </dd></dl>
+
+</div>
+</div>
+<a id="a4f4ecd47f89133020443b2d6ac6fadaf" name="a4f4ecd47f89133020443b2d6ac6fadaf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4f4ecd47f89133020443b2d6ac6fadaf">&#9670;&#160;</a></span>writeLog()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void Logger::writeLog </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>message</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">spdlog::level::level_enum</td>          <td class="paramname"><span class="paramname"><em>level</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Функция для записи данных в файл data.log. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">message</td><td>Строка для записи в файл </td></tr>
+    <tr><td class="paramname">level</td><td>Уровень записи (см. документацию spdlog) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6559ceeaae67cbed2dd2106fb76afee3" name="a6559ceeaae67cbed2dd2106fb76afee3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6559ceeaae67cbed2dd2106fb76afee3">&#9670;&#160;</a></span>writeLogData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void Logger::writeLogData </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>message</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">spdlog::level::level_enum</td>          <td class="paramname"><span class="paramname"><em>level</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Функция для записи данных в файл importantData.log. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">message</td><td>Строка для записи в файл </td></tr>
+    <tr><td class="paramname">level</td><td>Уровень записи (см. документацию spdlog) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>Объявления и описания членов класса находятся в файле:<ul>
+<li>D:/Projects/EOCE/include/Core/<a class="el" href="logger_8h_source.html">logger.h</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.11.0
+</small></address>
+</div><!-- doc-content -->
+</body>
+</html>

@@ -1,0 +1,10 @@
+﻿################################################################################
+# Данный GITIGNORE-файл был автоматически создан Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/out/build/x64-debug
+/PascalVersion/out/build/x64-debug
+/include/wxWidgets-3.2.6/src/tiff
+/out/build/x64-release
+/gui/xrc/resource.cpp
